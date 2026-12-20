@@ -1,0 +1,314 @@
+[
+  {
+    "kind": "collection",
+    "title": "Türk tarihine başlangıç",
+    "description": "Genel bir kronolojiden siyasi ve kültürel konulara geçiş.",
+    "books": [
+      {
+        "id": "turklerin-tarihi"
+      },
+      {
+        "id": "umumi-turk-tarihine-giris"
+      },
+      {
+        "id": "turk-milli-kulturu"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Eski Türkler ve Göktürkler",
+    "description": "Bozkır toplumları ve yazıtlar üzerinden erken dönem.",
+    "books": [
+      {
+        "id": "gok-turkler"
+      },
+      {
+        "id": "orhon-yazitlari"
+      },
+      {
+        "id": "buyuk-hun-imparatorlugu-tarihi"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Türk mitolojisi",
+    "description": "Motif, inanç ve ritüel araştırmaları.",
+    "books": [
+      {
+        "id": "turk-mitolojisi"
+      },
+      {
+        "id": "tarihte-ve-bugun-samanizm-materyaller-ve-arastirmalar"
+      },
+      {
+        "id": "eski-turk-dini-tarihi"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Selçuklular ve Anadolu",
+    "description": "Siyasî tarih, kurumlar ve Malazgirt kaynakları.",
+    "books": [
+      {
+        "id": "selcuklular-zamaninda-turkiye"
+      },
+      {
+        "id": "islam-kaynaklarina-gore-malazgirt-savasi-metinler-ve-cevirileri"
+      },
+      {
+        "id": "babailer-isyani"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Osmanlı tarihi",
+    "description": "Kuruluş tartışmalarından imparatorluğun toplumsal ve iktisadi düzenine.",
+    "books": [
+      {
+        "id": "osmanli-devleti-nin-kurulusu"
+      },
+      {
+        "id": "between-two-worlds-the-construction-of-the-ottoman-state"
+      },
+      {
+        "id": "osmanli-imparatorlugu-toplum-ve-ekonomi"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Millî Mücadele ve Cumhuriyet",
+    "description": "Siyasî tanıklıklar ve Cumhuriyet’in kuruluşuna ilişkin okumalar.",
+    "books": [
+      {
+        "id": "milli-mucadele-1919-1922"
+      },
+      {
+        "id": "nutuk"
+      },
+      {
+        "id": "istiklal-harbimiz"
+      },
+      {
+        "id": "cankaya-atay"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Askerî tarih",
+    "description": "Yerel bir muharebeden farklı dönemlerdeki ordu ve komuta kurumlarına.",
+    "books": [
+      {
+        "id": "islam-kaynaklarina-gore-malazgirt-savasi-metinler-ve-cevirileri"
+      },
+      {
+        "id": "turkiye-selcuklularinda-ordu"
+      },
+      {
+        "id": "prut-seferi-ve-barisi-1123-1711"
+      },
+      {
+        "id": "buyuk-taarruz-daglarda-tek-tek-atesler-yaniyordu"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Tarihî romanlar",
+    "description": "Kuruluş, hanedan ve Millî Mücadele gibi konuların romandaki karşılıkları.",
+    "books": [
+      {
+        "id": "devlet-ana"
+      },
+      {
+        "id": "osmancik"
+      },
+      {
+        "id": "deli-kurt"
+      },
+      {
+        "id": "yorgun-savasci"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Hüseyin Nihal Atsız",
+    "description": "Roman, şiir, hiciv ve düşünce metinlerine türleri üzerinden erişim.",
+    "books": [
+      {
+        "id": "bozkurtlarin-olumu"
+      },
+      {
+        "id": "bozkurtlar-diriliyor"
+      },
+      {
+        "id": "deli-kurt"
+      },
+      {
+        "id": "ruh-adam"
+      },
+      {
+        "id": "yollarin-sonu"
+      },
+      {
+        "id": "turk-tarihinde-meseleler"
+      },
+      {
+        "id": "turk-edebiyati-tarihi-atsiz"
+      },
+      {
+        "id": "turk-ulkusu"
+      },
+      {
+        "id": "dalkavuklar-gecesi"
+      },
+      {
+        "id": "z-vitamini"
+      },
+      {
+        "id": "canakkaleye-yuruyus"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Halil İnalcık",
+    "description": "Belge neşri, dönem incelemesi ve toplumsal tarih çalışmaları.",
+    "books": [
+      {
+        "id": "fatih-devri-uzerinde-tetkikler-ve-vesikalar-i"
+      },
+      {
+        "id": "hicri-835-tarihli-suret-i-defter-i-sancak-i-arvanid"
+      },
+      {
+        "id": "osmanli-imparatorlugu-toplum-ve-ekonomi"
+      }
+    ]
+  },
+  {
+    "kind": "collection",
+    "title": "Tarihçilik ve yöntem",
+    "description": "Kaynağın seçimi, yorumlanması ve tarih anlatısının kurulması.",
+    "books": [
+      {
+        "id": "tarih-nedir"
+      },
+      {
+        "id": "tarihte-usul"
+      },
+      {
+        "id": "tarih-nasil-yazilir-tarih-icin-cagdas-bir-metodoloji"
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Göktürk tarihi nasıl okunur?",
+    "description": "İlk kez okuyanlar için, genel siyasî tarih bilgisi edinip yazıtlara ve kurmacaya geçme sırası.",
+    "books": [
+      {
+        "id": "eski-turk-tarihi-turklerin-kokeni-yonetimleri-ve-cin-ile-iliskileri",
+        "why": "Önce Göktürklerin komşularını ve bozkır coğrafyasını tanıyın. Sonraki iki akademik eserden ilgili bölümleri seçebilirsiniz."
+      },
+      {
+        "id": "gok-turkler",
+        "why": "Kağanlık kronolojisini tanımak için."
+      },
+      {
+        "id": "orhon-yazitlari",
+        "why": "Kitabelerin dilini ve tarihsel tanıklığını görmek için."
+      },
+      {
+        "id": "bozkurtlarin-olumu",
+        "why": "Dönemin modern romanda nasıl yorumlandığını karşılaştırmak için."
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Osmanlı kuruluşu için üç okuma",
+    "description": "Temel kronolojiyi bilenler için iki akademik inceleme ve bir roman. Konuya yeni başlıyorsanız önce Osmancık’ı okuyup kurmaca tercihlerini diğer iki eserle karşılaştırabilirsiniz.",
+    "books": [
+      {
+        "id": "osmanli-devleti-nin-kurulusu",
+        "why": "Beyliğin oluşumuna ilişkin tarihçilik yaklaşımını görmek için."
+      },
+      {
+        "id": "between-two-worlds-the-construction-of-the-ottoman-state",
+        "why": "Sınır toplumu üzerine farklı bir yorumu incelemek için."
+      },
+      {
+        "id": "osmancik",
+        "why": "Aynı dönemin edebî kişilik gelişimine nasıl dönüştüğünü okumak için."
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Millî Mücadele’yi iki tanıklıkla okumak",
+    "description": "Yakın tarih okumasına başlayanlar için önce kronoloji, ardından iki farklı anlatıcının metni.",
+    "books": [
+      {
+        "id": "milli-mucadele-1919-1922",
+        "why": "Olaylara ortak bir kronolojik çerçeve kurmak için."
+      },
+      {
+        "id": "nutuk",
+        "why": "Mustafa Kemal’in belge ve olay seçimini izlemek için."
+      },
+      {
+        "id": "istiklal-harbimiz",
+        "why": "Doğu Cephesi ve Karabekir’in bakışını karşılaştırmak için."
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Mitoloji ve inanç tarihi",
+    "description": "Sözlü anlatıyla ritüel arasındaki ilişkiyi araştırmak isteyen okurlar için.",
+    "books": [
+      {
+        "id": "dakikalar-icinde-turk-mitolojisi",
+        "why": "Başlıca anlatı ve kavramlarla tanışmak için."
+      },
+      {
+        "id": "turk-mitolojisi",
+        "why": "Motifleri farklı geleneklerde karşılaştırmak için."
+      },
+      {
+        "id": "tarihte-ve-bugun-samanizm-materyaller-ve-arastirmalar",
+        "why": "Ritüel ve inanç kayıtlarının nasıl derlendiğini görmek için."
+      }
+    ]
+  },
+  {
+    "kind": "guide",
+    "title": "Selçuklu araştırmalarına giriş",
+    "description": "Genel dönem bilgisi edinip kaynak neşrine ve kurum tarihine ilerlemek isteyen okurlar için.",
+    "books": [
+      {
+        "id": "anadolu-nun-fethi-selcuklular-donemi",
+        "why": "Anadolu’ya yönelen hareketleri harita üzerinde izleyin. Ardından kurum tarihine ve kaynak metinlere geçin."
+      },
+      {
+        "id": "selcuklular-tarihi-ve-medeniyeti",
+        "why": "Siyaset ve medeniyet başlıklarını birlikte görmek için."
+      },
+      {
+        "id": "islam-kaynaklarina-gore-malazgirt-savasi-metinler-ve-cevirileri",
+        "why": "Bir savaşın farklı kaynaklara nasıl geçtiğini değerlendirmek için."
+      },
+      {
+        "id": "turkiye-selcuklularinda-ordu",
+        "why": "Askerî kurumlara odaklanan tematik bir araştırmayı okumak için."
+      }
+    ]
+  }
+]

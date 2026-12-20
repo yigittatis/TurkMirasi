@@ -1,0 +1,74 @@
+[
+  {
+    "title": "Türk tamgaları",
+    "category": "İşaretler",
+    "image": "img/tamgalar.jpg",
+    "alt": "Taşa kazınmış temsili geometrik işaret",
+    "summary": "Tamgalar, aidiyeti veya mülkiyeti belirtmek üzere hayvan, eşya ve kaya gibi yüzeylerde kullanılabildi. Aynı biçimin nerede ve hangi tarihte görüldüğü, yorumu için önemlidir.",
+    "source": "https://dergipark.org.tr/tr/pub/millifolklor/article/689980",
+    "url": "kultur/tamgalar.html"
+  },
+  {
+    "title": "Göktürk alfabesi",
+    "category": "Yazı",
+    "image": "img/alfabe.jpg",
+    "alt": "Bozkırda Orhun yazıtlarından esinlenen taş anıt",
+    "summary": "Orhun yazıtları, Eski Türkçenin anıtsal örneklerini korur. Yazıtlarda hükümdarlık, halk ve siyasî deneyim üzerine ifadeler bulunur.",
+    "source": "https://whc.unesco.org/en/list/1081/",
+    "url": "kultur/alfabe.html"
+  },
+  {
+    "title": "Eski Türklerde günlük yaşam",
+    "category": "Gündelik hayat",
+    "image": "img/gunluk-yasam.jpg",
+    "alt": "Gün ışığında bozkırda keçe yurt",
+    "summary": "Bozkırda pastoral yaşam, mevsimlik hareketlilik ve hayvancılıkla şekillenebildi. Orhun Vadisi’ndeki farklı yerleşim kalıntıları bölgenin kullanım çeşitliliğini gösterir.",
+    "source": "https://whc.unesco.org/en/list/1081/",
+    "url": "kultur/gunluk-yasam.html"
+  },
+  {
+    "title": "Türk kültüründe at",
+    "category": "Gündelik hayat",
+    "image": "img/at.jpg",
+    "alt": "Bozkırda koşum takımları bulunan at",
+    "summary": "At, ulaşımda ve hayvancılıkta önemliydi. Bazı kurganlardaki koşum takımları ve at kalıntıları, atın törensel önemine de işaret eder.",
+    "source": "https://dergipark.org.tr/tr/pub/atb/article/1900348",
+    "url": "kultur/at.html"
+  },
+  {
+    "title": "Bozkurt sembolü",
+    "category": "Semboller",
+    "image": "img/kurt-sembol.jpg",
+    "alt": "Taşlık arazide duran gri kurt",
+    "summary": "Kurt, bazı köken anlatılarında soyun devamını temsil eder. Motifin anlamı anlatıldığı destana ve kullanıldığı döneme göre değişir.",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968",
+    "url": "kultur/kurt-sembol.html"
+  },
+  {
+    "title": "Hayat Ağacı sembolü",
+    "category": "Semboller",
+    "image": "img/agac-sembol.jpg",
+    "alt": "Dokumada canlandırılmış dallı ağaç motifi",
+    "summary": "Ağaç biçimi, Anadolu Selçuklu sanatında stilize dallar ve eşlik eden hayvanlarla birlikte görülebilir. Tek bir anlam bütün örnekleri açıklamaz.",
+    "source": "https://dergipark.org.tr/tr/pub/ttkbelleten/article/1198778",
+    "url": "kultur/agac-sembol.html"
+  },
+  {
+    "title": "Nevruz geleneği",
+    "category": "Gelenekler",
+    "image": "img/nevruz.jpg",
+    "alt": "Açık havada çiçekler ve baharı kutlayan insanlar",
+    "summary": "Nevruz, bahar ve yeni yıl çevresinde birçok topluluğun paylaştığı bir gelenektir. Kutlamalarda yemek, ziyaret ve toplu etkinlikler bölgeye göre değişir.",
+    "source": "https://ich.unesco.org/doc/src/ITH-09-4.COM-CONF.209-13-Rev.2-EN.pdf#page=14",
+    "url": "kultur/nevruz.html"
+  },
+  {
+    "title": "Geleneksel sanat ve motifler",
+    "category": "Sanat",
+    "image": "img/sanat.jpg",
+    "alt": "Lacivert ve turkuaz geometrik çini deseni",
+    "summary": "Geometrik ve bitkisel biçimler mimaride ve farklı malzemelerde yeniden yorumlanır. Ebru da su üzerinde oluşturulan desenlerin kâğıda aktarıldığı bir başka sanat geleneğidir.",
+    "source": "https://ich.unesco.org/en/RL/traditional-turkish-art-of-ebru-00644",
+    "url": "kultur/sanat.html"
+  }
+]

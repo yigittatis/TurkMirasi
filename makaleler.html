@@ -1,0 +1,92 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Makaleler ve Arama | Türk Mirası</title>
+  <meta name="description" content="Türk Mirası koleksiyonlarının tümünde Türkçe arama yapın ve site içi makalelere ulaşın.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/arsiv.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Makaleler ve Arama | Türk Mirası">
+  <meta property="og:description" content="Türk Mirası koleksiyonlarının tümünde Türkçe arama yapın ve site içi makalelere ulaşın.">
+  <meta property="og:image" content="https://yigittatis.github.io/TurkMirasi/img/bozkurt.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Makaleler ve Arama","description":"Türk Mirası koleksiyonlarının tümünde Türkçe arama yapın ve site içi makalelere ulaşın.","url":"https://yigittatis.github.io/TurkMirasi/makaleler.html","inLanguage":"tr"}</script>
+  <link rel="canonical" href="https://yigittatis.github.io/TurkMirasi/makaleler.html">
+  <meta property="og:url" content="https://yigittatis.github.io/TurkMirasi/makaleler.html">
+</head>
+<body class="gallery-makaleler">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""><span>TÜRK MİRASI</span></a>
+    <nav id="navigation" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarih.html">Tarih</a>
+      <a href="mitoloji.html">Mitoloji</a>
+      <a href="kultur.html">Kültür</a>
+      <details class="nav-more"><summary>Arşiv</summary><div class="nav-dropdown">
+        <a href="sinema.html">Sinema</a>
+        <a href="halk-muzigi.html">Müzik</a>
+        <a href="sozluk.html">Sözlük</a>
+        <a href="atlas.html">Atlas</a>
+        <a href="gokturk-alfabesi.html">Göktürk Alfabesi</a>
+        <a href="kitaplar.html">Kitap Önerileri</a>
+        <a href="tarihciler.html">Türk Tarihçileri</a>
+        <a href="komutanlar.html">Türk Komutanları</a>
+        <a href="destanlar.html">Destanlar</a>
+        <a href="quiz.html">Bilgi Yarışması</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="iletisim.html">İletişim</a>
+      </div></details>
+      <a href="makaleler.html" aria-current="page">Makaleler</a>
+      <a href="index.html#koleksiyonlar">Keşfet</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-button search-button" href="makaleler.html#arama" aria-label="Sitede ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a>
+      <a class="icon-button search-button" href="makaleler.html#favoriler" aria-label="Favoriler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></a>
+      <button type="button" id="theme" class="icon-button" aria-label="Koyu tema" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button type="button" id="menu" class="icon-button menu-button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="icerik" tabindex="-1">
+<section class="page-hero">
+  <div class="wrap page-heading">
+    <div class="page-title"><p class="eyebrow">Tüm koleksiyonlar</p>
+  <h1>Makaleler ve Arama</h1></div>
+    <div class="page-intro"><p>Türk Mirası koleksiyonlarının tümünde Türkçe arama yapın ve site içi makalelere ulaşın.</p></div>
+  </div>
+  <figure class="page-art"><figcaption>Temsilî canlandırma</figcaption></figure>
+</section>
+<section class="wrap section" id="arama" data-archive="">
+  <h2>Site genelinde ara</h2>
+  <div class="filters archive-filters" id="archive-filters" hidden>
+    <label>Arama<input type="search" id="archive-search" placeholder="Bir ad veya konu yazın"></label>
+    <label>Kategori<select id="archive-category"><option value="">Tümü</option></select></label>
+    <label class="archive-favorite-filter" id="favoriler"><input type="checkbox" id="archive-favorite"> Yalnızca favorilerim</label>
+
+
+  </div>
+  <p id="archive-feedback" class="favorite-status" role="status"></p>
+  <div id="archive-status" class="status" role="status">Yükleniyor…</div>
+<div id="archive-list" aria-busy="true" class="cards"></div>
+  <noscript><ul><li><a href="tarih/hun.html">Asya Hun Devleti</a></li><li><a href="tarih/gokturkler.html">Göktürk Kağanlığı</a></li><li><a href="tarih/uygur.html">Uygur Kağanlığı</a></li><li><a href="tarih/buyuk-selcuklu.html">Büyük Selçuklu Devleti</a></li><li><a href="tarih/anadolu-selcuklu.html">Anadolu Selçuklu Devleti</a></li><li><a href="tarih/osmanli.html">Osmanlı Devleti</a></li><li><a href="tarih/cumhuriyet.html">Türkiye Cumhuriyeti</a></li><li><a href="mitoloji/tengri.html">Tengri</a></li><li><a href="mitoloji/umay-ana.html">Umay Ana</a></li><li><a href="mitoloji/erlik.html">Erlik Han</a></li><li><a href="mitoloji/bozkurt.html">Bozkurt</a></li><li><a href="mitoloji/tulpar.html">Tulpar</a></li><li><a href="mitoloji/simurg.html">Simurg</a></li><li><a href="mitoloji/hayat-agaci.html">Hayat Ağacı</a></li><li><a href="mitoloji/ergenekon.html">Ergenekon’un Dağ ve Demir Motifleri</a></li><li><a href="destanlar/ergenekon.html">Ergenekon Destanı</a></li><li><a href="mitoloji/tureyis.html">Türeyiş anlatısı</a></li><li><a href="destanlar/tureyis.html">Türeyiş anlatısı</a></li><li><a href="kultur/tamgalar.html">Türk tamgaları</a></li><li><a href="kultur/alfabe.html">Göktürk alfabesi</a></li><li><a href="kultur/gunluk-yasam.html">Eski Türklerde günlük yaşam</a></li><li><a href="kultur/at.html">Türk kültüründe at</a></li><li><a href="kultur/kurt-sembol.html">Bozkurt sembolü</a></li><li><a href="kultur/agac-sembol.html">Hayat Ağacı sembolü</a></li><li><a href="kultur/nevruz.html">Nevruz geleneği</a></li><li><a href="kultur/sanat.html">Geleneksel sanat ve motifler</a></li><li><a href="tarih/erken-bozkir.html">Erken bozkır toplulukları</a></li><li><a href="tarih/avrupa-hunlari.html">Avrupa Hunları</a></li><li><a href="tarih/karahanlilar.html">Karahanlılar</a></li><li><a href="tarih/gazneliler.html">Gazneliler</a></li><li><a href="tarih/harezmsahlar.html">Harezmşahlar</a></li><li><a href="tarih/mete-han.html">Mete Han</a></li><li><a href="tarih/bilge-kagan.html">Bilge Kağan</a></li><li><a href="tarih/alparslan.html">Alparslan</a></li><li><a href="tarih/orhun-yazitlari.html">Orhun Yazıtları</a></li><li><a href="tarih/dandanakan.html">Dandanakan Savaşı</a></li><li><a href="tarih/kosedag.html">Kösedağ Savaşı</a></li><li><a href="tarih/divanu-lugatit-turk.html">Dîvânu Lugâti’t-Türk</a></li><li><a href="tarih/kutadgu-bilig.html">Kutadgu Bilig</a></li><li><a href="mitoloji/yer-su.html">Yer-Su</a></li><li><a href="mitoloji/tepegoz.html">Tepegöz</a></li><li><a href="mitoloji/ulu-ay.html">Ay motifi</a></li><li><a href="mitoloji/altin-yay.html">Altın yay ve gümüş oklar</a></li><li><a href="destanlar/oguz-kagan.html">Oğuz Kağan Destanı</a></li><li><a href="destanlar/goc.html">Göç Destanı</a></li><li><a href="destanlar/manas.html">Manas Destanı</a></li><li><a href="destanlar/dede-korkut.html">Dede Korkut anlatıları</a></li><li><a href="destanlar/alp-er-tunga.html">Alp Er Tunga anlatıları</a></li><li><a href="destanlar/bamsi-beyrek.html">Bamsı Beyrek Boyu</a></li><li><a href="destanlar/basat.html">Basat’ın Tepegöz’ü Öldürdüğü Boy</a></li><li><a href="destanlar/bogac-han.html">Boğaç Han Boyu</a></li><li><a href="sozluk/kut.html">Kut</a></li><li><a href="sozluk/tore.html">Töre</a></li><li><a href="sozluk/il.html">İl</a></li><li><a href="sozluk/kagan.html">Kağan</a></li><li><a href="sozluk/yabgu.html">Yabgu</a></li><li><a href="sozluk/alp.html">Alp</a></li><li><a href="sozluk/bilig.html">Bilig</a></li><li><a href="sozluk/bitig.html">Bitig</a></li><li><a href="sozluk/tamga.html">Tamga</a></li><li><a href="sozluk/boru.html">Börü</a></li><li><a href="sozluk/sav.html">Sav</a></li><li><a href="sozluk/sagu.html">Sagu</a></li><li><a href="sozluk/kopuz.html">Kopuz</a></li><li><a href="sozluk/yurt.html">Yurt</a></li><li><a href="sozluk/oymak.html">Oymak</a></li><li><a href="sinema/susuz-yaz.html">Susuz Yaz</a></li><li><a href="sinema/uzak.html">Uzak</a></li><li><a href="sinema/iklimler.html">İklimler</a></li><li><a href="sinema/uc-maymun.html">Üç Maymun</a></li><li><a href="sinema/bir-zamanlar-anadoluda.html">Bir Zamanlar Anadolu’da</a></li><li><a href="sinema/kis-uykusu.html">Kış Uykusu</a></li><li><a href="sinema/ahlat-agaci.html">Ahlat Ağacı</a></li><li><a href="sinema/kuru-otlar-ustune.html">Kuru Otlar Üstüne</a></li><li><a href="sinema/koza.html">Koza</a></li><li><a href="halk-muzigi/uzun-ince-bir-yoldayim.html">Uzun İnce Bir Yoldayım</a></li><li><a href="halk-muzigi/asik-veysel.html">Âşık Veysel</a></li><li><a href="halk-muzigi/neset-ertas.html">Neşet Ertaş</a></li><li><a href="halk-muzigi/mahzuni-serif.html">Âşık Mahzuni Şerif</a></li><li><a href="halk-muzigi/baglama.html">Bağlama</a></li><li><a href="halk-muzigi/kemence.html">Karadeniz kemençesi</a></li><li><a href="halk-muzigi/kaval.html">Kaval</a></li><li><a href="halk-muzigi/kabak-kemane.html">Kabak kemane</a></li><li><a href="halk-muzigi/davul.html">Davul</a></li><li><a href="halk-muzigi/zurna.html">Zurna</a></li><li><a href="mitoloji/bozok-ucok.html">Bozok ve Üçok</a></li><li><a href="mitoloji/irk-bitig.html">Irk Bitig’de hayvanlar</a></li><li><a href="halk-muzigi/kara-toprak.html">Kara Toprak</a></li><li><a href="halk-muzigi/yalan-dunya.html">Yalan Dünya</a></li><li><a href="halk-muzigi/teke-yoresi.html">Teke yöresinde müzik</a></li><li><a href="sinema/hababam-sinifi.html">Hababam Sınıfı</a></li><li><a href="sinema/kedi.html">Kedi</a></li><li><a href="sinema/canakkale-1915.html">Çanakkale 1915</a></li></ul></noscript>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""> Türk Mirası</a>
+  <p>CEN303 Web Mobil Programlama · Final Projesi</p>
+  <div class="footer-links">
+    <a href="makaleler.html">Makaleler</a>
+    <a href="quiz.html">Bilgi yarışması</a>
+    <a href="iletisim.html">İletişim</a>
+  </div>
+</div></footer>
+</body>
+</html>

@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+<title id="title">Abaası için temsilî çizim</title>
+<defs><linearGradient id="ground" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#211b22"/><stop offset="1" stop-color="#151519"/></linearGradient><radialGradient id="glow" cx="47%" cy="28%" r="55%"><stop stop-color="#ba8a61"/><stop offset="1" stop-color="#211b22" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="400" fill="url(#ground)"/><rect width="720" height="400" fill="url(#glow)"/>
+<circle cx="398" cy="78.5" r="29.5" fill="#ba8a61" opacity=".56"/>
+<path d="M0 0h212l44 67 35 43-69 104-32 123 60 63H0ZM720 0H511l-65 131 38 91-22 110-58 68h316Z" fill="#30262d" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M1 325q180 16 356-15t362 27v63H1Z" fill="#503c39" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 22h131m414 356h131" stroke="#c59983" stroke-opacity=".54" stroke-width="2"/>
+</svg>

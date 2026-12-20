@@ -1,0 +1,404 @@
+[
+  {
+    "id": "hun",
+    "title": "Asya Hunları (Xiongnu)",
+    "years": "MÖ 3. yüzyıl sonlarından itibaren",
+    "url": "tarih/hun.html",
+    "summary": "Kuzey Moğolistan’daki seçili gömü alanları, Xiongnu seçkinlerinin maddi kültürünü ve geniş değişim ağlarını örnekler.",
+    "points": [
+      {
+        "name": "Noin Ula · Süjigt",
+        "lat": 48.56,
+        "lon": 106.51,
+        "kind": "Arkeolojik alan",
+        "note": "Kuzey Moğolistan’daki seçkin mezarları, farklı bölgelerden gelen dokuma ve başka eşyalarla bilinir.",
+        "source": "https://whc.unesco.org/en/documents/223778"
+      }
+    ]
+  },
+  {
+    "id": "bati-hun",
+    "title": "Batı Hun İmparatorluğu",
+    "years": "MS 48–216 (geleneksel tarihleme)",
+    "url": "tarih/bati-hun.html",
+    "summary": "Başkent veya devlet sınırı kesinleştirilemedi. Ordos, güney Xiongnu bağlamını anlamak için yaklaşık coğrafi referanstır.",
+    "points": [
+      {
+        "name": "Ordos çevresi",
+        "lat": 39.3,
+        "lon": 108.4,
+        "kind": "Yaklaşık bölge",
+        "note": "Güney Xiongnu bağlamı için bölgesel gösterim.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612788/"
+      }
+    ]
+  },
+  {
+    "id": "avrupa-hunlari",
+    "title": "Avrupa Hunları",
+    "years": "4–5. yüzyıl",
+    "url": "tarih/avrupa-hunlari.html",
+    "summary": "Orta Tuna havzası, Attila dönemi çevresinde bölgesel bir coğrafi referans olarak gösterilir.",
+    "points": [
+      {
+        "name": "Orta Tuna havzası",
+        "lat": 47.45,
+        "lon": 19.1,
+        "kind": "Yaklaşık bölge",
+        "note": "Havzanın işaretlenen konumu bölgesel bir referanstır. Attila’nın sarayının kesin konumunu belirtmez.",
+        "source": "https://www.britannica.com/topic/Hun-people"
+      }
+    ]
+  },
+  {
+    "id": "ak-hun",
+    "title": "Ak Hun İmparatorluğu",
+    "years": "5. yüzyıl ortaları – yaklaşık 560",
+    "url": "tarih/ak-hun.html",
+    "summary": "Tohâristan, Eftalit tarihinin merkezî bölgelerinden biridir.",
+    "points": [
+      {
+        "name": "Belh",
+        "lat": 36.76,
+        "lon": 66.9,
+        "kind": "Tarihî kent",
+        "note": "Kuzey Afganistan’daki Belh, Tohâristan’ın coğrafi referans noktasıdır.",
+        "source": "https://www.iranicaonline.org/articles/khorasan-iii-historical-geography-in-the-late-sasanid-early-islamic-periods/"
+      }
+    ]
+  },
+  {
+    "id": "gokturkler",
+    "title": "Göktürk Kağanlığı",
+    "years": "552–8. yüzyıl ortaları",
+    "url": "tarih/gokturkler.html",
+    "summary": "Orhun ve çevresindeki 8. yüzyıl yazıtları, özellikle İkinci Türk Kağanlığı’nın kendi dilinden kayıtlar sunar.",
+    "points": [
+      {
+        "name": "Hoşo Saydam",
+        "lat": 47.56,
+        "lon": 102.84,
+        "kind": "Anıt alanı",
+        "note": "Kül Tigin ve Bilge Kağan anıtları, Orhun Vadisi’ndeki aynı kültürel peyzajın yakın noktalarındadır.",
+        "source": "https://whc.unesco.org/en/list/1081/"
+      },
+      {
+        "name": "Tonyukuk yazıt alanı",
+        "lat": 47.69,
+        "lon": 107.46,
+        "kind": "Anıt alanı",
+        "note": "Orhun anıtlarının doğusunda, Tuul havzasındaki yazıtlar Tonyukuk’un kendi anlatısını içerir.",
+        "source": "https://www.cambridge.org/core/journals/bulletin-of-the-school-of-oriental-and-african-studies/article/abs/the-tonyukuk-inscription/9B0E29558FEBDDB2BA3DBA5EBF312168"
+      }
+    ]
+  },
+  {
+    "id": "avar",
+    "title": "Avar Kağanlığı",
+    "years": "567/568 – 9. yüzyıl başları",
+    "url": "tarih/avar.html",
+    "summary": "Karpat Havzası ve Tuna–Tisa arası kağanlığın önemli yerleşim alanlarıydı.",
+    "points": [
+      {
+        "name": "Tuna–Tisa arası",
+        "lat": 46.9,
+        "lon": 19.7,
+        "kind": "Yaklaşık bölge",
+        "note": "Karpat Havzası’ndaki yerleşim alanlarına bölgesel referans.",
+        "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9042794/"
+      }
+    ]
+  },
+  {
+    "id": "hazar",
+    "title": "Hazar Kağanlığı",
+    "years": "7. yüzyıl ortaları – 10. yüzyıl sonları",
+    "url": "tarih/hazar.html",
+    "summary": "Aşağı İdil ile Hazar Denizi’nin kuzeyi kağanlığın ticaret coğrafyasını anlamaya yardım eder.",
+    "points": [
+      {
+        "name": "Aşağı İdil",
+        "lat": 46.8,
+        "lon": 48,
+        "kind": "Yaklaşık bölge",
+        "note": "İtil’in kesin yeri tartışmalı olduğu için İdil havzası bölgesel olarak gösterilir.",
+        "source": "https://islamansiklopedisi.org.tr/hazarlar"
+      }
+    ]
+  },
+  {
+    "id": "uygur",
+    "title": "Uygur Kağanlığı",
+    "years": "744/745–840",
+    "url": "tarih/uygur.html",
+    "summary": "Ordu Balık, Uygur Kağanlığı’nın Orhun Vadisi’ndeki kentleşme ve yönetim mirasının başlıca örneğidir.",
+    "points": [
+      {
+        "name": "Ordu Balık",
+        "lat": 47.4316,
+        "lon": 102.6591,
+        "kind": "Başkent kalıntısı",
+        "note": "Har Balgas adıyla da bilinen yerleşimin sur ve yapı kalıntıları, Uygur döneminin şehir yaşamını yansıtır.",
+        "source": "https://publications.dainst.org/journals/joga/article/download/4166/7914#page=3"
+      }
+    ]
+  },
+  {
+    "id": "karahanlilar",
+    "title": "Karahanlılar",
+    "years": "9. yüzyıl ortaları–1212",
+    "url": "tarih/karahanlilar.html",
+    "summary": "Çuy havzası ile Kâşgar, hanedanın değişen siyasî ağırlık merkezlerinden ikisini gösterir.",
+    "points": [
+      {
+        "name": "Balasagun çevresi",
+        "lat": 42.75,
+        "lon": 75.25,
+        "kind": "Tarihî merkez",
+        "note": "Burana kalıntılarıyla ilişkilendirilen merkez Çuy vadisindedir.",
+        "source": "https://whc.unesco.org/en/list/1442/"
+      },
+      {
+        "name": "Kâşgar",
+        "lat": 39.47,
+        "lon": 75.99,
+        "kind": "Tarihî merkez",
+        "note": "Doğu Karahanlı yönetiminde etkili merkezlerdendi. Havza ve dağ geçitleri arasındaki konumu ticaret bakımından önemlidir.",
+        "source": "https://islamansiklopedisi.org.tr/karahanlilar"
+      }
+    ]
+  },
+  {
+    "id": "gazneliler",
+    "title": "Gazneliler",
+    "years": "963–1186",
+    "url": "tarih/gazneliler.html",
+    "summary": "Gazne ve Lahor arasındaki mesafe, hanedanın Horasan’daki kayıplardan sonra yöneldiği doğu coğrafyasını anlamaya yardım eder.",
+    "points": [
+      {
+        "name": "Gazne",
+        "lat": 33.55,
+        "lon": 68.42,
+        "kind": "Hanedan merkezi",
+        "note": "Bugünkü Afganistan’daki Gazne, hanedanın adını aldığı yönetim merkezidir.",
+        "source": "https://islamansiklopedisi.org.tr/gazneliler"
+      },
+      {
+        "name": "Lahor",
+        "lat": 31.55,
+        "lon": 74.35,
+        "kind": "Geç dönem merkezi",
+        "note": "Hanedanın son döneminde Pencap’taki başlıca yönetim merkezlerinden biri oldu.",
+        "source": "https://islamansiklopedisi.org.tr/gazneliler"
+      }
+    ]
+  },
+  {
+    "id": "buyuk-selcuklu",
+    "title": "Büyük Selçuklu Devleti",
+    "years": "1040–1157",
+    "url": "tarih/buyuk-selcuklu.html",
+    "summary": "Horasan, İran platosu ve Irak’taki seçili merkezler hanedanın farklı dönemlerdeki siyasî ağırlığını gösterir.",
+    "points": [
+      {
+        "name": "Nişabur",
+        "lat": 36.21,
+        "lon": 58.8,
+        "kind": "Erken merkez",
+        "note": "Horasan’da, Dandanakan öncesi ve sonrasındaki Selçuklu hâkimiyetinin önemli duraklarından biri.",
+        "source": "https://islamansiklopedisi.org.tr/selcuklular"
+      },
+      {
+        "name": "Merv",
+        "lat": 37.66,
+        "lon": 62.18,
+        "kind": "Tarihî merkez",
+        "note": "Murgab deltasındaki vaha, Sultan Sencer döneminin siyasî merkeziydi.",
+        "source": "https://whc.unesco.org/en/list/886/"
+      },
+      {
+        "name": "İsfahan",
+        "lat": 32.65,
+        "lon": 51.67,
+        "kind": "Tarihî merkez",
+        "note": "Melikşah döneminde yönetim açısından öne çıkan şehir, İran platosundaki ağlara bağlıydı.",
+        "source": "https://islamansiklopedisi.org.tr/selcuklular"
+      }
+    ]
+  },
+  {
+    "id": "anadolu-selcuklu",
+    "title": "Anadolu Selçuklu Devleti",
+    "years": "1075–1308",
+    "url": "tarih/anadolu-selcuklu.html",
+    "summary": "İznik ve Konya, yönetim merkezinin batıdan İç Anadolu’ya geçişini, Kayseri ise şehirler arası ağı örnekler.",
+    "points": [
+      {
+        "name": "Konya",
+        "lat": 37.87,
+        "lon": 32.48,
+        "kind": "Yönetim merkezi",
+        "note": "Anadolu Selçuklu yönetiminin uzun süreli merkezi. Alâeddin Tepesi çevresinde dönemin önemli yapıları bulunur.",
+        "source": "https://islamansiklopedisi.org.tr/selcuklular"
+      },
+      {
+        "name": "İznik",
+        "lat": 40.43,
+        "lon": 29.72,
+        "kind": "Erken merkez",
+        "note": "Süleyman Şah döneminde ilk yönetim merkeziydi. Birinci Haçlı Seferi sırasında 1097’de Selçuklu denetiminden çıktı.",
+        "source": "https://islamansiklopedisi.org.tr/selcuklular"
+      },
+      {
+        "name": "Kayseri",
+        "lat": 38.72,
+        "lon": 35.49,
+        "kind": "Tarihî şehir",
+        "note": "Medreseler ve ticaret yollarıyla Anadolu Selçuklu şehir ağının önemli noktalarından biri.",
+        "source": "https://islamansiklopedisi.org.tr/selcuklular"
+      }
+    ]
+  },
+  {
+    "id": "harezmsahlar",
+    "title": "Harezmşahlar",
+    "years": "1097–1231",
+    "url": "tarih/harezmsahlar.html",
+    "summary": "Aşağı Ceyhun çevresindeki Ürgenç, tarım, ticaret ve yönetimin nehir havzası etrafında nasıl yoğunlaştığını gösterir.",
+    "points": [
+      {
+        "name": "Köne Ürgenç",
+        "lat": 42.33,
+        "lon": 59.15,
+        "kind": "Tarihî merkez",
+        "note": "Bugünkü Türkmenistan’da bulunan kalıntılar, Orta Çağ Harezm’inin şehir ve mimarlık mirasını taşır.",
+        "source": "https://whc.unesco.org/en/list/1199/"
+      }
+    ]
+  },
+  {
+    "id": "altin-orda",
+    "title": "Altın Orda Devleti",
+    "years": "1240’lar – 1502",
+    "url": "tarih/altin-orda.html",
+    "summary": "İdil havzasında Saray şehirleri, ticaret ve yönetimin başlıca odaklarındandı.",
+    "points": [
+      {
+        "name": "Saray çevresi",
+        "lat": 47.2,
+        "lon": 47.45,
+        "kind": "Yaklaşık bölge",
+        "note": "Aşağı İdil ve Aktübe boyunca Saray şehirleriyle ilişkilendirilen çevre.",
+        "source": "https://islamansiklopedisi.org.tr/saray--sehir"
+      }
+    ]
+  },
+  {
+    "id": "osmanli",
+    "title": "Osmanlı Devleti",
+    "years": "Yaklaşık 1300–1922",
+    "url": "tarih/osmanli.html",
+    "summary": "Bursa, Edirne ve İstanbul, Osmanlı siyasetinin Anadolu ile Rumeli arasında gelişen merkezlerini gösterir.",
+    "points": [
+      {
+        "name": "İstanbul",
+        "lat": 41.01,
+        "lon": 28.98,
+        "kind": "İmparatorluk merkezi",
+        "note": "1453’te alınan kent imparatorluğun yönetim merkezi oldu.",
+        "source": "https://whc.unesco.org/en/list/356/"
+      },
+      {
+        "name": "Bursa",
+        "lat": 40.19,
+        "lon": 29.06,
+        "kind": "Erken merkez",
+        "note": "Hanlar, külliyeler ve ilk Osmanlı hükümdarlarının türbeleri erken Osmanlı kent yaşamını gösterir.",
+        "source": "https://whc.unesco.org/en/list/1452/"
+      },
+      {
+        "name": "Edirne",
+        "lat": 41.68,
+        "lon": 26.56,
+        "kind": "Rumeli merkezi",
+        "note": "İstanbul’un fethinden önce önemli bir yönetim merkezi olan kent, Rumeli yollarına erişim sağlıyordu.",
+        "source": "https://islamansiklopedisi.org.tr/osmanlilar"
+      }
+    ]
+  },
+  {
+    "id": "timur",
+    "title": "Timur İmparatorluğu",
+    "years": "1370–1507",
+    "url": "tarih/timur.html",
+    "summary": "Semerkant ile Herat, Timurlu siyaset ve kültürünün ayrı dönemlerde öne çıkan merkezleridir.",
+    "points": [
+      {
+        "name": "Semerkant",
+        "lat": 39.65,
+        "lon": 66.97,
+        "kind": "İmparatorluk merkezi",
+        "note": "UNESCO listesindeki tarihî Timurlu kentinin referans noktası.",
+        "source": "https://whc.unesco.org/en/list/00603/maps/"
+      },
+      {
+        "name": "Herat",
+        "lat": 34.35,
+        "lon": 62.2,
+        "kind": "Hanedan merkezi",
+        "note": "Şâhruh devrinin yönetim ve kültür merkezi.",
+        "source": "https://islamansiklopedisi.org.tr/timurlular"
+      }
+    ]
+  },
+  {
+    "id": "babur",
+    "title": "Babür İmparatorluğu",
+    "years": "1526–1858",
+    "url": "tarih/babur.html",
+    "summary": "Agra ve Delhi, hanedanın Kuzey Hindistan’daki önemli merkezleridir.",
+    "points": [
+      {
+        "name": "Agra",
+        "lat": 27.18,
+        "lon": 78.02,
+        "kind": "İmparatorluk merkezi",
+        "note": "Bâbürlü sarayının ve Agra Kalesi’nin bulunduğu kent.",
+        "source": "https://whc.unesco.org/en/list/251/"
+      },
+      {
+        "name": "Delhi",
+        "lat": 28.66,
+        "lon": 77.24,
+        "kind": "İmparatorluk merkezi",
+        "note": "Şah Cihan döneminin Kızıl Kale çevresindeki yönetim merkezi.",
+        "source": "https://whc.unesco.org/en/list/231/"
+      }
+    ]
+  },
+  {
+    "id": "cumhuriyet",
+    "title": "Türkiye Cumhuriyeti",
+    "years": "1923–günümüz",
+    "url": "tarih/cumhuriyet.html",
+    "summary": "Millî Mücadele’nin örgütlenmesi ile Cumhuriyet yönetiminin kurulması farklı şehirlerde gerçekleşen aşamalardır.",
+    "points": [
+      {
+        "name": "Ankara",
+        "lat": 39.94,
+        "lon": 32.86,
+        "kind": "Başkent",
+        "note": "TBMM 1920’de burada açıldı. Ankara 1923’te başkent oldu.",
+        "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf"
+      },
+      {
+        "name": "Sivas",
+        "lat": 39.75,
+        "lon": 37.02,
+        "kind": "Kongre şehri",
+        "note": "Eylül 1919’da toplanan Sivas Kongresi, Millî Mücadele’nin örgütlenmesindeki aşamalardan biriydi.",
+        "source": "https://islamansiklopedisi.org.tr/sivas-kongresi"
+      }
+    ]
+  }
+]

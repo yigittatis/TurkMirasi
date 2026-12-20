@@ -1,0 +1,361 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kitap Önerileri | Türk Mirası</title>
+  <meta name="description" content="Türk tarihi, kültürü ve mitolojisi üzerine kaynaklı okuma önerileri.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/kitaplar.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Kitap Önerileri | Türk Mirası">
+  <meta property="og:description" content="Türk tarihi, kültürü ve mitolojisi üzerine kaynaklı okuma önerileri.">
+  <meta property="og:image" content="https://yigittatis.github.io/TurkMirasi/img/bozkurt.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Kitap Önerileri","description":"Türk tarihi, kültürü ve mitolojisi üzerine kaynaklı okuma önerileri.","url":"https://yigittatis.github.io/TurkMirasi/kitaplar.html","inLanguage":"tr"}</script>
+  <link rel="canonical" href="https://yigittatis.github.io/TurkMirasi/kitaplar.html">
+  <meta property="og:url" content="https://yigittatis.github.io/TurkMirasi/kitaplar.html">
+</head>
+<body class="gallery-kitaplar">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""><span>TÜRK MİRASI</span></a>
+    <nav id="navigation" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarih.html">Tarih</a>
+      <a href="mitoloji.html">Mitoloji</a>
+      <a href="kultur.html">Kültür</a>
+      <details class="nav-more active-section"><summary>Arşiv</summary><div class="nav-dropdown">
+        <a href="sinema.html">Sinema</a>
+        <a href="halk-muzigi.html">Müzik</a>
+        <a href="sozluk.html">Sözlük</a>
+        <a href="atlas.html">Atlas</a>
+        <a href="gokturk-alfabesi.html">Göktürk Alfabesi</a>
+        <a href="kitaplar.html" aria-current="page">Kitap Önerileri</a>
+        <a href="tarihciler.html">Türk Tarihçileri</a>
+        <a href="komutanlar.html">Türk Komutanları</a>
+        <a href="destanlar.html">Destanlar</a>
+        <a href="quiz.html">Bilgi Yarışması</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="iletisim.html">İletişim</a>
+      </div></details>
+      <a href="makaleler.html">Makaleler</a>
+      <a href="index.html#koleksiyonlar">Keşfet</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-button search-button" href="makaleler.html#arama" aria-label="Sitede ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a>
+      <a class="icon-button search-button" href="makaleler.html#favoriler" aria-label="Favoriler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></a>
+      <button type="button" id="theme" class="icon-button" aria-label="Koyu tema" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button type="button" id="menu" class="icon-button menu-button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="icerik" tabindex="-1">
+<section class="page-hero">
+  <div class="wrap page-heading">
+    <div class="page-title"><p class="eyebrow">Araştırma koleksiyonu</p>
+  <h1>Türk Tarihi Kütüphanesi</h1></div>
+    <div class="page-intro"><p>Türk tarihi, kültürü ve edebiyatı üzerine kaynaklı bir okuma arşivi.</p>
+    <p id="book-total" class="book-card-meta">158 kitap</p><a class="button secondary" href="#kutuphane">Kataloğu incele</a>
+    <a class="button secondary" href="#okuma-rehberleri">Okuma rehberleri</a></div>
+  </div>
+  <figure class="page-art"><figcaption>Temsilî canlandırma</figcaption></figure>
+</section>
+
+<section class="wrap section" id="kutuphane" aria-labelledby="book-archive-title">
+  <h2 id="book-archive-title">Dijital Tarih Kütüphanesi</h2>
+  <div class="filters" id="book-filters" hidden>
+    <label>Kitap veya yazar<input id="book-search" type="search" placeholder="Kitap, yazar veya konu"></label>
+    <label>Dönem<select id="book-period"><option value="">Tüm dönemler</option></select></label>
+    <label>Kategori<select id="book-category"><option value="">Tüm kategoriler</option></select></label>
+    <label>Okuma seviyesi<select id="book-level"><option value="">Tüm seviyeler</option></select></label>
+    <label>Eser türü<select id="book-type"><option value="">Tüm türler</option></select></label>
+    <label>Sıralama<select id="book-sort"><option value="">Katalog sırası</option><option value="title">Kitap adı</option><option value="author">Yazar</option><option value="year">Yayın yılı</option><option value="level">Okuma seviyesi</option></select></label>
+    <label>Okuma listem<select id="book-reading-filter"><option value="">Tüm kitaplar</option><option value="saved">Listemdeki kitaplar</option><option value="want">Okumak istiyorum</option><option value="reading">Şu anda okuyorum</option><option value="read">Okudum</option></select></label>
+    <label class="check"><input id="book-favorite" type="checkbox"> Yalnızca favoriler</label>
+  </div>
+  <p class="collection-meta">Okuma durumları bu tarayıcıda saklanır. Okuma seviyeleri kütüphanenin editoryal değerlendirmesidir.</p>
+  <p id="book-catalog-status" class="status" role="status">Yükleniyor…</p>
+  <p id="book-feedback" class="favorite-status" role="status"></p>
+  <section id="book-detail" hidden aria-label="Kitap detay görünümü"></section>
+  <div id="book-catalog-list" aria-busy="true" class="cards"></div>
+  <button class="button secondary archive-more" id="book-more" type="button" hidden>Daha fazla göster</button>
+</section>
+<section class="wrap section" id="kitap-koleksiyonlari" hidden><h2>Tematik koleksiyonlar</h2><div class="book-editorial-list"></div></section>
+<section class="wrap section" id="okuma-rehberleri" hidden><h2>Okuma rehberleri</h2><div class="book-editorial-list"></div></section>
+<noscript><section class="wrap section" aria-label="Kitap Önerileri"><div class="cards">
+    <article class="card body collection-entry" id="turk-mitolojisi">
+    <header class="book-cover">
+      <p class="eyebrow">Türk mitolojisi</p>
+      <h2>Türk Mitolojisi I</h2>
+      <p class="collection-meta">Bahaeddin Ögel · Millî Eğitim Bakanlığı Yayınları · Akademik</p>
+    </header>
+    <div class="catalog-description">
+      <p>Bahaeddin Ögel’in destan ve motifleri karşılaştırmalı olarak ele alan çalışması. Motiflerin farklı anlatı geleneklerinde nasıl değiştiğini izlemek için mitoloji koleksiyonuyla birlikte okuyun.</p>
+      <p><a href="mitoloji.html">İlgili içeriği oku</a></p>
+      <p><a href="https://kutuphane.ttk.gov.tr/details?id=790153&materialType=KT">Türk Tarih Kurumu kütüphane kaydı</a></p>
+    </div>
+  </article>
+    <article class="card body collection-entry" id="oguzlar">
+    <header class="book-cover">
+      <p class="eyebrow">Genel Türk tarihi</p>
+      <h2>Oğuzlar (Türkmenler)</h2>
+      <p class="collection-meta">Faruk Sümer · Türk Tarih Kurumu Yayınları · Akademik</p>
+    </header>
+    <div class="catalog-description">
+      <p>Faruk Sümer’in Oğuzların tarihini, boy teşkilatını ve destanlarını ele alan eseri. Boy adlarını, siyasî örgütlenmeyi ve destan geleneğini birbirinden ayırarak okumaya elverişli bir başvuru çalışması.</p>
+      <p><a href="destanlar.html">İlgili içeriği oku</a></p>
+      <p><a href="https://www.ttk.gov.tr/karekod/oguzlar.pdf">Türk Tarih Kurumu yayın künyesi</a></p>
+    </div>
+  </article>
+    <article class="card body collection-entry" id="umumi-turk-tarihine-giris">
+    <header class="book-cover">
+      <p class="eyebrow">Genel Türk tarihi</p>
+      <h2>Umumî Türk Tarihine Giriş, I</h2>
+      <p class="collection-meta">A. Zeki Velidî Togan · İstanbul Üniversitesi Edebiyat Fakültesi, 1970 · Akademik</p>
+    </header>
+    <div class="catalog-description">
+      <p>En eski dönemlerden 16. yüzyıla uzanan tarih anlatısı. Orta Asya ve Anadolu tarihini uzun bir zaman aralığında ilişkilendirmek isteyen okurlar için.</p>
+      <p><a href="tarih.html">İlgili içeriği oku</a></p>
+      <p><a href="https://kutuphane.ttk.gov.tr/details?id=507825&amp;materialType=KT">Türk Tarih Kurumu kitap künyesi</a></p>
+    </div>
+  </article>
+    <article class="card body collection-entry" id="selcuklular-zamaninda-turkiye">
+    <header class="book-cover">
+      <p class="eyebrow">Selçuklular</p>
+      <h2>Selçuklular Zamanında Türkiye</h2>
+      <p class="collection-meta">Osman Turan · Orta</p>
+    </header>
+    <div class="catalog-description">
+      <p>Alp Arslan’dan Osman Gazi’ye uzanan siyasî tarih. Anadolu Selçuklularını komşu siyasî oluşumlarla birlikte okumak için.</p>
+      <p><a href="tarih/anadolu-selcuklu.html">İlgili içeriği oku</a></p>
+      <p><a href="https://kutuphane.ttk.gov.tr/search?field=author&amp;filter=authkey_perso_name_auth_name%3A%22Turan%2C+Osman%2C+1914-1978.%22&amp;query=%22Turan%2C+Osman%2C+1914-1978.%22">Türk Tarih Kurumu yazar kataloğu</a></p>
+    </div>
+  </article>
+    <article class="card body collection-entry" id="selcuklu-vesikalari">
+    <header class="book-cover">
+      <p class="eyebrow">Selçuklular</p>
+      <h2>Türkiye Selçukluları Hakkında Resmî Vesikalar</h2>
+      <p class="collection-meta">Osman Turan · Akademik</p>
+    </header>
+    <div class="catalog-description">
+      <p>Selçuklu belgelerinin metinlerini, tercümelerini ve araştırma bölümlerini içeren eser. Belge neşri ile tarihsel yorumun nasıl birlikte yürüdüğünü görmek için.</p>
+      <p><a href="tarih/anadolu-selcuklu.html">İlgili içeriği oku</a></p>
+      <p><a href="https://kutuphane.ttk.gov.tr/search?field=author&amp;filter=authkey_perso_name_auth_name%3A%22Turan%2C+Osman%2C+1914-1978.%22&amp;query=%22Turan%2C+Osman%2C+1914-1978.%22">Türk Tarih Kurumu yazar kataloğu</a></p>
+    </div>
+  </article>
+    <article class="card body collection-entry" id="nutuk">
+    <header class="book-cover">
+      <p class="eyebrow">Cumhuriyet tarihi</p>
+      <h2>Nutuk (1919–1927), Bugünkü Dille</h2>
+      <p class="collection-meta">Mustafa Kemal Atatürk · Atatürk Araştırma Merkezi · Başlangıç</p>
+    </header>
+    <div class="catalog-description">
+      <p>Millî Mücadele ve Cumhuriyet’in ilk yıllarını dönemin aktörlerinden birinin gözünden anlatan birincil kaynak. Özgün metne geçmeden önce olayların sırasını takip etmek için günümüz Türkçesiyle hazırlanmış baskı.</p>
+      <p><a href="tarih/cumhuriyet.html">İlgili içeriği oku</a></p>
+      <p><a href="https://atam.gov.tr/kitaplar/nutuk-1919-1927-bugunku-dille/">Atatürk Araştırma Merkezi yayın kaydı</a></p>
+    </div>
+  </article>
+    <article class="card body collection-entry" id="osmanli-iktisadi-sosyal-tarih">
+    <header class="book-cover">
+      <p class="eyebrow">Osmanlı tarihi</p>
+      <h2>An Economic and Social History of the Ottoman Empire, 1300–1914</h2>
+      <p class="collection-meta">Halil İnalcık ve Donald Quataert (ed.) · Cambridge University Press, 1994 · Akademik</p>
+    </header>
+    <div class="catalog-description">
+      <p>Osmanlı İmparatorluğu’nun ekonomi ve toplum tarihi üzerine ortak çalışma. Ticarî ağları, toplumsal kurumları ve ekonomik dönüşümleri dönemlere ayırarak okumak için.</p>
+      <p><a href="tarih/osmanli.html">İlgili içeriği oku</a></p>
+      <p><a href="https://assets.cambridge.org/97805213/43152/excerpt/9780521343152_excerpt.pdf">Cambridge University Press yayın künyesi</a></p>
+    </div>
+  </article>
+  <article class="card body collection-entry" id="selcuklular-tarihi-ve-medeniyeti">
+    <header class="book-cover">
+      <p class="eyebrow">Selçuklu tarihi</p>
+      <h2>Selçuklular Tarihi ve Türk-İslâm Medeniyeti</h2>
+      <p class="collection-meta">Osman Turan · Turan Neşriyat Yurdu, 1969 · Akademik</p>
+    </header>
+    <div class="catalog-description">
+      <p>Osman Turan’ın Selçuklu siyasî tarihi ile Türk-İslâm medeniyetini birlikte ele alan çalışması. Selçuklu dönemini siyasî olayların yanında kurumlar ve kültür üzerinden okumak isteyenler için. Künye 1969 tarihli ikinci baskıya aittir.</p>
+      <p><a href="tarihciler.html#osman-turan">Osman Turan profili</a></p>
+      <p><a href="https://kutuphane.ttk.gov.tr/details?id=604351&amp;materialType=KT">Türk Tarih Kurumu kütüphane kaydı</a></p>
+    </div>
+  </article>
+</div></section></noscript>
+
+<div class="wrap section"><details class="archive-directory"><summary>Kitaplar A–Z</summary><ul>
+    <li><a href="kitaplar/osmanli-iktisadi-sosyal-tarih.html">An Economic and Social History of the Ottoman Empire, 1300–1914</a></li>
+    <li><a href="kitaplar/anadolu-beylikleri-ve-akkoyunlu-karakoyunlu-devletleri.html">Anadolu Beylikleri ve Akkoyunlu, Karakoyunlu Devletleri</a></li>
+    <li><a href="kitaplar/anadoluda-asiretler-cemaatler-oymaklar-1453-1650.html">Anadolu’da Aşiretler, Cemaatler, Oymaklar (1453–1650)</a></li>
+    <li><a href="kitaplar/anadoluda-turkmen-asiretleri-bozulus-turkmenleri-1540-1640.html">Anadolu’da Türkmen Aşiretleri: Bozulus Türkmenleri 1540–1640</a></li>
+    <li><a href="kitaplar/anadolu-nun-fethi-selcuklular-donemi.html">Anadolu’nun Fethi: Selçuklular Dönemi</a></li>
+    <li><a href="kitaplar/ataturk-ve-turkiye-cumhuriyeti-tarihi-kronolojisi-1918-1938.html">Atatürk ve Türkiye Cumhuriyeti Tarihi Kronolojisi (1918–1938)</a></li>
+    <li><a href="kitaplar/avrupa-hun-imparatorlugu.html">Avrupa Hun İmparatorluğu • Kitap</a></li>
+    <li><a href="kitaplar/babailer-isyani.html">Babailer İsyanı</a></li>
+    <li><a href="kitaplar/balkan-harbi-sirasinda-rumeli-den-turk-gocleri.html">Balkan Harbi Sırasında Rumeli’den Türk Göçleri</a></li>
+    <li><a href="kitaplar/between-two-worlds-the-construction-of-the-ottoman-state.html">Between Two Worlds: The Construction of the Ottoman State</a></li>
+    <li><a href="kitaplar/bozkirin-kaganliklari-hunlar-tabgaclar-gokturkler-uygurlar.html">Bozkırın Kağanlıkları: Hunlar, Tabgaçlar, Göktürkler, Uygurlar</a></li>
+    <li><a href="kitaplar/bozkurtlar-diriliyor.html">Bozkurtlar Diriliyor</a></li>
+    <li><a href="kitaplar/bozkurtlarin-olumu.html">Bozkurtların Ölümü</a></li>
+    <li><a href="kitaplar/bugunku-turkili-turkistan-ve-yakin-tarihi-bati-ve-kuzey-turkistan.html">Bugünkü Türkili (Türkistan) ve Yakın Tarihi: Batı ve Kuzey Türkistan</a></li>
+    <li><a href="kitaplar/buyuk-hun-imparatorlugu-tarihi.html">Büyük Hun İmparatorluğu Tarihi</a></li>
+    <li><a href="kitaplar/buyuk-selcuklu-imparatorlugu-tarihi.html">Büyük Selçuklu İmparatorluğu Tarihi</a></li>
+    <li><a href="kitaplar/buyuk-taarruz-daglarda-tek-tek-atesler-yaniyordu.html">Büyük Taarruz: Dağlarda Tek Tek Ateşler Yanıyordu</a></li>
+    <li><a href="kitaplar/cumhuriyet-doneminde-turkiye-de-tarihcilik-ve-tarih-yayinciligi-sempozyumu-bildiriler.html">Cumhuriyet Döneminde Türkiye’de Tarihçilik ve Tarih Yayıncılığı Sempozyumu: Bildiriler</a></li>
+    <li><a href="kitaplar/canakkaleye-yuruyus.html">Çanakkale’ye Yürüyüş</a></li>
+    <li><a href="kitaplar/cankaya-atay.html">Çankaya</a></li>
+    <li><a href="kitaplar/cin-elcisi-wang-yen-te-nin-uygur-seyahatnamesi.html">Çin Elçisi Wang Yen-Te’nin Uygur Seyahatnamesi</a></li>
+    <li><a href="kitaplar/cin-kaynaklarina-gore-eski-turk-boylari.html">Çin Kaynaklarına Göre Eski Türk Boyları</a></li>
+    <li><a href="kitaplar/cin-kaynaklarinda-turkler-eski-t-ang-tarihi-194a.html">Çin Kaynaklarında Türkler: Eski T’ang Tarihi 194a</a></li>
+    <li><a href="kitaplar/dakikalar-icinde-turk-mitolojisi.html">Dakikalar İçinde Türk Mitolojisi</a></li>
+    <li><a href="kitaplar/dalkavuklar-gecesi.html">Dalkavuklar Gecesi</a></li>
+    <li><a href="kitaplar/deli-kurt.html">Deli Kurt</a></li>
+    <li><a href="kitaplar/devlet-ana.html">Devlet Ana</a></li>
+    <li><a href="kitaplar/dusturname-i-enveri-medhal.html">Düstûrnâme-i Enverî: Medhal</a></li>
+    <li><a href="kitaplar/edebiyat-arastirmalari.html">Edebiyat Araştırmaları</a></li>
+    <li><a href="kitaplar/en-nasir-muhammed-devri-memluk-turk-devleti.html">en-Nâsır Muhammed Devri Memlûk Türk Devleti</a></li>
+    <li><a href="kitaplar/eski-orta-asya-turk-devletleri-nde-aile.html">Eski Orta Asya Türk Devletleri’nde Aile</a></li>
+    <li><a href="kitaplar/eski-turk-dini-tarihi.html">Eski Türk Dini Tarihi</a></li>
+    <li><a href="kitaplar/eski-turk-tarihi-turklerin-kokeni-yonetimleri-ve-cin-ile-iliskileri.html">Eski Türk Tarihi: Türklerin Kökeni, Yönetimleri ve Çin ile İlişkileri</a></li>
+    <li><a href="kitaplar/eski-turklerde-sehircilik.html">Eski Türklerde Şehircilik</a></li>
+    <li><a href="kitaplar/ezbere-yasayanlar-vazgecemedigimiz-aliskanliklarimizin-kokenleri.html">Ezbere Yaşayanlar: Vazgeçemediğimiz Alışkanlıklarımızın Kökenleri</a></li>
+    <li><a href="kitaplar/fatih-devri-uzerinde-tetkikler-ve-vesikalar-i.html">Fatih Devri Üzerinde Tetkikler ve Vesikalar I</a></li>
+    <li><a href="kitaplar/fatih-sultan-mehmed-dogu-nun-ve-bati-nin-efendisi.html">Fâtih Sultan Mehmed: Doğu’nun ve Batı’nın Efendisi</a></li>
+    <li><a href="kitaplar/gazavat-i-sultan-murad-b-mehemmed-han.html">Gazavât-ı Sultân Murâd b. Mehemmed Hân</a></li>
+    <li><a href="kitaplar/gazneliler-devleti-tarihi.html">Gazneliler Devleti Tarihi</a></li>
+    <li><a href="kitaplar/gok-turkler.html">Gök-Türkler</a></li>
+    <li><a href="kitaplar/gokboru-nun-izinde-kadim-turklerin-topraklarinda.html">Gökbörü’nün İzinde: Kadim Türklerin Topraklarında</a></li>
+    <li><a href="kitaplar/harezmsahlar-devleti-tarihi.html">Harezmşahlar Devleti Tarihi</a></li>
+    <li><a href="kitaplar/hicri-835-tarihli-suret-i-defter-i-sancak-i-arvanid.html">Hicrî 835 Tarihli Sûret-i Defter-i Sancak-i Arvanid</a></li>
+    <li><a href="kitaplar/ibn-fadlans-reisebericht.html">Ibn Faḍlān’s Reisebericht</a></li>
+    <li><a href="kitaplar/ikinci-adam.html">İkinci Adam</a></li>
+    <li><a href="kitaplar/ikinci-dunya-savasi-nda-turk-diplomasisi.html">İkinci Dünya Savaşı’nda Türk Diplomasisi</a></li>
+    <li><a href="kitaplar/islam-kaynaklarina-gore-malazgirt-savasi-metinler-ve-cevirileri.html">İslâm Kaynaklarına Göre Malazgirt Savaşı: Metinler ve Çevirileri</a></li>
+    <li><a href="kitaplar/islamiyetten-once-turk-kultur-tarihi.html">İslâmiyetten Önce Türk Kültür Tarihi</a></li>
+    <li><a href="kitaplar/istiklal-harbimiz.html">İstiklâl Harbimiz</a></li>
+    <li><a href="kitaplar/istiklal-vatanimda-bir-tek-dusman-kalmasin.html">İstiklal: Vatanımda Bir Tek Düşman Kalmasın</a></li>
+    <li><a href="kitaplar/kadim-turkler-eski-dunyanin-hakimleri.html">Kadim Türkler: Eski Dünyanın Hâkimleri</a></li>
+    <li><a href="kitaplar/kalmuk-istilasi-ve-turk-dunyasina-etkileri.html">Kalmuk İstilası ve Türk Dünyasına Etkileri</a></li>
+    <li><a href="kitaplar/kanuni-sultan-suleyman-ve-zamanu.html">Kanuni Sultan Süleyman ve Zamanu</a></li>
+    <li><a href="kitaplar/kanunname-i-sultani-ber-muceb-i-orf-i-osmani.html">Kānunnāme-i Sultanī ber Mūceb-i Örf-i Osmānī</a></li>
+    <li><a href="kitaplar/kara-koyunlular-baslangictan-cihan-saha-kadar.html">Kara Koyunlular: Başlangıçtan Cihan-şah’a Kadar</a></li>
+    <li><a href="kitaplar/karahanli-devlet-teskilati.html">Karahanlı Devlet Teşkilatı</a></li>
+    <li><a href="kitaplar/kasgarli-mahmud-a-gore-xi-yuzyilda-turk-dunyasi.html">Kaşgarlı Mahmud’a Göre XI. Yüzyılda Türk Dünyası</a></li>
+    <li><a href="kitaplar/kipcak-uruk-ve-boylari.html">Kıpçak Uruk ve Boyları</a></li>
+    <li><a href="kitaplar/kirgizlar-ve-kipcaklar.html">Kırgızlar ve Kıpçaklar</a></li>
+    <li><a href="kitaplar/kirim-tatarlarinda-milli-kimlik-ve-milli-hareketler-1905-1916.html">Kırım Tatarlarında Millî Kimlik ve Millî Hareketler (1905–1916)</a></li>
+    <li><a href="kitaplar/kim-var-imis-biz-burada-yog-iken.html">Kim Var İmiş Biz Burada Yoğ İken</a></li>
+    <li><a href="kitaplar/konya-selcuklu-devri-yapi-kitabeleri.html">Konya Selçuklu Devri Yapı Kitabeleri</a></li>
+    <li><a href="kitaplar/kok-tengrinin-cocuklari-avrasya-bozkirlarinda-islam-oncesi-turk-tarihi.html">Kök Tengri’nin Çocukları: Avrasya Bozkırlarında İslâm Öncesi Türk Tarihi</a></li>
+    <li><a href="kitaplar/kubad-abad-sarayinda-selcuklu-cam-sanati.html">Kubad-abad Sarayında Selçuklu Cam Sanatı</a></li>
+    <li><a href="kitaplar/enver-pasa-aydemir.html">Makedonya’dan Orta Asya’ya Enver Paşa</a></li>
+    <li><a href="kitaplar/milli-mucadele-1919-1922.html">Millî Mücadele (1919–1922)</a></li>
+    <li><a href="kitaplar/mir-atu-z-zaman-fi-tarihi-l-ayan-da-selcuklular.html">Mir’âtü’z-Zamân fî Târîhi’l-Âyân’da Selçuklular</a></li>
+    <li><a href="kitaplar/mogol-istilasi-devrinde-turkistan.html">Moğol İstilâsı Devrinde Türkistan</a></li>
+    <li><a href="kitaplar/musameretu-l-ahbar-mogollar-zamaninda-turkiye-selcuklulari-tarihi.html">Müsâmeretü’l-Ahbâr: Moğollar Zamanında Türkiye Selçukluları Tarihi</a></li>
+    <li><a href="kitaplar/nutuk.html">Nutuk (1919–1927), Bugünkü Dille</a></li>
+    <li><a href="kitaplar/oguzlar.html">Oğuzlar (Türkmenler)</a></li>
+    <li><a href="kitaplar/on-iki-hayvanli-turk-takvimi.html">On İki Hayvanlı Türk Takvimi</a></li>
+    <li><a href="kitaplar/orhon-yazitlari.html">Orhon Yazıtları</a></li>
+    <li><a href="kitaplar/orta-asya-turk-tarihi-arastirmalari.html">Orta Asya Türk Tarihi Araştırmaları</a></li>
+    <li><a href="kitaplar/osmancik.html">Osmancık</a></li>
+    <li><a href="kitaplar/osmanli-devlet-teskilatinda-defterhane-i-amire-xvi-xviii-yuzyillar.html">Osmanlı Devlet Teşkilatında Defterhâne-i Âmire (XVI–XVIII. Yüzyıllar)</a></li>
+    <li><a href="kitaplar/osmanli-devleti-teskilatina-medhal.html">Osmanlı Devleti Teşkilâtına Medhal</a></li>
+    <li><a href="kitaplar/osmanli-devleti-teskilatindan-kapukulu-ocaklari.html">Osmanlı Devleti Teşkilâtından Kapukulu Ocakları</a></li>
+    <li><a href="kitaplar/osmanli-devletinin-ilmiye-teskilati.html">Osmanlı Devleti’nin İlmiye Teşkilâtı</a></li>
+    <li><a href="kitaplar/osmanli-devleti-nin-kurulusu.html">Osmanlı Devleti’nin Kuruluşu</a></li>
+    <li><a href="kitaplar/osmanli-devletinin-merkez-ve-bahriye-teskilati.html">Osmanlı Devleti’nin Merkez ve Bahriye Teşkilâtı</a></li>
+    <li><a href="kitaplar/osmanli-devletinin-saray-teskilati.html">Osmanlı Devleti’nin Saray Teşkilâtı</a></li>
+    <li><a href="kitaplar/osmanli-hakimiyetinde-ortadogu-ve-balkanlar.html">Osmanlı Hâkimiyetinde Ortadoğu ve Balkanlar</a></li>
+    <li><a href="kitaplar/osmanli-imparatorlugu-toplum-ve-ekonomi.html">Osmanlı İmparatorluğu: Toplum ve Ekonomi</a></li>
+    <li><a href="kitaplar/osmanli-imparatorlugu-nun-guney-siyaseti-habes-eyaleti.html">Osmanlı İmparatorluğu’nun Güney Siyaseti: Habeş Eyaleti</a></li>
+    <li><a href="kitaplar/osmanli-imparatorlugunda-devlet-ve-ekonomi.html">Osmanlı İmparatorluğunda Devlet ve Ekonomi</a></li>
+    <li><a href="kitaplar/osmanli-imparatorlugunda-ilk-nufus-sayimi-1831.html">Osmanlı İmparatorluğunda İlk Nüfus Sayımı 1831</a></li>
+    <li><a href="kitaplar/osmanli-tarihi.html">Osmanlı Tarihi</a></li>
+    <li><a href="kitaplar/osmanli-dan-cumhuriyet-e-muhacir-komisyonlari-ve-faaliyetleri-1860-1923.html">Osmanlı’dan Cumhuriyet’e Muhacir Komisyonları ve Faaliyetleri, 1860–1923</a></li>
+    <li><a href="kitaplar/osmanlilarda-ulasim-ve-haberlesme-menziller.html">Osmanlılarda Ulaşım ve Haberleşme (Menziller)</a></li>
+    <li><a href="kitaplar/ottoman-population-1830-1914-demographic-and-social-characteristics.html">Ottoman Population, 1830–1914: Demographic and Social Characteristics</a></li>
+    <li><a href="kitaplar/pecenekler.html">Peçenekler</a></li>
+    <li><a href="kitaplar/prut-seferi-ve-barisi-1123-1711.html">Prut Seferi ve Barışı, 1123 (1711)</a></li>
+    <li><a href="kitaplar/ruh-adam.html">Ruh Adam</a></li>
+    <li><a href="kitaplar/rusya-tarihi-baslangictan-1917ye-kadar.html">Rusya Tarihi: Başlangıçtan 1917’ye Kadar</a></li>
+    <li><a href="kitaplar/sari-saltik-heterodoks-islam-in-balkanlar-daki-destani-oncusu.html">Sarı Saltık: Heterodoks İslâm’ın Balkanlar’daki Destanî Öncüsü</a></li>
+    <li><a href="kitaplar/selcuklu-devletleri-tarihi-siyaset-teskilat-ve-kultur.html">Selçuklu Devletleri Tarihi: Siyaset, Teşkilât ve Kültür</a></li>
+    <li><a href="kitaplar/selcuklu-tarihi-arastirmalari.html">Selçuklu Tarihi Araştırmaları</a></li>
+    <li><a href="kitaplar/selcuklular-devrinde-dogu-anadolu-da-turk-beylikleri.html">Selçuklular Devrinde Doğu Anadolu’da Türk Beylikleri</a></li>
+    <li><a href="kitaplar/selcuklular-tarihi-ve-medeniyeti.html">Selçuklular Tarihi ve Türk-İslâm Medeniyeti</a></li>
+    <li><a href="kitaplar/selcuklular-ve-bizans.html">Selçuklular ve Bizans</a></li>
+    <li><a href="kitaplar/selcuklular-zamaninda-turkiye.html">Selçuklular Zamanında Türkiye</a></li>
+    <li><a href="kitaplar/selcuklular-da-hukumdarlik-alametleri.html">Selçuklular’da Hükümdarlık Alâmetleri</a></li>
+    <li><a href="kitaplar/selim-iiiun-hatt-i-humayunlari-nizam-i-cedit-1789-1807.html">Selim III’ün Hatt-ı Hümayunları: Nizam-ı Cedit 1789–1807</a></li>
+    <li><a href="kitaplar/sirge-kazasi-dikey-boyutta-bir-yerel-tarih-arastirmasi.html">Sirge Kazası: Dikey Boyutta Bir Yerel Tarih Araştırması</a></li>
+    <li><a href="kitaplar/sivas-kongresi-tutanaklari.html">Sivas Kongresi Tutanakları</a></li>
+    <li><a href="kitaplar/son-imparatorluk-osmanli.html">Son İmparatorluk Osmanlı</a></li>
+    <li><a href="kitaplar/son-kizilbas-sah-ismail.html">Son Kızılbaş Şah İsmail</a></li>
+    <li><a href="kitaplar/sultan-i-alaeddin-keykubad-devri-turkiye-selcuklu-devleti-siyasi-tarihi.html">Sultan I. Alâeddîn Keykubad Devri Türkiye Selçuklu Devleti Siyasî Tarihi</a></li>
+    <li><a href="kitaplar/sultan-meliksah-devrinde-buyuk-selcuklu-imparatorlugu.html">Sultan Melikşah Devrinde Büyük Selçuklu İmparatorluğu</a></li>
+    <li><a href="kitaplar/sultanin-casuslari-16-yuzyilda-istihbarat-sabotaj-ve-rusvet-aglari.html">Sultanın Casusları: 16. Yüzyılda İstihbarat, Sabotaj ve Rüşvet Ağları</a></li>
+    <li><a href="kitaplar/sultanin-korsanlari-osmanli-akdenizi-nde-gaza-yagma-ve-esaret-1500-1700.html">Sultanın Korsanları: Osmanlı Akdenizi’nde Gazâ, Yağma ve Esaret, 1500–1700</a></li>
+    <li><a href="kitaplar/tabakat-i-nasiri-gazneliler-selcuklular-atabeglikler-ve-harezmsahlar.html">Tabakât-ı Nâsırî: Gazneliler, Selçuklular, Atabeglikler ve Hârezmşâhlar</a></li>
+    <li><a href="kitaplar/tanzimat-devrinde-osmanli-mahalli-idareleri-1840-1880.html">Tanzimat Devrinde Osmanlı Mahallî İdareleri (1840–1880)</a></li>
+    <li><a href="kitaplar/tanzimat-oncesi-osmanli-tarihi-arastirma-rehberi.html">Tanzimat Öncesi Osmanlı Tarihi Araştırma Rehberi</a></li>
+    <li><a href="kitaplar/tarih-nasil-yazilir-tarih-icin-cagdas-bir-metodoloji.html">Tarih Nasıl Yazılır? Tarih İçin Çağdaş Bir Metodoloji</a></li>
+    <li><a href="kitaplar/tarih-nedir.html">Tarih Nedir?</a></li>
+    <li><a href="kitaplar/tarih-hatirlanan-yeniden-canlandirilan-kurgulanan.html">Tarih: Hatırlanan, Yeniden Canlandırılan, Kurgulanan</a></li>
+    <li><a href="kitaplar/tarihte-ayanlar-karaosmanogullari-uzerinde-bir-inceleme.html">Tarihte Âyânlar: Karaosmanoğulları Üzerinde Bir İnceleme</a></li>
+    <li><a href="kitaplar/tarihte-usul.html">Tarihte Usûl</a></li>
+    <li><a href="kitaplar/tarihte-ve-bugun-samanizm-materyaller-ve-arastirmalar.html">Tarihte ve Bugün Şamanizm: Materyaller ve Araştırmalar</a></li>
+    <li><a href="kitaplar/tasa-kazinan-tarih-turklerin-ilk-yazili-belgeleri.html">Taşa Kazınan Tarih: Türklerin İlk Yazılı Belgeleri</a></li>
+    <li><a href="kitaplar/tek-adam.html">Tek Adam: Mustafa Kemal</a></li>
+    <li><a href="kitaplar/the-politicization-of-islam.html">The Politicization of Islam</a></li>
+    <li><a href="kitaplar/turk-devrim-tarihi.html">Türk Devrim Tarihi</a></li>
+    <li><a href="kitaplar/turk-devrimi-ve-hindistan-ozgurluk-hareketi.html">Türk Devrimi ve Hindistan Özgürlük Hareketi</a></li>
+    <li><a href="kitaplar/turk-edebiyati-tarihi-atsiz.html">Türk Edebiyatı Tarihi</a></li>
+    <li><a href="kitaplar/turk-edebiyatinda-ilk-mutasavviflar.html">Türk Edebiyatında İlk Mutasavvıflar</a></li>
+    <li><a href="kitaplar/turk-hakanligi-karahanlilar.html">Türk Hakanlığı (Karahanlılar)</a></li>
+    <li><a href="kitaplar/turk-inanislari-ile-milli-geleneklerinde-renkler-ve-sari-kirmizi-yesil.html">Türk İnanışları ile Millî Geleneklerinde Renkler ve Sarı-Kırmızı-Yeşil</a></li>
+    <li><a href="kitaplar/turk-kultur-tarihine-giris.html">Türk Kültür Tarihine Giriş</a></li>
+    <li><a href="kitaplar/turk-milli-kulturu.html">Türk Millî Kültürü</a></li>
+    <li><a href="kitaplar/turk-mitolojisi.html">Türk Mitolojisi I</a></li>
+    <li><a href="kitaplar/turk-tarihinde-meseleler.html">Türk Tarihinde Meseleler</a></li>
+    <li><a href="kitaplar/turk-ulkusu.html">Türk Ülküsü</a></li>
+    <li><a href="kitaplar/turk-ve-bati-kamuoyunda-milli-mucadele.html">Türk ve Batı Kamuoyunda Millî Mücadele</a></li>
+    <li><a href="kitaplar/turk-yazi-devrimi.html">Türk Yazı Devrimi</a></li>
+    <li><a href="kitaplar/turk-italya-iliskileri.html">Türk-İtalya İlişkileri</a></li>
+    <li><a href="kitaplar/turkiye-cumhuriyeti-ve-turk-devrimi.html">Türkiye Cumhuriyeti ve Türk Devrimi</a></li>
+    <li><a href="kitaplar/turkiye-selcuklu-devleti-tarihi-sultan-i-mesud-donemi.html">Türkiye Selçuklu Devleti Tarihi: Sultan I. Mesud Dönemi</a></li>
+    <li><a href="kitaplar/selcuklu-vesikalari.html">Türkiye Selçukluları Hakkında Resmî Vesikalar</a></li>
+    <li><a href="kitaplar/turkiye-selcuklulari-hukumdari-sultan-i-kilic-arslan.html">Türkiye Selçukluları Hükümdarı Sultan I. Kılıç Arslan</a></li>
+    <li><a href="kitaplar/turkiye-selcuklulari-nda-meslekler.html">Türkiye Selçukluları’nda Meslekler</a></li>
+    <li><a href="kitaplar/turkiye-selcuklularinda-hukumet-vezir-ve-divan.html">Türkiye Selçuklularında Hükümet: Vezîr ve Divân</a></li>
+    <li><a href="kitaplar/turkiye-selcuklularinda-ordu.html">Türkiye Selçuklularında Ordu</a></li>
+    <li><a href="kitaplar/turkiye-nin-yakin-tarihi.html">Türkiye’nin Yakın Tarihi</a></li>
+    <li><a href="kitaplar/turklerde-devlet-anlayisi-13-yuzyil-sonlarina-kadar.html">Türklerde Devlet Anlayışı: 13. Yüzyıl Sonlarına Kadar</a></li>
+    <li><a href="kitaplar/turklerin-dunyasi.html">Türklerin Dünyası</a></li>
+    <li><a href="kitaplar/turklerin-tarihi.html">Türklerin Tarihi</a></li>
+    <li><a href="kitaplar/umumi-turk-tarihine-giris.html">Umumî Türk Tarihine Giriş, I</a></li>
+    <li><a href="kitaplar/xv-ve-xvinci-asirlarda-osmanli-imparatorlugunda-zirai-ekonominin-hukuki-ve-mali-esaslari-kanunlar.html">XV ve XVI’ncı Asırlarda Osmanlı İmparatorluğunda Ziraî Ekonominin Hukukî ve Malî Esasları: Kanunlar</a></li>
+    <li><a href="kitaplar/xvi-asirda-manisa-kazasi.html">XVI. Asırda Manisa Kazası</a></li>
+    <li><a href="kitaplar/xviii-yuzyilda-osmanli-imparatorlugunun-iskan-siyaseti-ve-asiretlerin-yerlestirilmesi.html">XVIII. Yüzyılda Osmanlı İmparatorluğu’nun İskân Siyaseti ve Aşiretlerin Yerleştirilmesi</a></li>
+    <li><a href="kitaplar/yeni-turk-cumhuriyetleri-tarihi.html">Yeni Türk Cumhuriyetleri Tarihi</a></li>
+    <li><a href="kitaplar/yollarin-sonu.html">Yolların Sonu</a></li>
+    <li><a href="kitaplar/yorgun-savasci.html">Yorgun Savaşçı</a></li>
+    <li><a href="kitaplar/z-vitamini.html">Z Vitamini</a></li>
+    <li><a href="kitaplar/zeytindagi.html">Zeytindağı</a></li>
+</ul></details></div>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""> Türk Mirası</a>
+  <p>CEN303 Web Mobil Programlama · Final Projesi</p>
+  <div class="footer-links">
+    <a href="makaleler.html">Makaleler</a>
+    <a href="quiz.html">Bilgi yarışması</a>
+    <a href="iletisim.html">İletişim</a>
+  </div>
+</div></footer>
+</body>
+</html>

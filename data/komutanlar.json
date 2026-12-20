@@ -1,0 +1,2041 @@
+[
+  {
+    "id": "bilge-kagan",
+    "title": "Bilge Kağan",
+    "category": "Eski Türk tarihi",
+    "region": "Göktürk Kağanlığı",
+    "order": 683,
+    "years": "683–734",
+    "rank": "Kağan",
+    "summary": "Kapgan Kağan’ın ardından 716’da tahta çıktı. Oğuz ayaklanmaları sırasında kardeşi Kül Tigin ile birlikte hareket etti. Ölümünden sonra dikilen Orhun yazıtı, kağanlık çevresinin geçmişini nasıl anlattığını gösterir.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Göktürk Kağanlığı Kağan 683–734 Kağan Göktürk Kağanlığı Eski Türk tarihi Göktürkler",
+    "url": "komutan-bilge-kagan.html",
+    "source": "https://islamansiklopedisi.org.tr/dokuz-oguzlar",
+    "verification": "verified",
+    "stateId": "gokturkler",
+    "categories": [
+      "Eski Türk tarihi",
+      "Göktürkler"
+    ],
+    "career": [
+      {
+        "date": "716",
+        "milestone": "Kül Tigin’in desteğiyle kağan oldu.",
+        "source": "https://islamansiklopedisi.org.tr/dokuz-oguzlar"
+      },
+      {
+        "date": "734",
+        "milestone": "Hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/dokuz-oguzlar"
+      }
+    ],
+    "aliases": [],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Kapgan Kağan’ın ardından 716’da tahta çıktı. Oğuz ayaklanmaları sırasında kardeşi Kül Tigin ile birlikte hareket etti. Ölümünden sonra dikilen Orhun yazıtı, kağanlık çevresinin geçmişini nasıl anlattığını gösterir."
+    ]
+  },
+  {
+    "id": "kul-tigin",
+    "title": "Kül Tigin",
+    "category": "Eski Türk tarihi",
+    "region": "Göktürk Kağanlığı",
+    "order": 684,
+    "years": "Ölümü 731",
+    "rank": "Tigin ve komutan",
+    "summary": "Kapgan Kağan’ın hükümdarlığının son yıllarında, kardeşi Bilge ile birlikte Oğuz ayaklanmalarıyla mücadele etti. 732’de dikilen anıtı, askerî olayların yanı sıra kağanlığın topluluğa hitabını korur.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Göktürk Kağanlığı Tigin ve komutan Ölümü 731 Kültigin Kültegin Tigin ve komutan Göktürk Kağanlığı Eski Türk tarihi Göktürkler",
+    "url": "komutan-kul-tigin.html",
+    "source": "https://islamansiklopedisi.org.tr/orhon-yazitlari",
+    "verification": "verified",
+    "stateId": "gokturkler",
+    "categories": [
+      "Eski Türk tarihi",
+      "Göktürkler"
+    ],
+    "aliases": [
+      "Kültigin",
+      "Kültegin"
+    ],
+    "career": [
+      {
+        "date": "716",
+        "milestone": "Bilge Kağan’ın tahta çıkışında belirleyici rol oynadı.",
+        "source": "https://islamansiklopedisi.org.tr/orhon-yazitlari"
+      },
+      {
+        "date": "731",
+        "milestone": "Hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/orhon-yazitlari"
+      },
+      {
+        "date": "732",
+        "milestone": "Adına dikilen anıt tamamlandı.",
+        "source": "https://islamansiklopedisi.org.tr/orhon-yazitlari"
+      }
+    ],
+    "legacy": "Kül Tigin anıtı hem hanedan tarihinin bir anlatısı hem de kağanlık iktidarının kamuya dönük bir ifadesidir. Yazıtın ölümünden sonra hazırlanmış olması, metnin bir komutanın kendi anlatımı olarak okunmasını engeller.",
+    "historianIds": [
+      "ahmet-tasagil"
+    ],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Kapgan Kağan’ın hükümdarlığının son yıllarında, kardeşi Bilge ile birlikte Oğuz ayaklanmalarıyla mücadele etti. 732’de dikilen anıtı, askerî olayların yanı sıra kağanlığın topluluğa hitabını korur."
+    ]
+  },
+  {
+    "id": "alp-arslan",
+    "title": "Sultan Alp Arslan",
+    "category": "Selçuklu dönemi",
+    "region": "Büyük Selçuklu Devleti",
+    "order": 1029,
+    "years": "1029–1072",
+    "rank": "Sultan",
+    "summary": "Tuğrul Bey’in ardından Selçuklu tahtına geçti. 1071’de Malazgirt yakınında IV. Romanos Diogenes’in ordusuyla karşılaştı. Zaferin ardından yapılan antlaşma Bizans’taki taht değişimi nedeniyle uygulanamadı.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Büyük Selçuklu Devleti Sultan 1029–1072 Alparslan Sultan Büyük Selçuklu Devleti Selçuklu dönemi Selçuklular Malazgirt Muharebesi Malazgirt",
+    "url": "komutan-alp-arslan.html",
+    "source": "https://islamansiklopedisi.org.tr/alparslan",
+    "verification": "verified",
+    "stateId": "buyuk-selcuklu",
+    "categories": [
+      "Selçuklu dönemi",
+      "Selçuklular"
+    ],
+    "aliases": [
+      "Alparslan"
+    ],
+    "career": [
+      {
+        "date": "1059",
+        "milestone": "Çağrı Bey’in ölümünden sonra Horasan meliki oldu.",
+        "source": "https://islamansiklopedisi.org.tr/alparslan"
+      },
+      {
+        "date": "1063",
+        "milestone": "Büyük Selçuklu tahtına çıktı.",
+        "source": "https://islamansiklopedisi.org.tr/alparslan"
+      },
+      {
+        "date": "1071",
+        "milestone": "Malazgirt’te Bizans’a karşı Selçuklu kuvvetlerine komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/alparslan"
+      }
+    ],
+    "bookIds": [
+      "islam-kaynaklarina-gore-malazgirt-savasi-metinler-ve-cevirileri"
+    ],
+    "eventIds": [
+      "malazgirt"
+    ],
+    "atlasId": "buyuk-selcuklu",
+    "biography": [
+      "Tuğrul Bey’in ardından Selçuklu tahtına geçti. 1071’de Malazgirt yakınında IV. Romanos Diogenes’in ordusuyla karşılaştı. Zaferin ardından yapılan antlaşma Bizans’taki taht değişimi nedeniyle uygulanamadı."
+    ]
+  },
+  {
+    "id": "meliksah",
+    "title": "Melikşah",
+    "category": "Selçuklu dönemi",
+    "region": "Büyük Selçuklu Devleti",
+    "order": 1055,
+    "years": "1055–1092",
+    "rank": "Sultan",
+    "summary": "Alp Arslan’ın ardından tahta geçti ve Nizâmülmülk’ü vezirlikte tuttu. Anadolu, Suriye ve Irak çevresinde Selçuklu hanedanının farklı kolları ile yerel yöneticilerin siyaseti, onun saltanatının başlıca konuları arasındaydı. 1087’de Bağdat’a girişi, Abbâsî halifesi ile sultan arasındaki siyasî ilişkinin görünür olduğu bir olaydı.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Büyük Selçuklu Devleti Sultan 1055–1092 Sultan Büyük Selçuklu Devleti Selçuklu dönemi Selçuklular",
+    "url": "komutan-meliksah.html",
+    "source": "https://islamansiklopedisi.org.tr/meliksah--buyuk-selcuklu",
+    "verification": "verified",
+    "stateId": "buyuk-selcuklu",
+    "categories": [
+      "Selçuklu dönemi",
+      "Selçuklular"
+    ],
+    "career": [
+      {
+        "date": "1072",
+        "milestone": "Alp Arslan’ın ölümünün ardından Büyük Selçuklu sultanı oldu.",
+        "source": "https://islamansiklopedisi.org.tr/meliksah--buyuk-selcuklu"
+      },
+      {
+        "date": "1092",
+        "milestone": "Hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/meliksah--buyuk-selcuklu"
+      }
+    ],
+    "historianIds": [
+      "ibrahim-kafesoglu"
+    ],
+    "aliases": [],
+    "eventIds": [],
+    "atlasId": "buyuk-selcuklu",
+    "biography": [
+      "Alp Arslan’ın ardından tahta geçti ve Nizâmülmülk’ü vezirlikte tuttu. Anadolu, Suriye ve Irak çevresinde Selçuklu hanedanının farklı kolları ile yerel yöneticilerin siyaseti, onun saltanatının başlıca konuları arasındaydı. 1087’de Bağdat’a girişi, Abbâsî halifesi ile sultan arasındaki siyasî ilişkinin görünür olduğu bir olaydı."
+    ]
+  },
+  {
+    "id": "suleyman-sah",
+    "title": "Kutalmışoğlu Süleyman Şah",
+    "category": "Selçuklu dönemi",
+    "region": "Anadolu Selçuklu Devleti",
+    "order": 1082,
+    "years": "Ölümü 1086",
+    "rank": "Sultan",
+    "summary": "Anadolu’daki Türkmen gruplarının desteğini alarak İznik merkezli bir hâkimiyet kurdu. Bizans’taki taht mücadeleleri sırasında Nikephoros Melissenos ile ittifak yaptı. Daha sonra Çukurova’ya yöneldi, Tarsus ve Adana çevresini ele geçirdi.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Anadolu Selçuklu Devleti Sultan Ölümü 1086 Sultan Anadolu Selçuklu Devleti Selçuklu dönemi Selçuklular",
+    "url": "komutan-suleyman-sah.html",
+    "source": "https://islamansiklopedisi.org.tr/suleyman-sah-i",
+    "verification": "verified",
+    "stateId": "anadolu-selcuklu",
+    "categories": [
+      "Selçuklu dönemi",
+      "Selçuklular"
+    ],
+    "career": [
+      {
+        "date": "1086",
+        "milestone": "Suriye’de Tutuş ile savaş sırasında öldü.",
+        "source": "https://islamansiklopedisi.org.tr/suleyman-sah-i"
+      }
+    ],
+    "aliases": [],
+    "eventIds": [],
+    "atlasId": "anadolu-selcuklu",
+    "biography": [
+      "Anadolu’daki Türkmen gruplarının desteğini alarak İznik merkezli bir hâkimiyet kurdu. Bizans’taki taht mücadeleleri sırasında Nikephoros Melissenos ile ittifak yaptı. Daha sonra Çukurova’ya yöneldi, Tarsus ve Adana çevresini ele geçirdi."
+    ]
+  },
+  {
+    "id": "fatih",
+    "title": "Fatih Sultan Mehmed",
+    "category": "Osmanlı dönemi",
+    "region": "Osmanlı İmparatorluğu",
+    "order": 1432,
+    "years": "1432–1481",
+    "rank": "Padişah",
+    "summary": "İkinci saltanatının başında İstanbul’un kuşatılmasına öncelik verdi. Şehrin 1453’te alınmasından sonra iskân ve imar politikalarıyla İstanbul’u yönetim merkezine dönüştürdü. Sonraki seferler ve yeni kalelerin elde tutulması, Osmanlı askerî yönetiminin gündemini şekillendirdi.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Osmanlı İmparatorluğu Padişah 1432–1481 II. Mehmed Fatih Sultan Mehmet Padişah Osmanlı İmparatorluğu Osmanlı dönemi Osmanlı Devleti İstanbul’un Fethi İstanbul",
+    "url": "komutan-fatih.html",
+    "source": "https://islamansiklopedisi.org.tr/mehmed-ii",
+    "verification": "verified",
+    "stateId": "osmanli",
+    "categories": [
+      "Osmanlı dönemi",
+      "Osmanlı Devleti"
+    ],
+    "aliases": [
+      "II. Mehmed",
+      "Fatih Sultan Mehmet"
+    ],
+    "career": [
+      {
+        "date": "1444",
+        "milestone": "İlk defa Osmanlı tahtına çıktı.",
+        "source": "https://islamansiklopedisi.org.tr/mehmed-ii"
+      },
+      {
+        "date": "1451",
+        "milestone": "İkinci saltanatı başladı.",
+        "source": "https://islamansiklopedisi.org.tr/mehmed-ii"
+      },
+      {
+        "date": "1453",
+        "milestone": "İstanbul Osmanlı yönetimine girdi.",
+        "source": "https://islamansiklopedisi.org.tr/mehmed-ii"
+      },
+      {
+        "date": "1481",
+        "milestone": "Sefer hazırlıkları sırasında hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/mehmed-ii"
+      }
+    ],
+    "bookIds": [
+      "fatih-devri-uzerinde-tetkikler-ve-vesikalar-i"
+    ],
+    "historianIds": [
+      "halil-inalcik"
+    ],
+    "portrait": {
+      "type": "art",
+      "image": "img/komutanlar-7-8/fatih.jpg",
+      "width": 500,
+      "height": 675,
+      "label": "Dönemine ait tarihî resim",
+      "credit": "Gentile Bellini",
+      "date": "1480",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg"
+    },
+    "biography": [
+      "II. Murad, 1444’te tahtı oğlu Mehmed’e bıraktığında yeni hükümdar henüz çocuk yaştaydı. İlk saltanat yılları Balkanlardaki Haçlı tehdidi ve Osmanlı yönetimindeki otorite sorunlarıyla geçti. Babasının geri dönmesinden sonra Mehmed Manisa’ya çekildi. 1451’de ikinci kez tahta çıktığında, iki ayrı saltanat deneyimi arasındaki bu kesinti siyasî tecrübesinin bir parçasıydı.",
+      "İstanbul’un alınması siyasî ve idarî bir dönüşümün başlangıcıydı. Şehir, uzun kuşatma ve önceki yüzyıllardaki nüfus kaybının ardından imar ve iskân tedbirleriyle Osmanlı başkenti haline getirildi. Mehmed’in sonraki döneminde Mora ve Trabzon’a yönelik seferler, Doğu Roma dünyasının eski siyasî merkezlerinin hâkimiyet altına alınması sürecini genişletti. Venedik’le uzayan savaş ise Osmanlı kara hâkimiyetinin deniz siyasetinden bağımsız yürütülemediğini gösterdi."
+    ],
+    "legacy": "Mehmed’in saltanatının etkisini anlamak için İstanbul’un alınmasıyla onu işleyen bir idarî merkeze dönüştürme sürecini birlikte değerlendirmek gerekir. Arşivdeki Halil İnalcık çalışması, dönemin belgeleriyle siyasî gelişmeler arasındaki ilişkiyi incelemek için başlangıç noktasıdır.",
+    "eventIds": [
+      "istanbul-1453"
+    ],
+    "atlasId": "osmanli"
+  },
+  {
+    "id": "barbaros",
+    "title": "Barbaros Hayreddin Paşa",
+    "category": "Osmanlı dönemi",
+    "region": "Osmanlı İmparatorluğu",
+    "order": 1478,
+    "years": "Ölümü 1546",
+    "rank": "Kaptan-ı deryâ",
+    "summary": "Hızır Reis, ağabeyi Oruç ile Batı Akdeniz’de faaliyet gösterdi. Cezayir’deki denizcilik deneyimini Osmanlı hizmetine taşıdı. Preveze’deki 1538 zaferi kaptan-ı deryâlık döneminin başlıca olaylarından biridir.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Osmanlı İmparatorluğu Kaptan-ı deryâ Ölümü 1546 Hızır Reis Kaptan-ı deryâ Osmanlı İmparatorluğu Osmanlı dönemi Osmanlı denizcilik tarihi Osmanlı Devleti Preveze Deniz Muharebesi İyon Denizi",
+    "url": "komutan-barbaros.html",
+    "source": "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa",
+    "verification": "verified",
+    "stateId": "osmanli",
+    "categories": [
+      "Osmanlı dönemi",
+      "Osmanlı denizcilik tarihi",
+      "Osmanlı Devleti"
+    ],
+    "aliases": [
+      "Hızır Reis"
+    ],
+    "career": [
+      {
+        "date": "1538",
+        "milestone": "Preveze’de Osmanlı donanmasına komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa"
+      },
+      {
+        "date": "1546",
+        "milestone": "İstanbul’da öldü.",
+        "source": "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa"
+      }
+    ],
+    "portrait": {
+      "type": "art",
+      "image": "img/komutanlar-7-8/barbaros.jpg",
+      "width": 500,
+      "height": 786,
+      "label": "Dönemine ait tarihî gravür",
+      "credit": "Agostino Veneziano · Herzog Anton Ulrich-Museum",
+      "date": "1535",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Hayreddin_Pasha_(Barbarossa).tif"
+    },
+    "biography": [
+      "Hızır Reis, kardeşi Oruç Reis ile Batı Akdeniz’de faaliyette bulundu. Oruç’un ölümünün ardından Cezayir’deki iktidar mücadelesini sürdürdü ve Osmanlı desteği aldı. Bu ilişki, bir Akdeniz denizcisinin yerel siyasetten İstanbul’daki merkezî deniz yönetimine geçişinin zeminini oluşturdu.",
+      "Kanûnî Sultan Süleyman döneminde Osmanlı donanmasının yönetimini üstlendi. Tunus’un kısa süreliğine ele geçirilmesi ve ardından kaybedilmesi, Kuzey Afrika kıyılarındaki Osmanlı-Habsburg mücadelesinin kalıcı bir dengeden uzak olduğunu gösterir. Preveze’deki başarısından sonra Osmanlı-Fransız iş birliği kapsamında Batı Akdeniz’de görev aldı. Donanmanın Toulon’da kışlaması, askerî faaliyetin diplomatik ilişkiler ve ev sahibi limanlarla birlikte yürütüldüğünü gösterir."
+    ],
+    "eventIds": [
+      "preveze"
+    ],
+    "atlasId": "osmanli"
+  },
+  {
+    "id": "piri-reis",
+    "title": "Pîrî Reis",
+    "category": "Osmanlı dönemi",
+    "region": "Osmanlı İmparatorluğu",
+    "order": 1517,
+    "years": "Ölümü 1554",
+    "rank": "Denizci ve filo komutanı",
+    "summary": "Gelibolu’da doğan Pîrî Reis, Kemal Reis’in yanında denizcilik tecrübesi kazandı. Mısır seferinde bir gemi reisi olarak bulundu ve 1513 tarihli dünya haritasını 1517’de Kahire’de sundu. Rodos seferine de katılan denizcinin Kitâb-ı Bahriyye’si, Akdeniz kıyılarına ilişkin bir tarihsel başvuru kaynağıdır.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "Osmanlı İmparatorluğu Denizci ve filo komutanı Ölümü 1554 Piri Reis Denizci ve filo komutanı Osmanlı İmparatorluğu Osmanlı dönemi Osmanlı denizcilik tarihi Osmanlı Devleti",
+    "url": "komutan-piri-reis.html",
+    "source": "https://islamansiklopedisi.org.tr/piri-reis",
+    "verification": "verified",
+    "stateId": "osmanli",
+    "categories": [
+      "Osmanlı dönemi",
+      "Osmanlı denizcilik tarihi",
+      "Osmanlı Devleti"
+    ],
+    "aliases": [
+      "Piri Reis"
+    ],
+    "career": [
+      {
+        "date": "1513",
+        "milestone": "İlk dünya haritasını hazırladı.",
+        "source": "https://islamansiklopedisi.org.tr/piri-reis"
+      },
+      {
+        "date": "1552",
+        "milestone": "Hint deniz seferinde Osmanlı donanmasına komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/piri-reis"
+      }
+    ],
+    "eventIds": [],
+    "atlasId": "osmanli",
+    "biography": [
+      "Gelibolu’da doğan Pîrî Reis, Kemal Reis’in yanında denizcilik tecrübesi kazandı. Mısır seferinde bir gemi reisi olarak bulundu ve 1513 tarihli dünya haritasını 1517’de Kahire’de sundu. Rodos seferine de katılan denizcinin Kitâb-ı Bahriyye’si, Akdeniz kıyılarına ilişkin bir tarihsel başvuru kaynağıdır."
+    ]
+  },
+  {
+    "id": "kazim-karabekir",
+    "title": "Kâzım Karabekir",
+    "category": "Millî Mücadele",
+    "region": "Türkiye Cumhuriyeti",
+    "order": 1882,
+    "years": "1882–1948",
+    "rank": "Doğu Cephesi Komutanı",
+    "summary": "Millî Mücadele’de Doğu Cephesi’ni yönetti. Kars’ın Ekim 1920’de alınmasının ardından cephedeki askerî gelişmeler Gümrü görüşmelerine yansıdı. Şark Cephesi Komutanlığı sonrasında milletvekili olarak yasama çalışmalarına katıldı.",
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "search": "TBMM Hükûmeti Doğu Cephesi Komutanı 1882–1948 Kazım Karabekir Musa Kâzım Doğu Cephesi Komutanı Türkiye Cumhuriyeti Millî Mücadele Türkiye Cumhuriyeti Kars’ın alınması Kars",
+    "url": "komutan-kazim-karabekir.html",
+    "source": "https://atam.gov.tr/kurtulus-savasi-askeri-ve-siyasi-zaferler/",
+    "verification": "verified",
+    "stateId": "cumhuriyet",
+    "aliases": [
+      "Kazım Karabekir",
+      "Musa Kâzım"
+    ],
+    "sources": [
+      "https://ataturkansiklopedisi.gov.tr/detay/552/K%C3%A2z%C4%B1m-Karabekir-%281882-1948%29"
+    ],
+    "career": [
+      {
+        "date": "1919",
+        "milestone": "Erzurum’daki 15. Kolordunun komutasını üstlendi.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/552/K%C3%A2z%C4%B1m-Karabekir-%281882-1948%29"
+      },
+      {
+        "date": "1920",
+        "milestone": "Doğu Cephesi komutanı olarak görev yaptı.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/552/K%C3%A2z%C4%B1m-Karabekir-%281882-1948%29"
+      },
+      {
+        "date": "1946",
+        "milestone": "TBMM başkanı seçildi.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/552/K%C3%A2z%C4%B1m-Karabekir-%281882-1948%29"
+      }
+    ],
+    "categories": [
+      "Millî Mücadele",
+      "Türkiye Cumhuriyeti"
+    ],
+    "eventIds": [
+      "kars-1920"
+    ],
+    "atlasId": "cumhuriyet",
+    "biography": [
+      "Millî Mücadele’de Doğu Cephesi’ni yönetti. Kars’ın Ekim 1920’de alınmasının ardından cephedeki askerî gelişmeler Gümrü görüşmelerine yansıdı. Şark Cephesi Komutanlığı sonrasında milletvekili olarak yasama çalışmalarına katıldı."
+    ]
+  },
+  {
+    "id": "mete-han",
+    "title": "Mete Han",
+    "category": "Hunlar",
+    "stateId": "hun",
+    "rank": "Asya Hun hükümdarı",
+    "years": "MÖ 209–174",
+    "summary": "Çin kaynaklarının Modu adıyla andığı hükümdarın dönemi, Hun birliğinin bozkırda genişlemesi ve Han hanedanıyla ilişkilerin şekillenmesiyle anılır.",
+    "source": "https://turkoloji.cu.edu.tr/makale_sistem/tum_view.php?id=3820636518",
+    "aliases": [
+      "Modu",
+      "Mo-tun"
+    ],
+    "career": [
+      {
+        "date": "MÖ 209",
+        "milestone": "Hun yönetimini devraldı.",
+        "source": "https://turkoloji.cu.edu.tr/makale_sistem/tum_view.php?id=3820636518"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2000,
+    "url": "komutan-mete-han.html",
+    "verification": "verified",
+    "sources": [
+      "https://www.weltdertuerken.org/assets/images/sempozyum/659ae8fa8fc32585.pdf#page=15"
+    ],
+    "biography": [
+      "Mete’nin hayatı hakkında başlıca yazılı tanıklıklar Çin tarih geleneğinden gelir. Kaynaklarda adı farklı biçimlerde aktarıldığından, günümüz Türkçesindeki Mete adı ile Modu yazımı aynı kişiye işaret eder. Doğum tarihi konusunda güvenilir kesinlik bulunmaz. Hun hükümdarlığını ele geçirmesine ilişkin anlatılar ise Çin sarayının bozkır siyasetine dair tarih yazımı içinde değerlendirilmelidir.",
+      "Mete döneminde Hun birliği komşu bozkır toplulukları üzerinde hâkimiyetini genişletti. Han hanedanıyla ilişkiler askerî karşılaşmaların yanında diplomatik düzenlemelere dayanıyordu. Bu iki ilişki biçimi bir arada incelendiğinde Hun yönetiminin hem bozkırdaki bağlılık ilişkileriyle hem Çin sınırındaki karşılıklı çıkarlarla şekillendiği görülür."
+    ],
+    "region": "Büyük Hun İmparatorluğu (Asya Hun Devleti)",
+    "categories": [
+      "Hunlar"
+    ],
+    "eventIds": [],
+    "atlasId": "hun",
+    "search": "Modu Mo-tun Asya Hun hükümdarı Büyük Hun İmparatorluğu (Asya Hun Devleti) Hunlar"
+  },
+  {
+    "id": "bumin-kagan",
+    "title": "Bumin Kağan",
+    "category": "Göktürkler",
+    "stateId": "gokturkler",
+    "rank": "Kurucu kağan",
+    "years": "ö. 552",
+    "summary": "Aşina hanedanına mensup Bumin, Göktürk siyasî birliğinin kurucusuydu. Kardeşi İstemi batı kesiminin yönetimini üstlendi.",
+    "source": "https://islamansiklopedisi.org.tr/tur?v=1.0.18",
+    "aliases": [
+      "Bumın"
+    ],
+    "career": [
+      {
+        "date": "552",
+        "milestone": "Avar hâkimiyetine son vererek kağanlığını kurdu.",
+        "source": "https://islamansiklopedisi.org.tr/tur?v=1.0.18"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2001,
+    "url": "komutan-bumin-kagan.html",
+    "verification": "verified",
+    "region": "Göktürk Kağanlığı",
+    "categories": [
+      "Göktürkler"
+    ],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Aşina hanedanına mensup Bumin, Göktürk siyasî birliğinin kurucusuydu. Kardeşi İstemi batı kesiminin yönetimini üstlendi."
+    ],
+    "search": "Bumın Kurucu kağan Göktürk Kağanlığı Göktürkler"
+  },
+  {
+    "id": "istemi-yabgu",
+    "title": "İstemi Yabgu",
+    "category": "Göktürkler",
+    "stateId": "gokturkler",
+    "rank": "Yabgu",
+    "years": "552–576",
+    "summary": "Batı Göktürklerinin yöneticisi olarak Sasânîlerle Akhunlara karşı iş birliği yaptı. Batıdaki siyasetinde Bizans ile diplomatik ilişkiler de yer aldı.",
+    "source": "https://islamansiklopedisi.org.tr/yabgu",
+    "aliases": [],
+    "career": [
+      {
+        "date": "552–576",
+        "milestone": "Kağanlığın batı kanadını yönetti.",
+        "source": "https://islamansiklopedisi.org.tr/yabgu"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2002,
+    "url": "komutan-istemi-yabgu.html",
+    "verification": "verified",
+    "region": "Göktürk Kağanlığı",
+    "categories": [
+      "Göktürkler"
+    ],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Batı Göktürklerinin yöneticisi olarak Sasânîlerle Akhunlara karşı iş birliği yaptı. Batıdaki siyasetinde Bizans ile diplomatik ilişkiler de yer aldı."
+    ],
+    "search": "Yabgu Göktürk Kağanlığı Göktürkler"
+  },
+  {
+    "id": "ilteris-kagan",
+    "title": "İlteriş Kağan",
+    "category": "Göktürkler",
+    "stateId": "gokturkler",
+    "rank": "Kurucu kağan",
+    "years": "ö. 692",
+    "summary": "Kutluğ, Tonyukuk’un da katıldığı mücadeleyle kağanlık otoritesini yeniden kurdu. Ötüken bu yeni siyasî birliğin merkezi oldu.",
+    "source": "https://islamansiklopedisi.org.tr/tur?v=1.0.18",
+    "aliases": [
+      "Kutluğ Kağan"
+    ],
+    "career": [
+      {
+        "date": "682",
+        "milestone": "İkinci Göktürk Kağanlığı’nın başına geçti.",
+        "source": "https://islamansiklopedisi.org.tr/tur?v=1.0.18"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2003,
+    "url": "komutan-ilteris-kagan.html",
+    "verification": "verified",
+    "region": "Göktürk Kağanlığı",
+    "categories": [
+      "Göktürkler"
+    ],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Kutluğ, Tonyukuk’un da katıldığı mücadeleyle kağanlık otoritesini yeniden kurdu. Ötüken bu yeni siyasî birliğin merkezi oldu."
+    ],
+    "search": "Kutluğ Kağan Kurucu kağan Göktürk Kağanlığı Göktürkler"
+  },
+  {
+    "id": "kapgan-kagan",
+    "title": "Kapgan Kağan",
+    "category": "Göktürkler",
+    "stateId": "gokturkler",
+    "rank": "Kağan",
+    "years": "692–716",
+    "summary": "Çin’e karşı seferler yürüttü ve Orta Asya topluluklarını kağanlığa bağlamaya çalıştı. Saltanatının sonundaki ayaklanmalar bu otoritenin sınırlarını gösterdi.",
+    "source": "https://islamansiklopedisi.org.tr/tur?v=1.0.18",
+    "aliases": [],
+    "career": [
+      {
+        "date": "692",
+        "milestone": "İlteriş’ten sonra kağan oldu.",
+        "source": "https://islamansiklopedisi.org.tr/tur?v=1.0.18"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2004,
+    "url": "komutan-kapgan-kagan.html",
+    "verification": "verified",
+    "region": "Göktürk Kağanlığı",
+    "categories": [
+      "Göktürkler"
+    ],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Çin’e karşı seferler yürüttü ve Orta Asya topluluklarını kağanlığa bağlamaya çalıştı. Saltanatının sonundaki ayaklanmalar bu otoritenin sınırlarını gösterdi."
+    ],
+    "search": "Kağan Göktürk Kağanlığı Göktürkler"
+  },
+  {
+    "id": "tonyukuk",
+    "title": "Tonyukuk",
+    "category": "Göktürkler",
+    "stateId": "gokturkler",
+    "rank": "Danışman ve kumandan",
+    "years": "VII–VIII. yüzyıl",
+    "summary": "Kutluğ’un başyardımcısı olarak Dokuz Oğuzlarla mücadelede rol aldı. Kendi adına dikilen yazıtlar, kağanlık çevresinden bir devlet adamının olayları nasıl anlattığını gösterir.",
+    "source": "https://islamansiklopedisi.org.tr/dokuz-oguzlar",
+    "aliases": [
+      "Bilge Tonyukuk"
+    ],
+    "career": [
+      {
+        "date": "682 dolayları",
+        "milestone": "İlteriş’in kağanlığı yeniden kurduğu mücadeleye katıldı.",
+        "source": "https://islamansiklopedisi.org.tr/dokuz-oguzlar"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2005,
+    "url": "komutan-tonyukuk.html",
+    "verification": "verified",
+    "region": "Göktürk Kağanlığı",
+    "categories": [
+      "Göktürkler"
+    ],
+    "eventIds": [],
+    "atlasId": "gokturkler",
+    "biography": [
+      "Kutluğ’un başyardımcısı olarak Dokuz Oğuzlarla mücadelede rol aldı. Kendi adına dikilen yazıtlar, kağanlık çevresinden bir devlet adamının olayları nasıl anlattığını gösterir."
+    ],
+    "search": "Bilge Tonyukuk Danışman ve kumandan Göktürk Kağanlığı Göktürkler"
+  },
+  {
+    "id": "attila",
+    "title": "Attila",
+    "category": "Hunlar",
+    "stateId": "avrupa-hunlari",
+    "rank": "Avrupa Hun hükümdarı",
+    "years": "ö. 453",
+    "summary": "Birlikte yönetimin ardından tek hükümdar oldu. Doğu Roma’yla antlaşmaları, Balkan seferleri ve Batı Roma topraklarına yönelişi döneminin başlıca gelişmeleridir.",
+    "source": "https://kutuphane.ttk.gov.tr/details?id=562802&materialType=KT",
+    "aliases": [],
+    "career": [
+      {
+        "date": "434",
+        "milestone": "Bleda ile birlikte Hun hükümdarlığına geçti.",
+        "source": "https://kutuphane.ttk.gov.tr/details?id=562802&materialType=KT"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2006,
+    "url": "komutan-attila.html",
+    "verification": "verified",
+    "region": "Avrupa Hun İmparatorluğu",
+    "categories": [
+      "Hunlar"
+    ],
+    "eventIds": [],
+    "atlasId": "avrupa-hunlari",
+    "biography": [
+      "Birlikte yönetimin ardından tek hükümdar oldu. Doğu Roma’yla antlaşmaları, Balkan seferleri ve Batı Roma topraklarına yönelişi döneminin başlıca gelişmeleridir."
+    ],
+    "search": "Avrupa Hun hükümdarı Avrupa Hun İmparatorluğu Hunlar"
+  },
+  {
+    "id": "satuk-bugra-han",
+    "title": "Satuk Buğra Han",
+    "category": "Türk-İslâm devletleri",
+    "stateId": "karahanlilar",
+    "rank": "Karahanlı hükümdarı",
+    "years": "ö. 955",
+    "summary": "Karahanlı hanedanında İslâmiyet’i benimseyen ilk hükümdar olarak anılır. Kâşgar çevresindeki iktidar mücadelesine ilişkin rivayetler menkıbe unsurlarıyla birlikte aktarılır.",
+    "source": "https://islamansiklopedisi.org.tr/satuk-bugra-han",
+    "aliases": [
+      "Abdülkerim Satuk"
+    ],
+    "career": [
+      {
+        "date": "955",
+        "milestone": "Hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/satuk-bugra-han"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2007,
+    "url": "komutan-satuk-bugra-han.html",
+    "verification": "verified",
+    "region": "Karahanlı Devleti",
+    "categories": [
+      "Türk-İslâm devletleri"
+    ],
+    "eventIds": [],
+    "atlasId": "karahanlilar",
+    "biography": [
+      "Karahanlı hanedanında İslâmiyet’i benimseyen ilk hükümdar olarak anılır. Kâşgar çevresindeki iktidar mücadelesine ilişkin rivayetler menkıbe unsurlarıyla birlikte aktarılır."
+    ],
+    "search": "Abdülkerim Satuk Karahanlı hükümdarı Karahanlı Devleti Türk-İslâm devletleri"
+  },
+  {
+    "id": "gazneli-mahmud",
+    "title": "Gazneli Mahmud",
+    "category": "Türk-İslâm devletleri",
+    "stateId": "gazneliler",
+    "rank": "Gazneli sultanı",
+    "years": "971–1030",
+    "summary": "Sebük Tegin’in oğlu Mahmud, Gazne merkezli devletin hâkimiyetini Horasan ve Hint alt kıtasının kuzeybatısına doğru genişletti. Somnat seferi Hint seferlerinin en çok tartışılan örneklerindendir.",
+    "source": "https://islamansiklopedisi.org.tr/mahmud-i-gaznevi",
+    "aliases": [],
+    "career": [
+      {
+        "date": "998",
+        "milestone": "Gazneli tahtını ele geçirdi.",
+        "source": "https://islamansiklopedisi.org.tr/mahmud-i-gaznevi"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2008,
+    "url": "komutan-gazneli-mahmud.html",
+    "verification": "verified",
+    "region": "Gazneli Devleti",
+    "categories": [
+      "Türk-İslâm devletleri"
+    ],
+    "eventIds": [],
+    "atlasId": "gazneliler",
+    "biography": [
+      "Sebük Tegin’in oğlu Mahmud, Gazne merkezli devletin hâkimiyetini Horasan ve Hint alt kıtasının kuzeybatısına doğru genişletti. Somnat seferi Hint seferlerinin en çok tartışılan örneklerindendir."
+    ],
+    "search": "Gazneli sultanı Gazneli Devleti Türk-İslâm devletleri"
+  },
+  {
+    "id": "tugrul-bey",
+    "title": "Tuğrul Bey",
+    "category": "Selçuklular",
+    "stateId": "buyuk-selcuklu",
+    "rank": "Kurucu sultan",
+    "years": "ö. 1063",
+    "summary": "Çağrı Bey ile Gaznelilere karşı verilen mücadelede Selçuklu devletinin kuruluşuna öncülük etti. Bağdat’taki siyasî müdahalesi Abbâsî halifesiyle yeni bir iktidar ilişkisinin başlangıcı oldu.",
+    "source": "https://islamansiklopedisi.org.tr/tugrul-bey",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1055",
+        "milestone": "Bağdat’a girdi, Irak’taki Büveyhî yönetimi sona erdi.",
+        "source": "https://islamansiklopedisi.org.tr/tugrul-bey"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2009,
+    "url": "komutan-tugrul-bey.html",
+    "verification": "verified",
+    "region": "Büyük Selçuklu Devleti",
+    "categories": [
+      "Selçuklular"
+    ],
+    "eventIds": [
+      "dandanakan"
+    ],
+    "atlasId": "buyuk-selcuklu",
+    "biography": [
+      "Çağrı Bey ile Gaznelilere karşı verilen mücadelede Selçuklu devletinin kuruluşuna öncülük etti. Bağdat’taki siyasî müdahalesi Abbâsî halifesiyle yeni bir iktidar ilişkisinin başlangıcı oldu."
+    ],
+    "search": "Kurucu sultan Büyük Selçuklu Devleti Selçuklular Dandanakan Muharebesi Horasan"
+  },
+  {
+    "id": "cagri-bey",
+    "title": "Çağrı Bey",
+    "category": "Selçuklular",
+    "stateId": "buyuk-selcuklu",
+    "rank": "Selçuklu meliki",
+    "years": "ö. 1059",
+    "summary": "Tuğrul Bey’le birlikte Gaznelilere karşı mücadele etti. Selçuklu hâkimiyetinin kuruluşundan sonra Horasan’da hüküm sürdü. Alp Arslan onun oğluydu.",
+    "source": "https://islamansiklopedisi.org.tr/cagri-bey",
+    "aliases": [
+      "Davud Çağrı"
+    ],
+    "career": [
+      {
+        "date": "1040",
+        "milestone": "Dandanakan’da Selçuklu tarafında yer aldı.",
+        "source": "https://islamansiklopedisi.org.tr/cagri-bey"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2010,
+    "url": "komutan-cagri-bey.html",
+    "verification": "verified",
+    "region": "Büyük Selçuklu Devleti",
+    "categories": [
+      "Selçuklular"
+    ],
+    "eventIds": [
+      "dandanakan"
+    ],
+    "atlasId": "buyuk-selcuklu",
+    "biography": [
+      "Tuğrul Bey’le birlikte Gaznelilere karşı mücadele etti. Selçuklu hâkimiyetinin kuruluşundan sonra Horasan’da hüküm sürdü. Alp Arslan onun oğluydu."
+    ],
+    "search": "Davud Çağrı Selçuklu meliki Büyük Selçuklu Devleti Selçuklular Dandanakan Muharebesi Horasan"
+  },
+  {
+    "id": "kilic-arslan-i",
+    "title": "I. Kılıç Arslan",
+    "category": "Selçuklular",
+    "stateId": "anadolu-selcuklu",
+    "rank": "Türkiye Selçuklu sultanı",
+    "years": "ö. 1107",
+    "summary": "Süleyman Şah’ın oğlu Kılıç Arslan, Anadolu Selçuklu tahtına geçti. İznik’in kaybından sonra devletin merkezi Konya’ya kaydı. Daha sonra Musul’a uzanan bir iktidar mücadelesine girdi.",
+    "source": "https://islamansiklopedisi.org.tr/kilicarslan-i",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1097",
+        "milestone": "Birinci Haçlı Seferi sırasında İznik kaybedildi.",
+        "source": "https://islamansiklopedisi.org.tr/kilicarslan-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2011,
+    "url": "komutan-kilic-arslan-i.html",
+    "verification": "verified",
+    "region": "Anadolu Selçuklu Devleti",
+    "categories": [
+      "Selçuklular"
+    ],
+    "eventIds": [
+      "iznik"
+    ],
+    "atlasId": "anadolu-selcuklu",
+    "biography": [
+      "Süleyman Şah’ın oğlu Kılıç Arslan, Anadolu Selçuklu tahtına geçti. İznik’in kaybından sonra devletin merkezi Konya’ya kaydı. Daha sonra Musul’a uzanan bir iktidar mücadelesine girdi."
+    ],
+    "search": "Türkiye Selçuklu sultanı Anadolu Selçuklu Devleti Selçuklular İznik Kuşatması İznik"
+  },
+  {
+    "id": "kilic-arslan-ii",
+    "title": "II. Kılıç Arslan",
+    "category": "Selçuklular",
+    "stateId": "anadolu-selcuklu",
+    "rank": "Türkiye Selçuklu sultanı",
+    "years": "ö. 1192",
+    "summary": "Saltanatında Anadolu’daki Danişmendli hâkimiyetine son verildi. Bizans’ın Anadolu içlerine yönelik 1176 seferinin yenilgiyle sonuçlanması iki devlet arasındaki güç ilişkisini etkiledi.",
+    "source": "https://islamansiklopedisi.org.tr/kilicarslan-ii",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1176",
+        "milestone": "Miryokefalon’da Bizans ordusuna karşı savaştı.",
+        "source": "https://islamansiklopedisi.org.tr/kilicarslan-ii"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2012,
+    "url": "komutan-kilic-arslan-ii.html",
+    "verification": "verified",
+    "region": "Anadolu Selçuklu Devleti",
+    "categories": [
+      "Selçuklular"
+    ],
+    "eventIds": [
+      "miryokefalon"
+    ],
+    "atlasId": "anadolu-selcuklu",
+    "biography": [
+      "Saltanatında Anadolu’daki Danişmendli hâkimiyetine son verildi. Bizans’ın Anadolu içlerine yönelik 1176 seferinin yenilgiyle sonuçlanması iki devlet arasındaki güç ilişkisini etkiledi."
+    ],
+    "search": "Türkiye Selçuklu sultanı Anadolu Selçuklu Devleti Selçuklular Miryokefalon Muharebesi Anadolu"
+  },
+  {
+    "id": "alaeddin-keykubad",
+    "title": "I. Alâeddin Keykubad",
+    "category": "Selçuklular",
+    "stateId": "anadolu-selcuklu",
+    "rank": "Türkiye Selçuklu sultanı",
+    "years": "ö. 1237",
+    "summary": "Alâiye’nin alınmasıyla Akdeniz kıyısındaki Selçuklu hâkimiyetini genişletti. Yassıçemen’deki karşılaşma, doğu sınırındaki Hârizmşah baskısına son verdi.",
+    "source": "https://islamansiklopedisi.org.tr/keykubad-i",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1230",
+        "milestone": "Yassıçemen’de Celâleddin Hârizmşah’ı yendi.",
+        "source": "https://islamansiklopedisi.org.tr/keykubad-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2013,
+    "url": "komutan-alaeddin-keykubad.html",
+    "verification": "verified",
+    "region": "Anadolu Selçuklu Devleti",
+    "categories": [
+      "Selçuklular"
+    ],
+    "eventIds": [
+      "yassicemen"
+    ],
+    "atlasId": "anadolu-selcuklu",
+    "biography": [
+      "Alâiye’nin alınmasıyla Akdeniz kıyısındaki Selçuklu hâkimiyetini genişletti. Yassıçemen’deki karşılaşma, doğu sınırındaki Hârizmşah baskısına son verdi."
+    ],
+    "search": "Türkiye Selçuklu sultanı Anadolu Selçuklu Devleti Selçuklular Yassıçemen Muharebesi Erzincan çevresi"
+  },
+  {
+    "id": "celaleddin-harezmsah",
+    "title": "Celâleddin Hârizmşah",
+    "category": "Türk-İslâm devletleri",
+    "stateId": "harezmsahlar",
+    "rank": "Hârizmşah hükümdarı",
+    "years": "ö. 1231",
+    "summary": "Moğol ilerleyişi sırasında hanedanın iktidarını sürdürmeye çalıştı. Gazne ve Hint alt kıtasındaki mücadelelerden sonra İran ve Azerbaycan’a döndü.",
+    "source": "https://islamansiklopedisi.org.tr/celaleddin-harizmsah",
+    "aliases": [
+      "Celaleddin Harzemşah"
+    ],
+    "career": [
+      {
+        "date": "1230",
+        "milestone": "Yassıçemen’de Türkiye Selçukluları ve müttefiklerine yenildi.",
+        "source": "https://islamansiklopedisi.org.tr/celaleddin-harizmsah"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2014,
+    "url": "komutan-celaleddin-harezmsah.html",
+    "verification": "verified",
+    "region": "Harzemşahlar Devleti",
+    "categories": [
+      "Türk-İslâm devletleri"
+    ],
+    "eventIds": [
+      "yassicemen"
+    ],
+    "atlasId": "harezmsahlar",
+    "biography": [
+      "Moğol ilerleyişi sırasında hanedanın iktidarını sürdürmeye çalıştı. Gazne ve Hint alt kıtasındaki mücadelelerden sonra İran ve Azerbaycan’a döndü."
+    ],
+    "search": "Celaleddin Harzemşah Hârizmşah hükümdarı Harzemşahlar Devleti Türk-İslâm devletleri Yassıçemen Muharebesi Erzincan çevresi"
+  },
+  {
+    "id": "baybars",
+    "title": "I. Baybars",
+    "category": "Türk-İslâm devletleri",
+    "stateId": "",
+    "rank": "Memlük sultanı",
+    "years": "ö. 1277",
+    "summary": "Kutuz döneminde Moğollara karşı Aynicâlût’ta görev aldı. Sultanlığında Suriye’deki Haçlı merkezlerine karşı yürütülen seferler Memlük hâkimiyetini genişletti.",
+    "source": "https://islamansiklopedisi.org.tr/baybars-i",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1260",
+        "milestone": "Aynicâlût Muharebesi’nde Memlük kuvvetlerinde görev aldı ve aynı yıl sultan oldu.",
+        "source": "https://islamansiklopedisi.org.tr/baybars-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2015,
+    "url": "komutan-baybars.html",
+    "verification": "verified",
+    "region": "Memlük Sultanlığı",
+    "categories": [
+      "Türk-İslâm devletleri"
+    ],
+    "eventIds": [
+      "ayni-calut"
+    ],
+    "biography": [
+      "Kutuz döneminde Moğollara karşı Aynicâlût’ta görev aldı. Sultanlığında Suriye’deki Haçlı merkezlerine karşı yürütülen seferler Memlük hâkimiyetini genişletti."
+    ],
+    "search": "Memlük sultanı Memlük Sultanlığı Türk-İslâm devletleri Aynicâlût Muharebesi Filistin"
+  },
+  {
+    "id": "timur",
+    "title": "Timur",
+    "category": "Orta Asya Türk devletleri",
+    "stateId": "timur",
+    "rank": "Emîr",
+    "years": "1336–1405",
+    "summary": "Mâverâünnehir merkezli yönetimini İran’dan Hindistan’a uzanan seferlerle genişletti. Ankara’daki savaş Osmanlı ülkesinde hanedan mücadelesine yol açtı.",
+    "source": "https://islamansiklopedisi.org.tr/timur",
+    "aliases": [
+      "Emir Timur"
+    ],
+    "career": [
+      {
+        "date": "1402",
+        "milestone": "Ankara Muharebesi’nde I. Bayezid’i yendi.",
+        "source": "https://islamansiklopedisi.org.tr/timur"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2016,
+    "url": "komutan-timur.html",
+    "verification": "verified",
+    "region": "Timur İmparatorluğu",
+    "categories": [
+      "Orta Asya Türk devletleri"
+    ],
+    "eventIds": [
+      "ankara-1402"
+    ],
+    "atlasId": "timur",
+    "biography": [
+      "Mâverâünnehir merkezli yönetimini İran’dan Hindistan’a uzanan seferlerle genişletti. Ankara’daki savaş Osmanlı ülkesinde hanedan mücadelesine yol açtı."
+    ],
+    "search": "Emir Timur Emîr Timur İmparatorluğu Orta Asya Türk devletleri Ankara Muharebesi Ankara"
+  },
+  {
+    "id": "babur",
+    "title": "Bâbür Şah",
+    "category": "Orta Asya Türk devletleri",
+    "stateId": "babur",
+    "rank": "Bâbürlü hükümdarı",
+    "years": "1483–1530",
+    "summary": "Fergana’dan ayrıldıktan sonra Kâbil’de bir iktidar merkezi oluşturdu. Panipat zaferi, Kuzey Hindistan’da Bâbürlü hâkimiyetinin kuruluşunu mümkün kıldı.",
+    "source": "https://islamansiklopedisi.org.tr/babur",
+    "aliases": [
+      "Zahîrüddin Muhammed Bâbür"
+    ],
+    "career": [
+      {
+        "date": "1526",
+        "milestone": "Panipat’ta İbrâhim Lûdî’yi yendi.",
+        "source": "https://islamansiklopedisi.org.tr/babur"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2017,
+    "url": "komutan-babur.html",
+    "verification": "verified",
+    "region": "Babür İmparatorluğu",
+    "categories": [
+      "Orta Asya Türk devletleri"
+    ],
+    "eventIds": [
+      "panipat"
+    ],
+    "atlasId": "babur",
+    "biography": [
+      "Fergana’dan ayrıldıktan sonra Kâbil’de bir iktidar merkezi oluşturdu. Panipat zaferi, Kuzey Hindistan’da Bâbürlü hâkimiyetinin kuruluşunu mümkün kıldı."
+    ],
+    "search": "Zahîrüddin Muhammed Bâbür Bâbürlü hükümdarı Babür İmparatorluğu Orta Asya Türk devletleri Birinci Panipat Muharebesi Panipat"
+  },
+  {
+    "id": "osman-gazi",
+    "title": "Osman Gazi",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Uç beyi",
+    "years": "XIII–XIV. yüzyıl",
+    "summary": "Bizans sınırında kurduğu siyasî birliğin erken tarihi, Bizans anlatıları ile daha geç Osmanlı kroniklerinin birlikte okunmasıyla incelenir.",
+    "source": "https://islamansiklopedisi.org.tr/osman-i",
+    "aliases": [
+      "I. Osman"
+    ],
+    "career": [
+      {
+        "date": "1302",
+        "milestone": "Bafeus’ta Bizans kuvvetleriyle karşılaştı.",
+        "source": "https://islamansiklopedisi.org.tr/osman-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2018,
+    "url": "komutan-osman-gazi.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "bafeus"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Bizans sınırında kurduğu siyasî birliğin erken tarihi, Bizans anlatıları ile daha geç Osmanlı kroniklerinin birlikte okunmasıyla incelenir."
+    ],
+    "search": "I. Osman Uç beyi Osmanlı İmparatorluğu Osmanlı Devleti Bafeus Muharebesi İzmit çevresi",
+    "portrait": {
+      "type": "art",
+      "image": "img/gorsel-7-11-1/osman-gazi.jpg",
+      "width": 1097,
+      "height": 1700,
+      "label": "Sonraki dönem temsili portre",
+      "credit": "John Young",
+      "date": "1815",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Osman_I_by_John_Young.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Osman_I_by_John_Young.jpg#Licensing"
+    }
+  },
+  {
+    "id": "orhan-gazi",
+    "title": "Orhan Gazi",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Osmanlı beyi",
+    "years": "ö. 1362",
+    "summary": "İznik ve İzmit’in alınmasıyla kuzeybatı Anadolu’daki hâkimiyet genişledi. Rumeli’deki ilk kalıcı Osmanlı mevkilerinde oğlu Süleyman Paşa görev aldı.",
+    "source": "https://islamansiklopedisi.org.tr/orhan",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1326",
+        "milestone": "Bursa Osmanlı yönetimine girdi.",
+        "source": "https://islamansiklopedisi.org.tr/orhan"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2019,
+    "url": "komutan-orhan-gazi.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "bursa"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "İznik ve İzmit’in alınmasıyla kuzeybatı Anadolu’daki hâkimiyet genişledi. Rumeli’deki ilk kalıcı Osmanlı mevkilerinde oğlu Süleyman Paşa görev aldı."
+    ],
+    "search": "Osmanlı beyi Osmanlı İmparatorluğu Osmanlı Devleti Bursa’nın alınması Bursa"
+  },
+  {
+    "id": "murad-i",
+    "title": "I. Murad",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Osmanlı hükümdarı",
+    "years": "ö. 1389",
+    "summary": "Edirne merkezli Rumeli yönetimini genişletti. Balkanlardaki siyaset, doğrudan yönetim ile yerel hükümdarların bağlılığı gibi farklı ilişkileri kapsıyordu.",
+    "source": "https://islamansiklopedisi.org.tr/murad-i",
+    "aliases": [
+      "Hüdavendigâr"
+    ],
+    "career": [
+      {
+        "date": "1389",
+        "milestone": "Kosova Muharebesi’nde hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/murad-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2020,
+    "url": "komutan-murad-i.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "kosova"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Edirne merkezli Rumeli yönetimini genişletti. Balkanlardaki siyaset, doğrudan yönetim ile yerel hükümdarların bağlılığı gibi farklı ilişkileri kapsıyordu."
+    ],
+    "search": "Hüdavendigâr Osmanlı hükümdarı Osmanlı İmparatorluğu Osmanlı Devleti Birinci Kosova Muharebesi Kosova"
+  },
+  {
+    "id": "yildirim-bayezid",
+    "title": "Yıldırım Bayezid",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Osmanlı hükümdarı",
+    "years": "ö. 1403",
+    "summary": "Niğbolu’da Haçlı ordusunu yendi. Anadolu beyliklerini merkezî otoriteye bağlama siyaseti Timur’la karşılaşmadan sonra kesintiye uğradı.",
+    "source": "https://islamansiklopedisi.org.tr/bayezid-i",
+    "aliases": [
+      "I. Bayezid"
+    ],
+    "career": [
+      {
+        "date": "1402",
+        "milestone": "Ankara Muharebesi’nde Timur’a yenildi ve esir düştü.",
+        "source": "https://islamansiklopedisi.org.tr/bayezid-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2021,
+    "url": "komutan-yildirim-bayezid.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "ankara-1402",
+      "nigbolu"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Niğbolu’da Haçlı ordusunu yendi. Anadolu beyliklerini merkezî otoriteye bağlama siyaseti Timur’la karşılaşmadan sonra kesintiye uğradı."
+    ],
+    "search": "I. Bayezid Osmanlı hükümdarı Osmanlı İmparatorluğu Osmanlı Devleti Ankara Muharebesi Ankara Niğbolu Muharebesi Niğbolu"
+  },
+  {
+    "id": "murad-ii",
+    "title": "II. Murad",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Osmanlı hükümdarı",
+    "years": "1404–1451",
+    "summary": "İki saltanat dönemi bulunan II. Murad, Balkanlarda Varna ve İkinci Kosova muharebelerinde öne çıktı. Ölümünden sonra oğlu Mehmed yeniden tahta geçti.",
+    "source": "https://islamansiklopedisi.org.tr/murad-ii",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1444",
+        "milestone": "Varna’da Haçlı ordusuna karşı Osmanlı kuvvetlerine komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/murad-ii"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2022,
+    "url": "komutan-murad-ii.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "varna"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "İki saltanat dönemi bulunan II. Murad, Balkanlarda Varna ve İkinci Kosova muharebelerinde öne çıktı. Ölümünden sonra oğlu Mehmed yeniden tahta geçti."
+    ],
+    "search": "Osmanlı hükümdarı Osmanlı İmparatorluğu Osmanlı Devleti Varna Muharebesi Varna",
+    "portrait": {
+      "type": "art",
+      "image": "img/gorsel-7-11-1/murad-ii.jpg",
+      "width": 1013,
+      "height": 1536,
+      "label": "Sonraki dönem temsili portre",
+      "credit": "John Young",
+      "date": "1815",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Murad_II_by_John_Young.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Murad_II_by_John_Young.jpg#Licensing"
+    }
+  },
+  {
+    "id": "yavuz-sultan-selim",
+    "title": "Yavuz Sultan Selim",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Osmanlı padişahı",
+    "years": "1470–1520",
+    "summary": "Trabzon sancak beyliğinden tahta çıkan Selim’in doğu siyaseti Safevî ve Memlük devletleriyle savaşları kapsar. Mısır seferi Osmanlı yönetiminin Arap coğrafyasındaki kapsamını değiştirdi.",
+    "source": "https://islamansiklopedisi.org.tr/selim-i",
+    "aliases": [
+      "I. Selim"
+    ],
+    "career": [
+      {
+        "date": "1514",
+        "milestone": "Çaldıran’da Safevî hükümdarı Şah İsmail ile karşılaştı.",
+        "source": "https://islamansiklopedisi.org.tr/selim-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2023,
+    "url": "komutan-yavuz-sultan-selim.html",
+    "verification": "verified",
+    "biography": [
+      "Şehzade Selim’in Trabzon sancak beyliği, doğu sınırındaki gelişmeleri yakından izlediği bir dönemdi. II. Bayezid’in son yıllarında kardeşleriyle taht mücadelesine girdi. Tahta çıkmasının ardından Safevîlerle çatışma Osmanlı doğu siyasetinin merkezine yerleşti.",
+      "Çaldıran’dan sonra Osmanlı ordusu Tebriz’e girdi, fakat şehir kalıcı olarak elde tutulmadı. Ardından Dulkadirli toprakları Osmanlı hâkimiyetine alındı. Mercidâbık ve Ridâniye’deki savaşlar Memlük yönetiminin sona ermesiyle sonuçlandı. Suriye ve Mısır’ın Osmanlı idaresine geçmesi, yönetimin kaynaklarını, coğrafi yükümlülüklerini ve doğu Akdeniz’deki konumunu değiştirdi."
+    ],
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "caldiran",
+      "mercidabik",
+      "ridaniye"
+    ],
+    "atlasId": "osmanli",
+    "search": "I. Selim Osmanlı padişahı Osmanlı İmparatorluğu Osmanlı Devleti Çaldıran Muharebesi Çaldıran Ovası Mercidâbık Muharebesi Halep çevresi Ridâniye Muharebesi Kahire çevresi",
+    "portrait": {
+      "type": "art",
+      "image": "img/gorsel-7-11-1/yavuz-sultan-selim.jpg",
+      "width": 1247,
+      "height": 1700,
+      "label": "Sonraki dönem temsili portre",
+      "credit": "John Young",
+      "date": "1815",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Selim_I_by_John_Young.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Selim_I_by_John_Young.jpg#Licensing"
+    }
+  },
+  {
+    "id": "kanuni-sultan-suleyman",
+    "title": "Kanûnî Sultan Süleyman",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Osmanlı padişahı",
+    "years": "1494–1566",
+    "summary": "Saltanatının ilk yıllarında Belgrad ve Rodos alındı. Mohaç’ın ardından Macar tahtı üzerindeki mücadele Osmanlı-Habsburg rekabetinin başlıca konularından biri oldu.",
+    "source": "https://islamansiklopedisi.org.tr/suleyman-i",
+    "aliases": [
+      "I. Süleyman"
+    ],
+    "career": [
+      {
+        "date": "1526",
+        "milestone": "Mohaç’ta Osmanlı ordusuna komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/suleyman-i"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2024,
+    "url": "komutan-kanuni-sultan-suleyman.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "mohac"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Saltanatının ilk yıllarında Belgrad ve Rodos alındı. Mohaç’ın ardından Macar tahtı üzerindeki mücadele Osmanlı-Habsburg rekabetinin başlıca konularından biri oldu."
+    ],
+    "search": "I. Süleyman Osmanlı padişahı Osmanlı İmparatorluğu Osmanlı Devleti Mohaç Muharebesi Mohaç",
+    "portrait": {
+      "type": "art",
+      "image": "img/gorsel-7-11-1/kanuni-sultan-suleyman.jpg",
+      "width": 770,
+      "height": 900,
+      "label": "Dönemine ait tarihî resim",
+      "credit": "Tiziano çevresi · Kunsthistorisches Museum, GG 2429",
+      "date": "yaklaşık 1530",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg#Licensing"
+    }
+  },
+  {
+    "id": "evrenos-bey",
+    "title": "Evrenos Bey",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Uç beyi ve akıncı kumandanı",
+    "years": "ö. 1417",
+    "summary": "Batı Trakya ve Makedonya’daki faaliyetleri, uç beylerinin erken Osmanlı Rumeli yönetimindeki askerî ve yerleşimle ilgili rollerini gösterir.",
+    "source": "https://islamansiklopedisi.org.tr/evrenosogullari",
+    "aliases": [
+      "Gazi Evrenos"
+    ],
+    "career": [
+      {
+        "date": "XIV. yüzyılın ikinci yarısı",
+        "milestone": "Rumeli’de Osmanlı genişlemesinde görev aldı.",
+        "source": "https://islamansiklopedisi.org.tr/evrenosogullari"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2025,
+    "url": "komutan-evrenos-bey.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [],
+    "atlasId": "osmanli",
+    "biography": [
+      "Batı Trakya ve Makedonya’daki faaliyetleri, uç beylerinin erken Osmanlı Rumeli yönetimindeki askerî ve yerleşimle ilgili rollerini gösterir."
+    ],
+    "search": "Gazi Evrenos Uç beyi ve akıncı kumandanı Osmanlı İmparatorluğu Osmanlı Devleti"
+  },
+  {
+    "id": "mihaloglu-ali-bey",
+    "title": "Mihaloğlu Ali Bey",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Akıncı kumandanı",
+    "years": "XV. yüzyıl",
+    "summary": "Mihaloğulları ailesine mensup Ali Bey’in kariyeri, sınır bölgelerinde görev yapan askerî ailelerin Osmanlı yönetimiyle ilişkisine örnektir.",
+    "source": "https://islamansiklopedisi.org.tr/mihalogullari",
+    "aliases": [],
+    "career": [
+      {
+        "date": "XV. yüzyılın ikinci yarısı",
+        "milestone": "Tuna çevresindeki Osmanlı akın faaliyetlerinde görev aldı.",
+        "source": "https://islamansiklopedisi.org.tr/mihalogullari"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2026,
+    "url": "komutan-mihaloglu-ali-bey.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [],
+    "atlasId": "osmanli",
+    "biography": [
+      "Mihaloğulları ailesine mensup Ali Bey’in kariyeri, sınır bölgelerinde görev yapan askerî ailelerin Osmanlı yönetimiyle ilişkisine örnektir."
+    ],
+    "search": "Akıncı kumandanı Osmanlı İmparatorluğu Osmanlı Devleti"
+  },
+  {
+    "id": "gazi-osman-pasa",
+    "title": "Gazi Osman Paşa",
+    "category": "Son Osmanlı dönemi",
+    "stateId": "osmanli",
+    "rank": "Müşir",
+    "years": "1832–1900",
+    "summary": "Plevne’nin uzun süre savunulması Rus ilerleyişini geciktirdi. Kuşatma sonunda şehir elde tutulamadı ve Osman Paşa esir düştü.",
+    "source": "https://islamansiklopedisi.org.tr/osman-pasa-gazi",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1877",
+        "milestone": "Plevne savunmasında Osmanlı birliklerini yönetti.",
+        "source": "https://islamansiklopedisi.org.tr/osman-pasa-gazi"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2027,
+    "url": "komutan-gazi-osman-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Son Osmanlı dönemi"
+    ],
+    "eventIds": [
+      "plevne"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Plevne’nin uzun süre savunulması Rus ilerleyişini geciktirdi. Kuşatma sonunda şehir elde tutulamadı ve Osman Paşa esir düştü."
+    ],
+    "search": "Müşir Osmanlı İmparatorluğu Son Osmanlı dönemi Plevne Kuşatması Plevne",
+    "portrait": {
+      "type": "art",
+      "image": "img/gorsel-7-11-1/gazi-osman-pasa.jpg",
+      "width": 1024,
+      "height": 640,
+      "label": "Tarihî sahne · Plevne’de teslim",
+      "credit": "Wikimedia Commons",
+      "date": "",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:0162plennii_osman_pasha.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:0162plennii_osman_pasha.jpg#Licensing"
+    }
+  },
+  {
+    "id": "turgut-reis",
+    "title": "Turgut Reis",
+    "category": "Osmanlı denizcilik tarihi",
+    "stateId": "osmanli",
+    "rank": "Deniz kumandanı",
+    "years": "ö. 1565",
+    "summary": "Batı Akdeniz’de korsanlık ve Osmanlı deniz hizmeti içinde faaliyet gösterdi. Trablusgarp’ın Osmanlı hâkimiyetine alınmasından sonra burada yönetim görevi üstlendi.",
+    "source": "https://islamansiklopedisi.org.tr/turgut-reis",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1565",
+        "milestone": "Malta kuşatması sırasında hayatını kaybetti.",
+        "source": "https://islamansiklopedisi.org.tr/turgut-reis"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2028,
+    "url": "komutan-turgut-reis.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı denizcilik tarihi"
+    ],
+    "eventIds": [
+      "malta"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Batı Akdeniz’de korsanlık ve Osmanlı deniz hizmeti içinde faaliyet gösterdi. Trablusgarp’ın Osmanlı hâkimiyetine alınmasından sonra burada yönetim görevi üstlendi."
+    ],
+    "search": "Deniz kumandanı Osmanlı İmparatorluğu Osmanlı denizcilik tarihi Malta Kuşatması Malta"
+  },
+  {
+    "id": "kilic-ali-pasa",
+    "title": "Kılıç Ali Paşa",
+    "category": "Osmanlı denizcilik tarihi",
+    "stateId": "osmanli",
+    "rank": "Kaptanıderyâ",
+    "years": "ö. 1587",
+    "summary": "Uluç Ali olarak da anılan denizci, İnebahtı yenilgisinin ardından Osmanlı donanmasının yeniden kurulmasında görev aldı.",
+    "source": "https://islamansiklopedisi.org.tr/kilic-ali-pasa",
+    "aliases": [
+      "Uluç Ali"
+    ],
+    "career": [
+      {
+        "date": "1571",
+        "milestone": "İnebahtı Muharebesi’nden sonra kaptanıderyâ oldu.",
+        "source": "https://islamansiklopedisi.org.tr/kilic-ali-pasa"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2029,
+    "url": "komutan-kilic-ali-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı denizcilik tarihi"
+    ],
+    "eventIds": [
+      "inebahti"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Uluç Ali olarak da anılan denizci, İnebahtı yenilgisinin ardından Osmanlı donanmasının yeniden kurulmasında görev aldı."
+    ],
+    "search": "Uluç Ali Kaptanıderyâ Osmanlı İmparatorluğu Osmanlı denizcilik tarihi İnebahtı Deniz Muharebesi Patras Körfezi"
+  },
+  {
+    "id": "lala-mustafa-pasa",
+    "title": "Lala Mustafa Paşa",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Serdar ve vezir",
+    "years": "ö. 1580",
+    "summary": "Venedik yönetimindeki Kıbrıs’ın alınmasından sonra doğu cephesinde Safevîlere karşı görevlendirildi. Kariyeri saray hizmeti, eyalet yönetimi ve sefer komutanlığını bir araya getirir.",
+    "source": "https://islamansiklopedisi.org.tr/lala-mustafa-pasa",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1570",
+        "milestone": "Kıbrıs seferinin kara kuvvetlerine komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/lala-mustafa-pasa"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2030,
+    "url": "komutan-lala-mustafa-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "kibris"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Venedik yönetimindeki Kıbrıs’ın alınmasından sonra doğu cephesinde Safevîlere karşı görevlendirildi. Kariyeri saray hizmeti, eyalet yönetimi ve sefer komutanlığını bir araya getirir."
+    ],
+    "search": "Serdar ve vezir Osmanlı İmparatorluğu Osmanlı Devleti Kıbrıs Seferi Kıbrıs"
+  },
+  {
+    "id": "ozdemiroglu-osman-pasa",
+    "title": "Özdemiroğlu Osman Paşa",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Serdar ve sadrazam",
+    "years": "1527–1585",
+    "summary": "Habeş ve Yemen’de görev aldıktan sonra Kafkasya cephesine geçti. Safevîlerle savaşın son safhasında Tebriz seferini yürüttü.",
+    "source": "https://islamansiklopedisi.org.tr/osman-pasa-ozdemiroglu",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1583",
+        "milestone": "Safevîlerle Kafkasya’daki mücadelede Meşaleler Muharebesi’ne komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/osman-pasa-ozdemiroglu"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2031,
+    "url": "komutan-ozdemiroglu-osman-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "mesaleler"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Habeş ve Yemen’de görev aldıktan sonra Kafkasya cephesine geçti. Safevîlerle savaşın son safhasında Tebriz seferini yürüttü."
+    ],
+    "search": "Serdar ve sadrazam Osmanlı İmparatorluğu Osmanlı Devleti Meşaleler Muharebesi Şirvan"
+  },
+  {
+    "id": "fazil-ahmed-pasa",
+    "title": "Köprülü Fâzıl Ahmed Paşa",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Sadrazam ve serdar",
+    "years": "1635–1676",
+    "summary": "Sadrazamlığı sırasında Habsburg cephesi, Girit ve Lehistan Osmanlı sefer siyasetinin başlıca alanlarıydı. Kandiye’nin alınması uzun Girit savaşını sona erdirdi.",
+    "source": "https://islamansiklopedisi.org.tr/kopruluzade-fazil-ahmed-pasa",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1669",
+        "milestone": "Kandiye kuşatması Osmanlı hâkimiyetiyle sonuçlandı.",
+        "source": "https://islamansiklopedisi.org.tr/kopruluzade-fazil-ahmed-pasa"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2032,
+    "url": "komutan-fazil-ahmed-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "kandiye"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Sadrazamlığı sırasında Habsburg cephesi, Girit ve Lehistan Osmanlı sefer siyasetinin başlıca alanlarıydı. Kandiye’nin alınması uzun Girit savaşını sona erdirdi."
+    ],
+    "search": "Sadrazam ve serdar Osmanlı İmparatorluğu Osmanlı Devleti Kandiye Kuşatması Girit"
+  },
+  {
+    "id": "baltaci-mehmed-pasa",
+    "title": "Baltacı Mehmed Paşa",
+    "category": "Osmanlı Devleti",
+    "stateId": "osmanli",
+    "rank": "Sadrazam ve serdar",
+    "years": "ö. 1712",
+    "summary": "Rus ordusuyla karşılaşmanın ardından barış görüşmelerini yürüttü. Seferin askerî sonucu ve antlaşma hükümleri, paşanın kararları etrafında farklı değerlendirmelere konu oldu.",
+    "source": "https://islamansiklopedisi.org.tr/baltaci-mehmed-pasa",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1711",
+        "milestone": "Prut Seferi’nde Osmanlı ordusunu yönetti.",
+        "source": "https://islamansiklopedisi.org.tr/baltaci-mehmed-pasa"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2033,
+    "url": "komutan-baltaci-mehmed-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Osmanlı Devleti"
+    ],
+    "eventIds": [
+      "prut"
+    ],
+    "atlasId": "osmanli",
+    "biography": [
+      "Rus ordusuyla karşılaşmanın ardından barış görüşmelerini yürüttü. Seferin askerî sonucu ve antlaşma hükümleri, paşanın kararları etrafında farklı değerlendirmelere konu oldu."
+    ],
+    "search": "Sadrazam ve serdar Osmanlı İmparatorluğu Osmanlı Devleti Prut Seferi Prut Nehri çevresi"
+  },
+  {
+    "id": "gazi-ahmed-muhtar-pasa",
+    "title": "Gazi Ahmed Muhtar Paşa",
+    "category": "Son Osmanlı dönemi",
+    "stateId": "osmanli",
+    "rank": "Müşir",
+    "years": "1839–1919",
+    "summary": "Doğu cephesindeki komutanlığı yanında Mısır’da Osmanlı yüksek komiseri ve daha sonra sadrazam olarak görev yaptı.",
+    "source": "https://islamansiklopedisi.org.tr/ahmed-muhtar-pasa-gazi",
+    "aliases": [
+      "Ahmet Muhtar Paşa"
+    ],
+    "career": [
+      {
+        "date": "1877",
+        "milestone": "Osmanlı-Rus Savaşı’nda Kafkas cephesinde görev yaptı.",
+        "source": "https://islamansiklopedisi.org.tr/ahmed-muhtar-pasa-gazi"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2034,
+    "url": "komutan-gazi-ahmed-muhtar-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Son Osmanlı dönemi"
+    ],
+    "eventIds": [],
+    "atlasId": "osmanli",
+    "biography": [
+      "Doğu cephesindeki komutanlığı yanında Mısır’da Osmanlı yüksek komiseri ve daha sonra sadrazam olarak görev yaptı."
+    ],
+    "search": "Ahmet Muhtar Paşa Müşir Osmanlı İmparatorluğu Son Osmanlı dönemi"
+  },
+  {
+    "id": "mustafa-kemal-ataturk",
+    "title": "Mustafa Kemal Atatürk",
+    "category": "Millî Mücadele",
+    "stateId": "cumhuriyet",
+    "rank": "Başkomutan ve mareşal",
+    "years": "1881–1938",
+    "summary": "Osmanlı subayı olarak Çanakkale’de tümen ve grup komutanlığı yaptı. Millî Mücadele’de Sakarya ve Büyük Taarruz sırasında başkomutandı. Cumhuriyetin ilk cumhurbaşkanı oldu.",
+    "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29",
+    "aliases": [
+      "Gazi Mustafa Kemal"
+    ],
+    "career": [
+      {
+        "date": "1905",
+        "milestone": "Harp Akademisini bitirdi.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29"
+      },
+      {
+        "date": "1915",
+        "milestone": "Çanakkale Cephesi’nde tümen ve grup komutanlığı yaptı.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29"
+      },
+      {
+        "date": "1919",
+        "milestone": "Dokuzuncu Ordu Müfettişi olarak Samsun’a çıktı.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29"
+      },
+      {
+        "date": "1921",
+        "milestone": "TBMM tarafından başkomutanlığa getirildi.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29"
+      },
+      {
+        "date": "1923",
+        "milestone": "Türkiye Cumhuriyeti’nin ilk cumhurbaşkanı seçildi.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2035,
+    "url": "komutan-mustafa-kemal-ataturk.html",
+    "verification": "verified",
+    "bookIds": [
+      "nutuk"
+    ],
+    "portrait": {
+      "type": "photo",
+      "image": "img/komutanlar-7-8/ataturk.jpg",
+      "width": 732,
+      "height": 987,
+      "label": "Tarihî fotoğraf",
+      "credit": "Fotoğrafçı künyede belirtilmemiş",
+      "date": "1932",
+      "license": "Kamu malı · Commons PD-Turkey",
+      "source": "https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg"
+    },
+    "biography": [
+      "Selânik ve Manastır’daki öğreniminin ardından İstanbul’da Harp Okulu ve Harp Akademisine devam etti. Kurmay subay olarak ilk görevlerinden itibaren Osmanlı ordusunun farklı bölgelerindeki sorunları tanıdı. Trablusgarp Savaşı’nda Osmanlı subaylarının yerel direnişi destekleme girişimine katıldı. Çanakkale’deki komutanlığı, sonraki yıllarda kamuoyundaki askerî itibarının başlıca dayanaklarından biri oldu.",
+      "Mondros Mütarekesi sonrasında askerî ve siyasî çalışma koşulları değişti. 1919’da Anadolu’ya ordu müfettişi olarak gönderildi. Askerlikten ayrılmasının ardından Erzurum ve Sivas kongreleri ile Heyet-i Temsiliye’nin çalışmaları, faaliyetinin ağırlığını siyasî örgütlenmeye taşıdı. Ankara’da TBMM’nin açılması hem hükûmet hem ordu için yeni bir yetki merkezi meydana getirdi.",
+      "Kütahya-Eskişehir muharebeleri sonrasında başkomutanlığa getirildi. Sakarya ve Büyük Taarruz’da bu yetkiyle görev yaptı. Cephe yönetiminin sorumlulukları başkomutanlık, Genelkurmay ve Batı Cephesi arasında paylaşılmıştı. Savaşın ardından Mudanya Mütarekesi ve Lozan görüşmeleri ile askerî çatışmadan diplomatik çözüme geçildi. Cumhuriyetin ilânından sonra askerî liderlik dönemi yerini cumhurbaşkanlığına bıraktı."
+    ],
+    "region": "Türkiye Cumhuriyeti",
+    "categories": [
+      "Millî Mücadele",
+      "Türkiye Cumhuriyeti"
+    ],
+    "eventIds": [
+      "canakkale",
+      "sakarya",
+      "buyuk-taarruz"
+    ],
+    "atlasId": "cumhuriyet",
+    "search": "Gazi Mustafa Kemal Başkomutan ve mareşal Türkiye Cumhuriyeti Millî Mücadele Türkiye Cumhuriyeti Çanakkale Muharebeleri Çanakkale ve Gelibolu Sakarya Meydan Muharebesi Sakarya Nehri’nin doğusu Büyük Taarruz Afyonkarahisar ve Batı Anadolu"
+  },
+  {
+    "id": "fevzi-cakmak",
+    "title": "Fevzi Çakmak",
+    "category": "Millî Mücadele",
+    "stateId": "cumhuriyet",
+    "rank": "Mareşal ve Genelkurmay Başkanı",
+    "years": "1876–1950",
+    "summary": "Osmanlı ordusunda Balkan ve Birinci Dünya savaşlarında görev yaptı. Ankara’ya katıldıktan sonra düzenli ordunun yönetiminde yer aldı ve Cumhuriyet döneminde Genelkurmay Başkanlığını sürdürdü.",
+    "source": "https://islamansiklopedisi.org.tr/cakmak-fevzi",
+    "aliases": [
+      "Mustafa Fevzi"
+    ],
+    "career": [
+      {
+        "date": "1921",
+        "milestone": "Ankara’da Genelkurmay Başkanlığını üstlendi.",
+        "source": "https://islamansiklopedisi.org.tr/cakmak-fevzi"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2036,
+    "url": "komutan-fevzi-cakmak.html",
+    "verification": "verified",
+    "biography": [
+      "Harp Okulu ve kurmay eğitiminden sonra Osmanlı ordusunda göreve başladı. Balkanlar’daki görevleri, Osmanlı yönetiminin bölgede siyasî ve askerî denetim kaybettiği döneme rastladı. Birinci Dünya Savaşı sırasında farklı cephelerde bulundu. Mütareke yıllarında İstanbul’da Harbiye nâzırlığı yaptıktan sonra Ankara’ya geçti.",
+      "Millî Mücadele’de önce hükûmetin askerî işlerinden sorumlu görevler, ardından Genelkurmay Başkanlığı üstlendi. Sakarya ve Büyük Taarruz sırasında komuta heyetindeki sorumluluğu Genelkurmay düzeyindeydi. Cumhuriyet döneminde de Genelkurmay Başkanlığını uzun süre sürdürmesi, onu savaş yıllarındaki komuta kademesiyle barış döneminin ordu yönetimi arasında bir bağlantı haline getirdi."
+    ],
+    "region": "Türkiye Cumhuriyeti",
+    "categories": [
+      "Millî Mücadele",
+      "Türkiye Cumhuriyeti"
+    ],
+    "eventIds": [
+      "sakarya",
+      "buyuk-taarruz"
+    ],
+    "atlasId": "cumhuriyet",
+    "search": "Mustafa Fevzi Mareşal ve Genelkurmay Başkanı Türkiye Cumhuriyeti Millî Mücadele Türkiye Cumhuriyeti Sakarya Meydan Muharebesi Sakarya Nehri’nin doğusu Büyük Taarruz Afyonkarahisar ve Batı Anadolu"
+  },
+  {
+    "id": "ismet-inonu",
+    "title": "İsmet İnönü",
+    "category": "Millî Mücadele",
+    "stateId": "cumhuriyet",
+    "rank": "Batı Cephesi kumandanı",
+    "years": "1884–1973",
+    "summary": "Kurmay subay olarak Osmanlı ordusunda görev yaptı. Millî Mücadele’nin ardından Mudanya ve Lozan görüşmelerinde görev üstlendi. Cumhuriyetin ikinci cumhurbaşkanı oldu.",
+    "source": "https://ataturkansiklopedisi.gov.tr/detay/758/%C4%B0smet-Pa%C5%9Fa-%28%C4%B0n%C3%B6n%C3%BC%29-%281884-1973%29",
+    "aliases": [
+      "İsmet Paşa"
+    ],
+    "career": [
+      {
+        "date": "1921",
+        "milestone": "İnönü muharebelerinde Batı Cephesi kuvvetlerini yönetti.",
+        "source": "https://ataturkansiklopedisi.gov.tr/detay/758/%C4%B0smet-Pa%C5%9Fa-%28%C4%B0n%C3%B6n%C3%BC%29-%281884-1973%29"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2037,
+    "url": "komutan-ismet-inonu.html",
+    "verification": "verified",
+    "region": "Türkiye Cumhuriyeti",
+    "categories": [
+      "Millî Mücadele",
+      "Türkiye Cumhuriyeti"
+    ],
+    "eventIds": [
+      "sakarya",
+      "buyuk-taarruz"
+    ],
+    "atlasId": "cumhuriyet",
+    "biography": [
+      "Kurmay subay olarak Osmanlı ordusunda görev yaptı. Millî Mücadele’nin ardından Mudanya ve Lozan görüşmelerinde görev üstlendi. Cumhuriyetin ikinci cumhurbaşkanı oldu."
+    ],
+    "search": "İsmet Paşa Batı Cephesi kumandanı Türkiye Cumhuriyeti Millî Mücadele Türkiye Cumhuriyeti Sakarya Meydan Muharebesi Sakarya Nehri’nin doğusu Büyük Taarruz Afyonkarahisar ve Batı Anadolu",
+    "portrait": {
+      "type": "photo",
+      "image": "img/gorsel-7-11-1/ismet-inonu.jpg",
+      "width": 529,
+      "height": 730,
+      "label": "Tarihî fotoğraf",
+      "credit": "Fotoğrafçı kaydedilmemiş · BYEGM arşivi",
+      "date": "1920’ler",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Ismet_Inonu_portrait.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ismet_Inonu_portrait.jpg#Licensing"
+    }
+  },
+  {
+    "id": "ali-fuat-cebesoy",
+    "title": "Ali Fuat Cebesoy",
+    "category": "Millî Mücadele",
+    "stateId": "cumhuriyet",
+    "rank": "Kolordu ve cephe kumandanı",
+    "years": "1882–1968",
+    "summary": "Batı Anadolu’daki direnişin örgütlenmesinde görev aldı. Daha sonra Ankara hükûmetini Moskova’da elçi olarak temsil etti.",
+    "source": "https://islamansiklopedisi.org.tr/cebesoy-ali-fuat",
+    "aliases": [
+      "Ali Fuat Paşa"
+    ],
+    "career": [
+      {
+        "date": "1919",
+        "milestone": "20. Kolordu komutanı olarak Millî Mücadele’ye katıldı.",
+        "source": "https://islamansiklopedisi.org.tr/cebesoy-ali-fuat"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2038,
+    "url": "komutan-ali-fuat-cebesoy.html",
+    "verification": "verified",
+    "region": "Türkiye Cumhuriyeti",
+    "categories": [
+      "Millî Mücadele",
+      "Türkiye Cumhuriyeti"
+    ],
+    "eventIds": [],
+    "atlasId": "cumhuriyet",
+    "biography": [
+      "Batı Anadolu’daki direnişin örgütlenmesinde görev aldı. Daha sonra Ankara hükûmetini Moskova’da elçi olarak temsil etti."
+    ],
+    "search": "Ali Fuat Paşa Kolordu ve cephe kumandanı Türkiye Cumhuriyeti Millî Mücadele Türkiye Cumhuriyeti",
+    "portrait": {
+      "type": "photo",
+      "image": "img/gorsel-7-11-1/ali-fuat-cebesoy.jpg",
+      "width": 180,
+      "height": 234,
+      "label": "Tarihî fotoğraf",
+      "credit": "Fotoğrafçı kaydedilmemiş",
+      "date": "1930’lar",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Ali_Fuat_Cebesoy.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Ali_Fuat_Cebesoy.jpg#Licensing"
+    }
+  },
+  {
+    "id": "rauf-orbay",
+    "title": "Rauf Orbay",
+    "category": "Millî Mücadele",
+    "stateId": "cumhuriyet",
+    "rank": "Deniz subayı ve devlet adamı",
+    "years": "1881–1964",
+    "summary": "Osmanlı deniz subayı olarak tanındı ve Mondros Mütarekesi’ni imzalayan heyetin başkanlığını yaptı. Millî Mücadele’de siyasî ve temsil görevleri üstlendi.",
+    "source": "https://islamansiklopedisi.org.tr/orbay-huseyin-rauf",
+    "aliases": [
+      "Hüseyin Rauf"
+    ],
+    "career": [
+      {
+        "date": "1912–1913",
+        "milestone": "Balkan Savaşı’nda Hamidiye kruvazörüne komuta etti.",
+        "source": "https://islamansiklopedisi.org.tr/orbay-huseyin-rauf"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2039,
+    "url": "komutan-rauf-orbay.html",
+    "verification": "verified",
+    "region": "Türkiye Cumhuriyeti",
+    "categories": [
+      "Millî Mücadele",
+      "Türkiye Cumhuriyeti"
+    ],
+    "eventIds": [],
+    "atlasId": "cumhuriyet",
+    "biography": [
+      "Osmanlı deniz subayı olarak tanındı ve Mondros Mütarekesi’ni imzalayan heyetin başkanlığını yaptı. Millî Mücadele’de siyasî ve temsil görevleri üstlendi."
+    ],
+    "search": "Hüseyin Rauf Deniz subayı ve devlet adamı Türkiye Cumhuriyeti Millî Mücadele Türkiye Cumhuriyeti",
+    "portrait": {
+      "type": "photo",
+      "image": "img/gorsel-7-11-1/rauf-orbay.jpg",
+      "width": 153,
+      "height": 366,
+      "label": "Tarihî fotoğraf",
+      "credit": "Fotoğrafçı kaydedilmemiş",
+      "date": "28 Nisan 1913",
+      "license": "Kamu malı",
+      "source": "https://commons.wikimedia.org/wiki/File:Gen%C3%A7_Rauf_Orbay.jpg",
+      "licenseUrl": "https://commons.wikimedia.org/wiki/File:Gen%C3%A7_Rauf_Orbay.jpg#Licensing"
+    }
+  },
+  {
+    "id": "enver-pasa",
+    "title": "Enver Paşa",
+    "category": "Son Osmanlı dönemi",
+    "stateId": "osmanli",
+    "rank": "Harbiye nâzırı ve başkumandan vekili",
+    "years": "1881–1922",
+    "summary": "İttihat ve Terakkî’nin önde gelen kadrosundandı. Birinci Dünya Savaşı’nda Osmanlı askerî yönetiminde merkezî sorumluluk üstlendi. Sarıkamış harekâtı ağır kayıplarla sonuçlandı.",
+    "source": "https://islamansiklopedisi.org.tr/enver-pasa",
+    "aliases": [],
+    "career": [
+      {
+        "date": "1914",
+        "milestone": "Harbiye nâzırı oldu.",
+        "source": "https://islamansiklopedisi.org.tr/enver-pasa"
+      }
+    ],
+    "section": "komutanlar",
+    "sectionName": "Türk Komutanları",
+    "order": 2040,
+    "url": "komutan-enver-pasa.html",
+    "verification": "verified",
+    "region": "Osmanlı İmparatorluğu",
+    "categories": [
+      "Son Osmanlı dönemi"
+    ],
+    "eventIds": [],
+    "atlasId": "osmanli",
+    "biography": [
+      "İttihat ve Terakkî’nin önde gelen kadrosundandı. Birinci Dünya Savaşı’nda Osmanlı askerî yönetiminde merkezî sorumluluk üstlendi. Sarıkamış harekâtı ağır kayıplarla sonuçlandı."
+    ],
+    "search": "Harbiye nâzırı ve başkumandan vekili Osmanlı İmparatorluğu Son Osmanlı dönemi"
+  }
+]

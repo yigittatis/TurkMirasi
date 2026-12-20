@@ -1,0 +1,493 @@
+[
+  {
+    "id": "hun",
+    "title": "Büyük Hun İmparatorluğu (Asya Hun Devleti)",
+    "years": "MÖ 209 dolayları – MS 48",
+    "url": "tarih/hun.html",
+    "region": "Moğolistan bozkırları, Ordos ve Çin’in kuzey sınırı",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Mete döneminde güçlenen Xiongnu birliği, Han Çin’iyle savaş ve diplomasi yoluyla ilişki kurdu.",
+    "source": "https://www.iranicaonline.org/articles/xiongnu/",
+    "image": "img/devletler-7-1-1/hun.svg",
+    "alt": "Büyük Hun İmparatorluğu (Asya Hun Devleti) için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": -209,
+      "aliases": [
+        "Asya Hun Devleti",
+        "Xiongnu"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Xiongnu_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Büyük Hun İmparatorluğu (Asya Hun Devleti) için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/c/c7/Flag_of_Xiongnu_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "6095f2ed2cd9b10314be988845a5e12f3be39d59"
+    }
+  },
+  {
+    "id": "avrupa-hunlari",
+    "title": "Avrupa Hun İmparatorluğu",
+    "years": "Yaklaşık 375 – 450’lerin ortası",
+    "url": "tarih/avrupa-hunlari.html",
+    "region": "Karadeniz’in kuzeyi, Orta Tuna ve Karpat Havzası",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Attila çağında Orta Tuna’dan Roma’nın iki yarısıyla pazarlık yürüten bir güç hâline geldi.",
+    "source": "https://islamansiklopedisi.org.tr/turk",
+    "image": "img/devletler-7-1-1/avrupa-hunlari.svg",
+    "alt": "Avrupa Hun İmparatorluğu için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 375,
+      "aliases": [
+        "Avrupa Hunları",
+        "Attila’nın Hun birliği"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Huns_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Avrupa Hun İmparatorluğu için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/2/26/Flag_of_the_Huns_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "0c8eb5836dccc34e14586b25956f7f51522d8765"
+    }
+  },
+  {
+    "id": "gokturkler",
+    "title": "Göktürk Kağanlığı",
+    "years": "552–744 (iki kağanlık evresi)",
+    "url": "tarih/gokturkler.html",
+    "region": "Ötüken, Orhun Vadisi ve İç Asya",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Bumin’in kurduğu kağanlık ile daha sonra Kutluk’un kurduğu ikinci kağanlık aynı sergi kaydında ele alınır.",
+    "source": "https://islamansiklopedisi.org.tr/turk",
+    "image": "img/devletler-7-1-1/gokturkler.svg",
+    "alt": "Göktürk Kağanlığı için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 552,
+      "aliases": [
+        "Kök Türkler",
+        "Türk Kağanlığı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_G%C3%B6kt%C3%BCrks_Khaganate.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Göktürk Kağanlığı için kullanılan modern temsil.",
+      "imageWidth": 800,
+      "imageHeight": 533,
+      "imageAuthor": "Jelican9",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/1/10/Flag_of_the_G%C3%B6kt%C3%BCrks_Khaganate.svg",
+      "imageSha1": "938a22b1d86a2df53f1d9d4f76704e521de759dd"
+    }
+  },
+  {
+    "id": "uygur",
+    "title": "Uygur Kağanlığı",
+    "years": "744/745–840",
+    "url": "tarih/uygur.html",
+    "region": "Orhun Vadisi, Ötüken ve Moğolistan bozkırları",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Ötüken merkezli yönetim, Tang Çin’iyle ilişkiler kurdu ve Ordu Balık’ta kalıcı bir merkez geliştirdi.",
+    "source": "https://islamansiklopedisi.org.tr/uygurlar",
+    "image": "img/devletler-7-1-1/uygur.svg",
+    "alt": "Uygur Kağanlığı için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 744,
+      "aliases": [
+        "Ötüken Uygur Kağanlığı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Uyghur_Khaganate_(16_Great_Turkic_Empires)_2.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Uygur Kağanlığı için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/2/28/Flag_of_Uyghur_Khaganate_(16_Great_Turkic_Empires)_2.svg",
+      "imageSha1": "95e9bdeb5afaf57d1bde5a16dc9a758ffde5d2a7"
+    }
+  },
+  {
+    "id": "karahanlilar",
+    "title": "Karahanlı Devleti",
+    "years": "9. yüzyıl ortaları – 1212",
+    "url": "tarih/karahanlilar.html",
+    "region": "Balasagun, Kâşgar ve Mâverâünnehir",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Türkçe siyaset ve dil eserleriyle tanınan hanedan, Kâşgar’dan Semerkant’a uzanan kent ağını yönetti.",
+    "source": "https://islamansiklopedisi.org.tr/karahanlilar",
+    "image": "img/devletler-7-1-1/karahanlilar.svg",
+    "alt": "Karahanlı Devleti için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 840,
+      "aliases": [
+        "Karahanlılar",
+        "Hâkāniyye"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Kara-Khanid_Khanate_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Karahanlı Devleti için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/6/62/Flag_of_Kara-Khanid_Khanate_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "8094a35570f5f433aed5cb70fd035334c2c899ef"
+    }
+  },
+  {
+    "id": "gazneliler",
+    "title": "Gazneli Devleti",
+    "years": "963–1186",
+    "url": "tarih/gazneliler.html",
+    "region": "Gazne, Horasan ve Pencap",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Gazne merkezli sultanlık Horasan ve Hindistan’a yöneldi, son döneminde Pencap’a çekildi.",
+    "source": "https://islamansiklopedisi.org.tr/gazneliler",
+    "image": "img/devletler-7-1-1/gazneliler.svg",
+    "alt": "Gazneli Devleti için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 963,
+      "aliases": [
+        "Gazneliler",
+        "Sebük Tegin hanedanı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Ghaznavids_(16_Great_Turkic_Empires)_2.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Gazneli Devleti için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/1/15/Flag_of_the_Ghaznavids_(16_Great_Turkic_Empires)_2.svg",
+      "imageSha1": "6b1be384342634b2689150ac2592d60c45698af8"
+    }
+  },
+  {
+    "id": "buyuk-selcuklu",
+    "title": "Büyük Selçuklu Devleti",
+    "years": "1040–1157",
+    "url": "tarih/buyuk-selcuklu.html",
+    "region": "Horasan, İran ve Irak",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Horasan’da güçlenen hanedan, İran ve Irak’ta geniş bir siyasî düzen kurdu.",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular",
+    "image": "img/devletler-7-1-1/buyuk-selcuklu.svg",
+    "alt": "Büyük Selçuklu Devleti için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 1040,
+      "aliases": [
+        "Büyük Selçuklular",
+        "Selçuklu Sultanlığı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Seljuk_Empire_(16_Great_Turkic_Empires)_1.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Büyük Selçuklu Devleti için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Flag_of_Seljuk_Empire_(16_Great_Turkic_Empires)_1.svg",
+      "imageSha1": "cca5b2a2fe575c4d0ad97a0710058fabfa7a65ef"
+    }
+  },
+  {
+    "id": "harezmsahlar",
+    "title": "Harzemşahlar Devleti",
+    "years": "1097 dolayları – 1231",
+    "url": "tarih/harezmsahlar.html",
+    "region": "Hârizm, Mâverâünnehir ve İran",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Amuderya’nın aşağı havzasından yükselen hanedan Moğol istilasıyla merkezî gücünü kaybetti.",
+    "source": "https://islamansiklopedisi.org.tr/harizmsahlar",
+    "image": "img/devletler-7-1-1/harezmsahlar.svg",
+    "alt": "Harzemşahlar Devleti için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 1097,
+      "aliases": [
+        "Hârizmşahlar",
+        "Harezmşahlar",
+        "Anuşteginliler"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Khwarazmian_Empire_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Harzemşahlar Devleti için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Flag_of_Khwarazmian_Empire_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "37a1ef2e7d114050b4e88b2e38ac75bc7c9479f8"
+    }
+  },
+  {
+    "id": "anadolu-selcuklu",
+    "title": "Anadolu Selçuklu Devleti",
+    "years": "1075–1308",
+    "url": "tarih/anadolu-selcuklu.html",
+    "region": "Konya · İznik · Kayseri",
+    "category": "Belgelenmiş sembol",
+    "summary": "Çift başlı kartal, Anadolu’daki Selçuklu hanedanlarının görsel kültüründe belgelenir. Bu çağdaş çizim motifi yorumlar.",
+    "source": "https://www.metmuseum.org/de/press-releases/court-and-cosmos-2016-exhibitions",
+    "image": "img/anadolu-selcuklu-kartal.svg",
+    "alt": "Çini biçimi içinde çift başlı kartalın çağdaş çizimi",
+    "verification": "verified"
+  },
+  {
+    "id": "osmanli",
+    "title": "Osmanlı İmparatorluğu",
+    "years": "1299/1302 dolayları – 1922",
+    "url": "tarih/osmanli.html",
+    "region": "Anadolu, Balkanlar, Doğu Akdeniz ve dönemlere göre Ortadoğu ile Kuzey Afrika",
+    "category": "Belgelenmiş tarihî bayrak · 1844 sonrası",
+    "summary": "Kuzeybatı Anadolu’da yükselen beylik üç kıtaya yayıldı. Saltanat 1922’de kaldırıldı.",
+    "source": "https://islamansiklopedisi.org.tr/osmanlilar",
+    "image": "img/devletler-7-1-1/osmanli.svg",
+    "alt": "Kırmızı zemin üzerinde beyaz hilal ve sekiz köşeli yıldız",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 1299,
+      "aliases": [
+        "Osmanlı Devleti",
+        "Devlet-i Aliyye"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Ottoman_Empire_(eight_pointed_star).svg",
+      "imageLicense": "Kamu malı (yazar beyanı)",
+      "imageNote": "Sekiz köşeli yıldızlı Osmanlı bayrağı. Commons çizimi, Royal Museums Greenwich’in L0092 görselini kaynak gösterir.",
+      "imageWidth": 900,
+      "imageHeight": 600,
+      "imageAuthor": "Dbl2010",
+      "imageLicenseUrl": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Ottoman_Empire_(eight_pointed_star).svg#Licensing",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/1/11/Flag_of_the_Ottoman_Empire_(eight_pointed_star).svg",
+      "imageSha1": "d9bc75842d660908139233edc72df038cb67a5d8"
+    }
+  },
+  {
+    "id": "cumhuriyet",
+    "title": "Türkiye Cumhuriyeti",
+    "years": "1923–günümüz",
+    "url": "tarih/cumhuriyet.html",
+    "region": "Ankara · Sivas",
+    "category": "Belgelenmiş devlet bayrağı",
+    "summary": "Beyaz ay yıldızlı albayrağın biçimi ve oranları 2893 sayılı Kanunla düzenlenir.",
+    "source": "https://www.president.gov.tr/cumhurbaskanligi/resmi-simgeler/bayrak/",
+    "image": "img/turkiye-bayragi.svg",
+    "alt": "Türkiye Cumhuriyeti’nin ay yıldızlı albayrağı",
+    "verification": "verified"
+  },
+  {
+    "id": "bati-hun",
+    "title": "Batı Hun İmparatorluğu",
+    "years": "MS 48–216 (fors listesindeki tarihleme)",
+    "url": "tarih/bati-hun.html",
+    "region": "İç Asya ve Han Çin’inin kuzey sınırı (karşılaştırılan Xiongnu kolları)",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Listedeki 48 ve 216 farklı Xiongnu kollarının tarihleriyle ilişkilidir. Aralığın tek bir batı devletine ait olduğu kesin değildir.",
+    "source": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7612788/",
+    "image": "img/devletler-7-1-1/bati-hun.svg",
+    "alt": "Batı Hun İmparatorluğu için kullanılan düz sarı temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 48,
+      "aliases": [
+        "Cumhurbaşkanlığı fors listesindeki Batı Hun kaydı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Bat%C4%B1_Hun_Devleti_Bayra%C4%9F%C4%B1.svg",
+      "imageLicense": "CC BY-SA 4.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Batı Hun İmparatorluğu için kullanılan modern temsil.",
+      "imageWidth": 300,
+      "imageHeight": 200,
+      "imageAuthor": "Gonuldagi",
+      "imageLicenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/6/6c/Bat%C4%B1_Hun_Devleti_Bayra%C4%9F%C4%B1.svg",
+      "imageSha1": "e59436690519108a3adc8146507176aa39851d22"
+    }
+  },
+  {
+    "id": "ak-hun",
+    "title": "Ak Hun İmparatorluğu",
+    "years": "5. yüzyıl ortaları – yaklaşık 560",
+    "url": "tarih/ak-hun.html",
+    "region": "Tohâristan, Mâverâünnehir ve Amuderya havzası",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Sâsânîlerin doğu siyasetini etkileyen Eftalit üstünlüğü, Batı Göktürk–Sâsânî ittifakı karşısında çözüldü.",
+    "source": "https://www.iranicaonline.org/articles/hephthalites/",
+    "image": "img/devletler-7-1-1/ak-hun.svg",
+    "alt": "Ak Hun İmparatorluğu için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 450,
+      "aliases": [
+        "Eftalitler",
+        "Hephthalites",
+        "Hayâtıla"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Hephthalites_(16_Great_Turkic_Empires)_2.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Ak Hun İmparatorluğu için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/1/1b/Flag_of_the_Hephthalites_(16_Great_Turkic_Empires)_2.svg",
+      "imageSha1": "7f1879a25dc6cdfae2d77173488af29a92c38ed2"
+    }
+  },
+  {
+    "id": "avar",
+    "title": "Avar Kağanlığı",
+    "years": "567/568 – 9. yüzyıl başları",
+    "url": "tarih/avar.html",
+    "region": "Karpat Havzası, Tuna ve Tisa",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Karpat Havzası’nda Bizans ve Frank dünyalarıyla ilişki kuran bir kağanlık gelişti.",
+    "source": "https://islamansiklopedisi.org.tr/turk",
+    "image": "img/devletler-7-1-1/avar.svg",
+    "alt": "Avar Kağanlığı için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 567,
+      "aliases": [
+        "Avrupa Avarları",
+        "Karpat Havzası Avarları"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Avar_Khaganate_(16_Great_Turkic_Empires)_2.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Avar Kağanlığı için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/9/91/Flag_of_Avar_Khaganate_(16_Great_Turkic_Empires)_2.svg",
+      "imageSha1": "2f70ecbb502610e56833477f49cbce3b5f244d5f"
+    }
+  },
+  {
+    "id": "hazar",
+    "title": "Hazar Kağanlığı",
+    "years": "7. yüzyıl ortaları – 10. yüzyıl sonları",
+    "url": "tarih/hazar.html",
+    "region": "Aşağı İdil, Don, Kuzey Kafkasya ve Hazar Denizi",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "İtil ve Kafkasya geçişlerini denetleyen kağanlık, ticaret ağları ve dinî çeşitliliğiyle öne çıktı.",
+    "source": "https://islamansiklopedisi.org.tr/hazarlar",
+    "image": "img/devletler-7-1-1/hazar.svg",
+    "alt": "Hazar Kağanlığı için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 650,
+      "aliases": [
+        "Hazar Hakanlığı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_the_Khazars_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Hazar Kağanlığı için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Flag_of_the_Khazars_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "3f9b50ff8bc818abfde8f98d3b5056f3b3a014bc"
+    }
+  },
+  {
+    "id": "altin-orda",
+    "title": "Altın Orda Devleti",
+    "years": "1240’lar – 1502 (Büyük Orda’nın sonu)",
+    "url": "tarih/altin-orda.html",
+    "region": "Deşt-i Kıpçak, İdil Havzası ve Karadeniz’in kuzeyi",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Moğol İmparatorluğu’nun batı ulusundan doğan hanlık, İdil boyunca gelişen kent ve ticaret ağlarına dayandı.",
+    "source": "https://islamansiklopedisi.org.tr/altin-orda-hanligi",
+    "image": "img/devletler-7-1-1/altin-orda.svg",
+    "alt": "Altın Orda Devleti için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 1240,
+      "aliases": [
+        "Altın Ordu",
+        "Cuci ulusu",
+        "Kıpçak Hanlığı"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Golden_Horde_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Altın Orda Devleti için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/8/89/Flag_of_Golden_Horde_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "bb4a643ee7857407b45d111b4a4b860a09916b3d"
+    }
+  },
+  {
+    "id": "timur",
+    "title": "Timur İmparatorluğu",
+    "years": "1370–1507",
+    "url": "tarih/timur.html",
+    "region": "Mâverâünnehir, Horasan ve İran",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Semerkant ve Herat, fetihlerin ardından mimarlık, astronomi ve kitap sanatlarının merkezleri oldu.",
+    "source": "https://islamansiklopedisi.org.tr/timurlular",
+    "image": "img/devletler-7-1-1/timur.svg",
+    "alt": "Timur İmparatorluğu için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 1370,
+      "aliases": [
+        "Timurlular",
+        "Timurlu Devleti"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Timurid_Empire_(16_Great_Turkic_Empires).svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Timur İmparatorluğu için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/4/4f/Flag_of_Timurid_Empire_(16_Great_Turkic_Empires).svg",
+      "imageSha1": "c1e6bec9611c25e4703ffe5c020144031747bf48"
+    }
+  },
+  {
+    "id": "babur",
+    "title": "Babür İmparatorluğu",
+    "years": "1526–1858 (1540–1555 kesintisiyle)",
+    "url": "tarih/babur.html",
+    "region": "Kuzey Hindistan, Pencap ve dönemlere göre Dekken",
+    "category": "Yaygın kullanılan temsilî bayrak",
+    "summary": "Bâbür’ün Kuzey Hindistan’da kurduğu hanedan, Ekber ve halefleri döneminde genişledi.",
+    "source": "https://islamansiklopedisi.org.tr/baburluler",
+    "image": "img/devletler-7-1-1/babur.svg",
+    "alt": "Babür İmparatorluğu için kullanılan temsilî bayrak",
+    "timeline": {
+      "scope": "fors-16",
+      "start": 1526,
+      "aliases": [
+        "Bâbürlüler",
+        "Timurlu-Hint İmparatorluğu",
+        "Mughal İmparatorluğu"
+      ],
+      "imageSource": "https://commons.wikimedia.org/wiki/File:Flag_of_Mughal_Empire_(16_Great_Turkic_Empires)_2.svg",
+      "imageLicense": "CC0 1.0",
+      "imageNote": "16 Büyük Türk Devleti seçkisinde Babür İmparatorluğu için kullanılan modern temsil.",
+      "imageWidth": 3264,
+      "imageHeight": 2175,
+      "imageAuthor": "Kirsehirlitv",
+      "imageLicenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "imageOriginal": "https://upload.wikimedia.org/wikipedia/commons/7/7b/Flag_of_Mughal_Empire_(16_Great_Turkic_Empires)_2.svg",
+      "imageSha1": "2782eeb6662f184f6ab94e7123f558bab4873892"
+    }
+  }
+]

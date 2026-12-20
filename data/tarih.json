@@ -1,0 +1,217 @@
+[
+  {
+    "id": "erken-bozkir",
+    "title": "Erken bozkır toplulukları",
+    "years": "Antik Çağ",
+    "category": "Antik Çağ",
+    "summary": "Arkeoloji, bozkırdaki eski toplulukların yaşamını araştırmanın başlıca yollarından biridir.",
+    "detail": "Yerleşimler, mezarlar, hayvan kalıntıları ve metal eşyalar üretim ve dolaşım hakkında ipuçları verir. Bir eşya tipinin uzak bölgelerde görülmesi ticaretle, taklitle veya göçle açıklanabilir.",
+    "source": "https://whc.unesco.org/en/list/1081/",
+    "url": "tarih/erken-bozkir.html"
+  },
+  {
+    "id": "hun",
+    "title": "Asya Hun Devleti",
+    "years": "MÖ 3. yy. sonlarından itibaren",
+    "summary": "Orta Asya bozkırlarında Çin kaynaklarının Xiongnu adıyla andığı siyasî birlik.",
+    "people": "Mete Han (Modu)",
+    "event": "MÖ 209 dolaylarında Mete’nin iktidara gelişi",
+    "detail": "Hun birliğinin güç kazanmasında önemli bir dönüm noktasıdır. Xiongnu topluluklarının dili ve etnik bileşimi üzerine farklı görüşler vardır.",
+    "source": "https://islamansiklopedisi.org.tr/asya#4-islam-oncesi-turk-devletleri",
+    "url": "tarih/hun.html"
+  },
+  {
+    "id": "mete-han",
+    "title": "Mete Han",
+    "years": "MÖ 209 dolayları–MÖ 174",
+    "category": "MÖ 209 dolayları–MÖ 174",
+    "summary": "Çin tarih yazımında Modu adıyla anılan Xiongnu hükümdarı.",
+    "detail": "Han hanedanı ile yapılan savaşlar ve antlaşmalar bozkır ile tarım bölgeleri arasındaki ilişkinin diplomatik boyutunu gösterir. Mete’nin yönetimi hakkındaki başlıca yazılı bilgiler Çin tarihçilerinden gelir.",
+    "source": "https://islamansiklopedisi.org.tr/asya#4-islam-oncesi-turk-devletleri",
+    "url": "tarih/mete-han.html"
+  },
+  {
+    "id": "avrupa-hunlari",
+    "title": "Avrupa Hunları",
+    "years": "4–5. yüzyıl",
+    "category": "4–5. yüzyıl",
+    "summary": "Geç Antik Çağ’da Karadeniz’in kuzeyinden Orta Avrupa’ya uzanan bir siyasî güç ortaya çıktı.",
+    "detail": "Attila ve Bleda’nın yönetiminde Hunlar Doğu Roma üzerinde askerî ve diplomatik baskı kurdu. Attila daha sonra tek başına hüküm sürdü. 451’de Galya’ya, ardından İtalya’ya sefer düzenledi.",
+    "source": "https://www.britannica.com/topic/Hun-people",
+    "url": "tarih/avrupa-hunlari.html",
+    "people": "Bleda, Attila, Priskos",
+    "event": "451 · Galya seferi"
+  },
+  {
+    "id": "gokturk",
+    "title": "Göktürk Kağanlığı",
+    "years": "552–8. yy. ortaları",
+    "summary": "Bumin Kağan’ın kurduğu ilk kağanlığı, kesintinin ardından İkinci Türk Kağanlığı izledi.",
+    "people": "Bumin Kağan, Bilge Kağan, Kül Tigin",
+    "event": "8. yüzyıl · Orhun yazıtları",
+    "detail": "Kül Tigin ve Bilge Kağan adına dikilen yazıtlar, kağanlığın kendi diliyle bıraktığı siyasî ve edebî belgelerdir.",
+    "source": "https://whc.unesco.org/en/list/1081/",
+    "url": "tarih/gokturkler.html"
+  },
+  {
+    "id": "bilge-kagan",
+    "title": "Bilge Kağan",
+    "years": "716–734",
+    "category": "716–734",
+    "summary": "İkinci Türk Kağanlığı hükümdarı ve Orhun yazıtlarından birinin adına dikildiği kişi.",
+    "detail": "Bilge Kağan döneminde kardeşi Kül Tigin ve devlet adamı Tonyukuk siyasî ve askerî gelişmelerde rol oynadı. Yazıtlardaki hükümdarlık dili, halkın birliği ve devlet düzeni üzerinde durur.",
+    "source": "https://whc.unesco.org/en/list/1081/",
+    "url": "tarih/bilge-kagan.html"
+  },
+  {
+    "id": "orhun-yazitlari",
+    "title": "Orhun Yazıtları",
+    "years": "8. yüzyıl",
+    "category": "8. yüzyıl",
+    "summary": "Moğolistan’daki taş yazıtlar Eski Türkçe ve kağanlık tarihi için birincil kaynaklardır.",
+    "detail": "Kül Tigin ile Bilge Kağan anıtları, hükümdarlık anlatısı, seferler ve halka hitap gibi unsurlar içerir. Tonyukuk yazıtları, devlet adamının kendi icraatlarını nasıl sunduğunu gösterir.",
+    "source": "https://whc.unesco.org/en/list/1081/",
+    "url": "tarih/orhun-yazitlari.html"
+  },
+  {
+    "id": "uygur",
+    "title": "Uygur Kağanlığı",
+    "years": "744/745–840",
+    "summary": "Ötüken çevresindeki kağanlık, Göktürk egemenliğinin sona ermesinin ardından kuruldu.",
+    "people": "Kutluk Bilge Kül Kağan, Bögü Kağan",
+    "event": "840 · Ötüken’deki kağanlığın sonu",
+    "detail": "Kırgız saldırısının ardından Ötüken’deki kağanlık dağıldı. Başka bölgelere göç eden Uygur toplulukları yeni siyasî merkezler kurdu.",
+    "source": "https://islamansiklopedisi.org.tr/uygurlar",
+    "url": "tarih/uygur.html"
+  },
+  {
+    "id": "karahanlilar",
+    "title": "Karahanlılar",
+    "years": "9. yüzyıl ortaları–1212",
+    "category": "9. yüzyıl ortaları–1212",
+    "summary": "Balasagun ve Kâşgar gibi merkezleri yöneten Türk hanedanı.",
+    "detail": "10. yüzyılda hanedanın İslamlaşmasıyla Orta Asya’nın dinî ve siyasî ilişkileri değişti. İlig Han Nasr 999’da Buhara’yı alarak Sâmânî yönetiminin sona ermesinde rol oynadı.",
+    "source": "https://islamansiklopedisi.org.tr/karahanlilar",
+    "url": "tarih/karahanlilar.html",
+    "people": "İlig Han Nasr, Yusuf Has Hacib, Kâşgarlı Mahmud",
+    "event": "999 · Buhara’nın alınması"
+  },
+  {
+    "id": "gazneliler",
+    "title": "Gazneliler",
+    "years": "963–1186",
+    "category": "963–1186",
+    "summary": "Gazne merkezli hanedan, Horasan’dan Kuzey Hindistan’a uzanan bölgelerde etkili oldu.",
+    "detail": "Sebük Tegin’in ardından Sultan Mahmud yönetimi genişletti. 1040 Dandanakan yenilgisi Gaznelilerin Horasan’daki hâkimiyetini zayıflattı ve ağırlık merkezi doğuya kaydı.",
+    "source": "https://islamansiklopedisi.org.tr/gazneliler",
+    "url": "tarih/gazneliler.html",
+    "people": "Sebük Tegin, Sultan Mahmud, Sultan Mesud",
+    "event": "1040 · Dandanakan yenilgisi"
+  },
+  {
+    "id": "buyuk-selcuklu",
+    "title": "Büyük Selçuklu Devleti",
+    "years": "1040–1157",
+    "summary": "Oğuzların Kınık boyundan gelen hanedan, Horasan’dan başlayarak İran ve çevresine yayıldı.",
+    "people": "Tuğrul Bey, Alparslan, Melikşah",
+    "event": "1071 · Malazgirt Savaşı",
+    "detail": "Alparslan’ın Bizans ordusunu yenmesi, Anadolu’daki Selçuklu ilerleyişinde bir dönüm noktası oldu.",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular",
+    "url": "tarih/buyuk-selcuklu.html"
+  },
+  {
+    "id": "dandanakan",
+    "title": "Dandanakan Savaşı",
+    "years": "1040",
+    "category": "1040",
+    "summary": "Selçuklular ile Gaznelilerin Horasan’da karşı karşıya geldiği savaş.",
+    "detail": "Sultan Mesud’un ordusu çöl çevresindeki sefer sırasında ikmal sorunları yaşadı. Selçuklu zaferi, Tuğrul ve Çağrı beylerin Horasan’daki yönetiminin güçlenmesini sağladı.",
+    "source": "https://islamansiklopedisi.org.tr/dandanakan-savasi",
+    "url": "tarih/dandanakan.html"
+  },
+  {
+    "id": "alparslan",
+    "title": "Alparslan",
+    "years": "1063–1072",
+    "category": "1063–1072",
+    "summary": "Malazgirt Savaşı’nda Selçuklu ordusuna komuta eden Büyük Selçuklu sultanı.",
+    "detail": "Tuğrul Bey’den sonra sultan oldu. 1071’de İmparator IV. Romanos Diogenes’e karşı kazandığı savaş Anadolu’daki güç ilişkilerini değiştirdi.",
+    "source": "https://islamansiklopedisi.org.tr/alparslan",
+    "url": "tarih/alparslan.html"
+  },
+  {
+    "id": "divanu-lugatit-turk",
+    "title": "Dîvânu Lugâti’t-Türk",
+    "years": "11. yüzyıl",
+    "category": "11. yüzyıl",
+    "summary": "Kâşgarlı Mahmud’un Türkçe söz varlığını Arapça açıklayan eseri.",
+    "detail": "Eserde kelimeler, atasözleri ve şiir örnekleri bulunur. Yazar farklı toplulukların dil kullanımları hakkında gözlemler aktarır. Eserde bir dünya haritası da yer alır.",
+    "source": "https://islamansiklopedisi.org.tr/divanu-lugatit-turk",
+    "url": "tarih/divanu-lugatit-turk.html"
+  },
+  {
+    "id": "kutadgu-bilig",
+    "title": "Kutadgu Bilig",
+    "years": "11. yüzyıl",
+    "category": "11. yüzyıl",
+    "summary": "Yusuf Has Hacib’in yönetim, adalet ve insan hayatı üzerine manzum eseri.",
+    "detail": "Karahanlı döneminde yazılan eser, devlet yönetimi ve ahlâkı simgesel kişiler arasındaki konuşmalarla inceler. Kün Togdı hükümdar, Ay Toldı vezir olarak anlatının içinde yer alır.",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig",
+    "url": "tarih/kutadgu-bilig.html"
+  },
+  {
+    "id": "anadolu-selcuklu",
+    "title": "Anadolu Selçuklu Devleti",
+    "years": "1075–1308",
+    "summary": "Süleyman Şah, İznik merkezli bir devlet kurdu. Konya sonraki dönemin başlıca yönetim merkezi oldu.",
+    "people": "Kutalmışoğlu Süleyman Şah, I. Alâeddin Keykubad",
+    "event": "1243 · Kösedağ Savaşı",
+    "detail": "Yenilgi sonrasında Anadolu Selçukluları Moğollara vergi ödemeyi kabul etti. Devletin siyasî hareket alanı daraldı.",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular",
+    "url": "tarih/anadolu-selcuklu.html"
+  },
+  {
+    "id": "harezmsahlar",
+    "title": "Harezmşahlar",
+    "years": "1097–1231",
+    "category": "1097–1231",
+    "summary": "Anuştegin soyundan gelen hükümdarlar Harezm’den hareketle geniş bir egemenlik alanı kurdu.",
+    "detail": "Alâeddin Muhammed döneminde ülke genişledi. Cengiz Han’ın seferleri devletin başlıca merkezlerini sarstı. Celâleddin Harezmşah, babasının ardından çeşitli bölgelerde egemenliğini yeniden kurmaya çalıştı.",
+    "source": "https://islamansiklopedisi.org.tr/harizmsahlar",
+    "url": "tarih/harezmsahlar.html",
+    "people": "Alâeddin Muhammed, Celâleddin Harezmşah",
+    "event": "13. yüzyıl başları · Cengiz Han’ın Harezm seferleri"
+  },
+  {
+    "id": "kosedag",
+    "title": "Kösedağ Savaşı",
+    "years": "1243",
+    "category": "1243",
+    "summary": "Anadolu Selçuklularının Moğol kuvvetleri karşısında yenildiği savaş.",
+    "detail": "II. Gıyâseddin Keyhusrev ve Baycu Noyan’ın kuvvetleri karşı karşıya geldi. Yenilgi sonrasında vergi yükümlülüğü ve Moğol nüfuzu arttı.",
+    "source": "https://islamansiklopedisi.org.tr/kosedag-savasi",
+    "url": "tarih/kosedag.html"
+  },
+  {
+    "id": "osmanli",
+    "title": "Osmanlı Devleti",
+    "years": "Yaklaşık 1300–1922",
+    "summary": "Kuzeybatı Anadolu’da ortaya çıkan Osmanlı beyliği zamanla üç kıtaya yayılan bir imparatorluğa dönüştü.",
+    "people": "Osman Bey, II. Mehmed",
+    "event": "1453 · İstanbul’un fethi",
+    "detail": "II. Mehmed döneminde İstanbul’un alınması Bizans İmparatorluğu’nun sonunu getirdi. Osmanlı saltanatı 1922’de kaldırıldı.",
+    "source": "https://islamansiklopedisi.org.tr/osmanlilar",
+    "url": "tarih/osmanli.html"
+  },
+  {
+    "id": "cumhuriyet",
+    "title": "Türkiye Cumhuriyeti",
+    "years": "1923–günümüz",
+    "summary": "Millî Mücadele’nin ardından Ankara’da cumhuriyet yönetimi kuruldu.",
+    "people": "Mustafa Kemal Atatürk",
+    "event": "29 Ekim 1923 · Cumhuriyet’in ilanı",
+    "detail": "TBMM’nin kabul ettiği anayasa değişikliğiyle yönetim biçimi cumhuriyet oldu. Mustafa Kemal ilk cumhurbaşkanı seçildi.",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf",
+    "url": "tarih/cumhuriyet.html"
+  }
+]

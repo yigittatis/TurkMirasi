@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+<title id="title">Kuğu Motifi için temsilî çizim</title>
+<defs><linearGradient id="ground" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#152631"/><stop offset="1" stop-color="#151519"/></linearGradient><radialGradient id="glow" cx="55%" cy="28%" r="55%"><stop stop-color="#91a2a5"/><stop offset="1" stop-color="#152631" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="400" fill="url(#ground)"/><rect width="720" height="400" fill="url(#glow)"/>
+<circle cx="406" cy="82.5" r="33.5" fill="#91a2a5" opacity=".56"/>
+<path d="M0 255q122 28 240 4t480-7v188H0Z" fill="#21343c" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M43 300q110 20 220-4t380 4m-484 38q122-16 270-2m-349 40q185 19 327-1t212 2" fill="none" stroke="#9ba8a1" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M161 270q82-44 166-7 50 18 72-9 14-24-22-55-38-35 2-61 26-17 54 13l-44 8q-9 11 17 38 61 72-31 99-73 22-214-26Z" fill="#ece0c9" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 22h131m414 356h131" stroke="#c59983" stroke-opacity=".54" stroke-width="2"/>
+</svg>

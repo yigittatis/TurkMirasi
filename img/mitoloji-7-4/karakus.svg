@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+<title id="title">Kara Kuş için temsilî çizim</title>
+<defs><linearGradient id="ground" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#1c2434"/><stop offset="1" stop-color="#151519"/></linearGradient><radialGradient id="glow" cx="42%" cy="28%" r="55%"><stop stop-color="#a28a70"/><stop offset="1" stop-color="#1c2434" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="400" fill="url(#ground)"/><rect width="720" height="400" fill="url(#glow)"/>
+<circle cx="393" cy="76" r="27" fill="#a28a70" opacity=".56"/>
+<path d="M0 266L135 145l79 68 112-121 145 120 87-57 162 118v127H0Z" fill="#17252b" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M96 159q96-33 232 69l27-19 29 9 11-41 18 48q125-87 228-68-67 51-131 122-58 40-116 17l-35 41-31-43q-80 10-114-34Z" fill="#1d2028" stroke="#d0aa82" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 22h131m414 356h131" stroke="#c59983" stroke-opacity=".54" stroke-width="2"/>
+</svg>

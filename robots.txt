@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://yigittatis.github.io/TurkMirasi/sitemap.xml
