@@ -1,7 +1,7 @@
 # Türk Mirası
 
-- **Canlı site** · Bekliyor. Doğrulanmış yayın adresi 7.11.5.E aşamasında eklenecek.
-- **GitHub deposu** · Bekliyor. Doğrulanmış depo bağlantısı 7.11.5.E aşamasında eklenecek.
+- **Canlı site** · [https://yigittatis.github.io/TurkMirasi/](https://yigittatis.github.io/TurkMirasi/)
+- **GitHub deposu** · [https://github.com/yigittatis/TurkMirasi](https://github.com/yigittatis/TurkMirasi)
 
 ## Projenin amacı
 
@@ -72,8 +72,8 @@ Satırlar çalışma ağacındaki güncel dosyalara göre verilmiştir. Git depo
 | Hazır çerçeve veya kütüphane kullanmama | [index.html 11–16](index.html#L11-L16), [js/main.js 120–125](js/main.js#L120-L125) | Yerel betikler standart DOM API’leri kullanır. |
 | Düzenli klasör yapısı | [preview.cjs 14–25](preview.cjs#L14-L25), [tools/7114-pages.cjs 1–3](tools/7114-pages.cjs#L1-L3) | `css/`, `js/`, `img/`, `data/` ve konu klasörleri ayrıdır. |
 | Açıklayıcı değişken ve fonksiyon adları | [js/main.js 133–145](js/main.js#L133-L145), [198–207](js/main.js#L198-L207), [js/form.js 10–22](js/form.js#L10-L22) | `setSafeLink`, `fetchCollection` ve `validateField` yaptıkları işi belirtir. |
-| GitHub deposu | [README.md 4](README.md#L4), `git remote -v` | Uzak depo tanımlı değil. Bağlantı 7.11.5.E’de eklenecek. |
-| Düzenli ve anlamlı commit mesajları | `git log -6 --oneline` | Yerelde altı açıklayıcı commit var. Hepsi 26.11.2026 tarihli ve sonuncusu 3.0 sürümüne ait. Güncel değişiklikler henüz commit edilmedi. |
+| GitHub deposu | [README.md 4](README.md#L4), [herkese açık depo](https://github.com/yigittatis/TurkMirasi) | Kaynaklar main dalında, yayın çıktısı gh-pages dalında. |
+| Düzenli ve anlamlı commit mesajları | [Kaynak commitleri](https://github.com/yigittatis/TurkMirasi/commits/main/), [yayın commitleri](https://github.com/yigittatis/TurkMirasi/commits/gh-pages/) | Özgün altı geliştirme commiti kişisel e-posta gizliliği için yerelde korunur. Herkese açık bağımsız depoda doğrulanmış kaynak ekleme, üretim yayını ve README güncellemesi gerçek commitlerle kayıtlıdır. |
 
 ## Kullanılan API ve veri kaynakları
 
@@ -99,7 +99,7 @@ Obsidian Archive ana sayfası, koyu tema ve iki tarayıcı genişliğinde.
 
 [![Türk Mirası ana sayfası, 390 piksel mobil görünüm](ekran-goruntuleri/7.11.5.B/chrome-4dcBlH/ana390.jpg)](ekran-goruntuleri/7.11.5.B/chrome-4dcBlH/ana390.jpg)
 
-Yayın yapılamazsa CEN303 yönergesi, nedenin README’de açıklanmasını ve tüm sayfaların telefon ve masaüstü görüntülerinin eklenmesini ister. Bu iki ana sayfa görüntüsü örnek niteliğindedir. Mevcut 842 belge için koşullu tam set 1.684 görünüm içerir.
+Site GitHub Pages üzerinde HTTPS ile ücretsiz, reklamsız ve eğitim amaçlı yayımlanmaktadır. Kaynak depo main dalında, yalnızca statik yayın dosyaları gh-pages dalında yer alır. Yukarıdaki iki ekran görüntüsü masaüstü ve mobil görünümü gösterir.
 
 ## Yerel çalıştırma
 
