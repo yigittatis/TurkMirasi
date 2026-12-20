@@ -1,0 +1,91 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Tarih Atlası | Türk Mirası</title>
+  <meta name="description" content="Avrasya’da 18 döneme ait şehirleri, anıtları ve yakın coğrafyalarını etkileşimli haritada keşfedin.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/atlas.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Tarih Atlası | Türk Mirası">
+  <meta property="og:description" content="Avrasya’da 18 döneme ait şehirleri, anıtları ve yakın coğrafyalarını etkileşimli haritada keşfedin.">
+  <meta property="og:image" content="/img/bozkurt.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Tarih Atlası","description":"Avrasya’da 18 döneme ait şehirleri, anıtları ve yakın coğrafyalarını etkileşimli haritada keşfedin.","url":"/atlas.html","inLanguage":"tr"}</script>
+</head>
+<body class="gallery-atlas">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""><span>TÜRK MİRASI</span></a>
+    <nav id="navigation" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarih.html">Tarih</a>
+      <a href="mitoloji.html">Mitoloji</a>
+      <a href="kultur.html">Kültür</a>
+      <details class="nav-more active-section"><summary>Arşiv</summary><div class="nav-dropdown">
+        <a href="sinema.html">Sinema</a>
+        <a href="halk-muzigi.html">Müzik</a>
+        <a href="sozluk.html">Sözlük</a>
+        <a href="atlas.html" aria-current="page">Atlas</a>
+        <a href="gokturk-alfabesi.html">Göktürk Alfabesi</a>
+        <a href="kitaplar.html">Kitap Önerileri</a>
+        <a href="tarihciler.html">Türk Tarihçileri</a>
+        <a href="komutanlar.html">Türk Komutanları</a>
+        <a href="destanlar.html">Destanlar</a>
+        <a href="quiz.html">Bilgi Yarışması</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="iletisim.html">İletişim</a>
+      </div></details>
+      <a href="makaleler.html">Makaleler</a>
+      <a href="index.html#koleksiyonlar">Keşfet</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-button search-button" href="makaleler.html#arama" aria-label="Sitede ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a>
+      <a class="icon-button search-button" href="makaleler.html#favoriler" aria-label="Favoriler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></a>
+      <button type="button" id="theme" class="icon-button" aria-label="Koyu tema" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button type="button" id="menu" class="icon-button menu-button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="icerik" tabindex="-1">
+<section class="page-hero">
+  <div class="wrap page-heading">
+    <div class="page-title"><p class="eyebrow">Tarih koleksiyonu</p>
+  <h1>Tarih Atlası</h1></div>
+    <div class="page-intro"><p>Avrasya’da 18 döneme ait şehirleri, anıtları ve yakın coğrafyalarını etkileşimli haritada keşfedin.</p></div>
+  </div>
+  <div class="page-art" aria-hidden="true"></div>
+</section>
+<section class="wrap section atlas-section" aria-labelledby="atlas-heading">
+  <div class="section-head"><h2 id="atlas-heading">Tarihî konumlar</h2><span class="atlas-notice">Temsili / yaklaşık gösterim</span></div>
+  <p id="atlas-instructions">Bir dönem ve konum seçin. Fareyle sürükleyin veya yön tuşlarını kullanın. Dokunmatik ekranda haritayı taşımak için sürükleme düğmesini açın. + ve − yakınlığı değiştirir, Home başlangıç görünümünü açar.</p>
+  <div id="atlas-status" class="status" role="status">Yükleniyor…</div>
+  <div id="atlas-list" aria-busy="true" class="atlas-layout"></div>
+  <noscript><p>Haritayı kullanmak için JavaScript’i açın. Dönemleri <a href="tarih.html">Türk Tarihi koleksiyonundan</a> da okuyabilirsiniz.</p></noscript>
+  <section class="atlas-citation"><h3>Kaynakça ve İleri Okuma</h3>
+  <p>Arazi gölgesi, kara, göller ve akarsular Natural Earth 1:50 milyon ölçekli Avrasya verisine dayanır. Modern sınırlar düğmesi 1:110 milyon ölçekli güncel referans çizgilerini açar. Bordo alan yalnızca Osmanlı’nın 1 Ocak 1886 tarihli CShapes kesitidir. Diğer dönemler için tarihî kentler, anıtlar ve yaklaşık bölgesel konumlar gösterilir.</p>
+  <ul>
+    <li><a href="https://www.naturalearthdata.com/downloads/50m-raster-data/50m-gray-earth/">Natural Earth Gray Earth 3.2.0</a> · <a href="https://www.naturalearthdata.com/about/terms-of-use/">Kamu malı kullanım koşulları</a></li>
+    <li><a href="https://github.com/nvkelso/natural-earth-vector/tree/v5.1.2/geojson">Natural Earth v5.1.2 vektör katmanları</a></li>
+    <li><a href="https://icr.ethz.ch/data/cshapes/">Schvitz, Rüegger, Girardin, Cederman, Weidmann ve Gleditsch · CShapes 2.0</a> · <a href="https://creativecommons.org/licenses/by-nc-sa/4.0/">CC BY-NC-SA 4.0</a>. 1886 Osmanlı geometrisi atlas projeksiyonuna dönüştürüldü ve görünüm alanıyla sınırlandı. Bu uyarlama aynı lisansla paylaşılır. Ticari kullanım için hak sahibinin ayrıca izni gerekir.</li>
+  </ul>
+  </section>
+</section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""> Türk Mirası</a>
+  <p>CEN303 Web Mobil Programlama · Final Projesi</p>
+  <div class="footer-links">
+    <a href="makaleler.html">Makaleler</a>
+    <a href="quiz.html">Bilgi yarışması</a>
+    <a href="iletisim.html">İletişim</a>
+  </div>
+</div></footer>
+</body>
+</html>

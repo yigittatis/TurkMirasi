@@ -1,0 +1,399 @@
+[
+  {
+    "id": "dandanakan",
+    "title": "Dandanakan Muharebesi",
+    "date": "1040",
+    "region": "Horasan",
+    "parties": "Selçuklular ve Gazneliler",
+    "context": "Horasan hâkimiyeti için mücadele eden iki taraf Dandanakan’da karşılaştı.",
+    "result": "Gaznelilerin yenilgisi Büyük Selçuklu Devleti’nin kuruluşunu hızlandırdı.",
+    "source": "https://islamansiklopedisi.org.tr/tugrul-bey",
+    "roles": {
+      "tugrul-bey": "Selçuklu hanedanının önde gelen liderlerinden biri olarak savaşta yer aldı.",
+      "cagri-bey": "Selçuklu tarafında komuta sorumluluğu üstlendi."
+    }
+  },
+  {
+    "id": "malazgirt",
+    "title": "Malazgirt Muharebesi",
+    "date": "26 Ağustos 1071",
+    "region": "Malazgirt",
+    "parties": "Büyük Selçuklular ve Bizans",
+    "context": "Bizans İmparatoru Romanos Diogenes doğu seferine çıktı.",
+    "result": "Bizans ordusu yenildi ve imparator esir alındı. Anadolu’daki siyasî dönüşüm sonraki yıllarda gelişti.",
+    "source": "https://islamansiklopedisi.org.tr/alparslan",
+    "roles": {
+      "alp-arslan": "Selçuklu tarafının hükümdarı ve komutanıydı."
+    }
+  },
+  {
+    "id": "yassicemen",
+    "title": "Yassıçemen Muharebesi",
+    "date": "1230",
+    "region": "Erzincan çevresi",
+    "parties": "Türkiye Selçukluları ve müttefikleri; Hârizmşahlar",
+    "context": "Doğu Anadolu’daki hâkimiyet rekabeti iki hükümdarı karşı karşıya getirdi.",
+    "result": "Hârizmşah kuvvetleri yenildi.",
+    "source": "https://islamansiklopedisi.org.tr/celaleddin-harizmsah",
+    "roles": {
+      "alaeddin-keykubad": "Türkiye Selçuklu tarafının hükümdarıydı.",
+      "celaleddin-harezmsah": "Hârizmşah kuvvetlerinin başındaydı."
+    }
+  },
+  {
+    "id": "ankara-1402",
+    "title": "Ankara Muharebesi",
+    "date": "1402",
+    "region": "Ankara",
+    "parties": "Timur’un ordusu ve Osmanlı kuvvetleri",
+    "context": "Anadolu’daki siyasî hâkimiyet mücadelesi Timur ile Bayezid’i karşı karşıya getirdi.",
+    "result": "Bayezid esir alındı. Osmanlı hanedanı içinde fetret dönemi başladı.",
+    "source": "https://islamansiklopedisi.org.tr/timur",
+    "roles": {
+      "timur": "Kendi siyasî birliğinin kuvvetlerine önderlik etti.",
+      "yildirim-bayezid": "Osmanlı hükümdarı olarak savaşta ordunun başındaydı."
+    }
+  },
+  {
+    "id": "istanbul-1453",
+    "title": "İstanbul’un Fethi",
+    "date": "29 Mayıs 1453",
+    "region": "İstanbul",
+    "parties": "Osmanlı Devleti ve Bizans",
+    "context": "II. Mehmed ikinci saltanatının başında Bizans başkentini kuşattı.",
+    "result": "İstanbul Osmanlı yönetimine geçti ve Bizans İmparatorluğu sona erdi.",
+    "source": "https://islamansiklopedisi.org.tr/mehmed-ii",
+    "roles": {
+      "fatih": "Kuşatma sırasında Osmanlı hükümdarı ve seferin başındaki komutandı."
+    }
+  },
+  {
+    "id": "caldiran",
+    "title": "Çaldıran Muharebesi",
+    "date": "1514",
+    "region": "Çaldıran Ovası",
+    "parties": "Osmanlı Devleti ve Safevîler",
+    "context": "I. Selim ve Şah İsmail arasındaki rekabet açık savaşa dönüştü.",
+    "result": "Osmanlı ordusu galip geldi ve kısa süreliğine Tebriz’e girdi.",
+    "source": "https://islamansiklopedisi.org.tr/selim-i",
+    "roles": {
+      "yavuz-sultan-selim": "Seferde Osmanlı ordusunun başında bulundu."
+    }
+  },
+  {
+    "id": "mohac",
+    "title": "Mohaç Muharebesi",
+    "date": "29 Ağustos 1526",
+    "region": "Mohaç",
+    "parties": "Osmanlı Devleti ve Macar Krallığı",
+    "context": "Osmanlı ordusunun Macaristan seferi sırasında II. Lajos’un ordusuyla karşılaşıldı.",
+    "result": "Macar ordusu yenildi ve kral öldü. Taht üzerindeki rekabet sürdü.",
+    "source": "https://islamansiklopedisi.org.tr/suleyman-i",
+    "roles": {
+      "kanuni-sultan-suleyman": "Osmanlı ordusuna komuta eden hükümdardı."
+    }
+  },
+  {
+    "id": "preveze",
+    "title": "Preveze Deniz Muharebesi",
+    "date": "1538",
+    "region": "İyon Denizi",
+    "parties": "Osmanlı donanması ve Andrea Doria komutasındaki ittifak",
+    "context": "Akdeniz’de Osmanlı donanması ile bir Hristiyan kuvvetler ittifakı karşılaştı.",
+    "result": "Muharebe Osmanlı deniz gücünün Akdeniz’deki konumunu güçlendirdi.",
+    "source": "https://islamansiklopedisi.org.tr/barbaros-hayreddin-pasa",
+    "roles": {
+      "barbaros": "Osmanlı donanmasının kaptanıderyâsıydı."
+    }
+  },
+  {
+    "id": "plevne",
+    "title": "Plevne Kuşatması",
+    "date": "1877",
+    "region": "Plevne",
+    "parties": "Osmanlı Devleti ve Rusya-Romanya kuvvetleri",
+    "context": "1877–1878 Osmanlı-Rus Savaşı sırasında Rus ilerleyişi Plevne’de uzun bir kuşatmaya dönüştü.",
+    "result": "Osmanlı kuvvetleri teslim oldu. Kuşatma Rus ilerleyişini geciktirmişti.",
+    "source": "https://islamansiklopedisi.org.tr/osman-pasa-gazi",
+    "roles": {
+      "gazi-osman-pasa": "Plevne’deki Osmanlı birliklerini savunma boyunca yönetti."
+    }
+  },
+  {
+    "id": "canakkale",
+    "title": "Çanakkale Muharebeleri",
+    "date": "1915–1916",
+    "region": "Çanakkale ve Gelibolu",
+    "parties": "Osmanlı Devleti ve İtilaf kuvvetleri",
+    "context": "İtilaf kuvvetleri Boğazları açmak amacıyla denizden ve karadan harekât başlattı.",
+    "result": "İtilaf kuvvetleri yarımadayı tahliye etti.",
+    "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29",
+    "roles": {
+      "mustafa-kemal-ataturk": "19. Tümen ve daha sonra Anafartalar Grubu komutanı olarak görev yaptı."
+    }
+  },
+  {
+    "id": "sakarya",
+    "title": "Sakarya Meydan Muharebesi",
+    "date": "23 Ağustos – 13 Eylül 1921",
+    "region": "Sakarya Nehri’nin doğusu",
+    "parties": "TBMM ordusu ve Yunan ordusu",
+    "context": "Yunan ordusunun Eskişehir’den Ankara yönüne ilerlemesiyle muharebe başladı.",
+    "result": "Yunan ordusu geri çekildi. Ankara üzerindeki doğrudan askerî baskı azaldı.",
+    "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29",
+    "roles": {
+      "mustafa-kemal-ataturk": "TBMM’nin görevlendirdiği başkomutandı.",
+      "fevzi-cakmak": "Genelkurmay Başkanı olarak görev yaptı.",
+      "ismet-inonu": "Batı Cephesi komutanıydı."
+    }
+  },
+  {
+    "id": "buyuk-taarruz",
+    "title": "Büyük Taarruz",
+    "date": "26 Ağustos 1922’de başladı",
+    "region": "Afyonkarahisar ve Batı Anadolu",
+    "parties": "TBMM ordusu ve Yunan ordusu",
+    "context": "Sakarya’dan sonra yaklaşık bir yıllık hazırlık döneminin ardından taarruz başladı.",
+    "result": "Yunan kuvvetleri geri çekildi. Eylül ayında İzmir TBMM kuvvetlerinin denetimine geçti.",
+    "source": "https://ataturkansiklopedisi.gov.tr/detay/4899/Atat%C3%BCrk%2C-Gazi-Mustafa-Kemal-%281881-10-Kas%C4%B1m-1938%29",
+    "roles": {
+      "mustafa-kemal-ataturk": "Başkomutan olarak harekâtın askerî sorumluluğunu üstlendi.",
+      "fevzi-cakmak": "Genelkurmay Başkanı olarak komuta heyetinde görev aldı.",
+      "ismet-inonu": "Batı Cephesi kuvvetlerini yönetti."
+    }
+  },
+  {
+    "id": "iznik",
+    "title": "İznik Kuşatması",
+    "date": "1097",
+    "region": "İznik",
+    "parties": "Türkiye Selçukluları; Haçlılar ve Bizans",
+    "context": "Birinci Haçlı Seferi sırasında Selçuklu merkezi kuşatıldı.",
+    "result": "İznik Bizans yönetimine geçti.",
+    "source": "https://islamansiklopedisi.org.tr/kilicarslan-i",
+    "roles": {
+      "kilic-arslan-i": "Selçuklu hükümdarı olarak şehrin savunulması için girişimde bulundu."
+    }
+  },
+  {
+    "id": "miryokefalon",
+    "title": "Miryokefalon Muharebesi",
+    "date": "1176",
+    "region": "Anadolu",
+    "parties": "Türkiye Selçukluları ve Bizans",
+    "context": "İmparator Manuel Komnenos Selçuklu topraklarına sefer açtı.",
+    "result": "Bizans kuvvetleri yenildi.",
+    "source": "https://islamansiklopedisi.org.tr/kilicarslan-ii",
+    "roles": {
+      "kilic-arslan-ii": "Selçuklu tarafının hükümdarıydı."
+    }
+  },
+  {
+    "id": "ayni-calut",
+    "title": "Aynicâlût Muharebesi",
+    "date": "1260",
+    "region": "Filistin",
+    "parties": "Memlükler ve Moğol kuvvetleri",
+    "context": "Suriye’de Moğol ilerleyişi üzerine Memlük ordusu sefere çıktı.",
+    "result": "Moğol kuvvetleri yenildi.",
+    "source": "https://islamansiklopedisi.org.tr/baybars-i",
+    "roles": {
+      "baybars": "Kutuz’un komutasındaki Memlük ordusunda görev aldı."
+    }
+  },
+  {
+    "id": "panipat",
+    "title": "Birinci Panipat Muharebesi",
+    "date": "1526",
+    "region": "Panipat",
+    "parties": "Bâbür ve Delhi Sultanlığı",
+    "context": "Bâbür’ün Hindistan seferinde İbrâhim Lûdî’nin ordusuyla karşılaşıldı.",
+    "result": "Lûdî’nin yenilgisi Delhi’nin Bâbür’ün denetimine girmesini sağladı.",
+    "source": "https://islamansiklopedisi.org.tr/babur",
+    "roles": {
+      "babur": "Kendi ordusunun başında sefere katıldı."
+    }
+  },
+  {
+    "id": "bafeus",
+    "title": "Bafeus Muharebesi",
+    "date": "1302",
+    "region": "İzmit çevresi",
+    "parties": "Osman Gazi’nin kuvvetleri ve Bizans",
+    "context": "Bitinya’daki Osmanlı genişlemesi Bizans kuvvetlerinin müdahalesine yol açtı.",
+    "result": "Bizans kuvvetleri yenildi.",
+    "source": "https://islamansiklopedisi.org.tr/osman-i",
+    "roles": {
+      "osman-gazi": "Uç beyliğinin kuvvetlerini yönetti."
+    }
+  },
+  {
+    "id": "bursa",
+    "title": "Bursa’nın alınması",
+    "date": "1326",
+    "region": "Bursa",
+    "parties": "Osmanlı Beyliği ve Bizans",
+    "context": "Bizans şehri Osmanlı baskısı altında kaldı.",
+    "result": "Bursa Osmanlı idaresine geçti.",
+    "source": "https://islamansiklopedisi.org.tr/orhan",
+    "roles": {
+      "orhan-gazi": "Bursa’nın Osmanlı yönetimine geçtiği sürecin başında yer aldı."
+    }
+  },
+  {
+    "id": "kosova",
+    "title": "Birinci Kosova Muharebesi",
+    "date": "1389",
+    "region": "Kosova",
+    "parties": "Osmanlı ordusu ve Lazar’ın kuvvetleri",
+    "context": "Osmanlı ilerleyişi Balkan siyasî güçlerini karşı karşıya getirdi.",
+    "result": "I. Murad ve Lazar hayatını kaybetti.",
+    "source": "https://islamansiklopedisi.org.tr/murad-i",
+    "roles": {
+      "murad-i": "Osmanlı ordusuna hükümdar olarak önderlik etti."
+    }
+  },
+  {
+    "id": "nigbolu",
+    "title": "Niğbolu Muharebesi",
+    "date": "1396",
+    "region": "Niğbolu",
+    "parties": "Osmanlı Devleti ve Haçlı kuvvetleri",
+    "context": "Haçlı ordusu Tuna üzerindeki Niğbolu’ya ulaştı.",
+    "result": "Haçlı ordusu yenildi.",
+    "source": "https://islamansiklopedisi.org.tr/bayezid-i",
+    "roles": {
+      "yildirim-bayezid": "Osmanlı ordusunu yönetti."
+    }
+  },
+  {
+    "id": "varna",
+    "title": "Varna Muharebesi",
+    "date": "1444",
+    "region": "Varna",
+    "parties": "Osmanlı Devleti ve Haçlı kuvvetleri",
+    "context": "Yeni Haçlı seferi Karadeniz kıyısına ulaştı.",
+    "result": "Haçlı kuvvetleri yenildi ve Kral Vladislav öldü.",
+    "source": "https://islamansiklopedisi.org.tr/murad-ii",
+    "roles": {
+      "murad-ii": "Osmanlı ordusunun başında savaştı."
+    }
+  },
+  {
+    "id": "mercidabik",
+    "title": "Mercidâbık Muharebesi",
+    "date": "1516",
+    "region": "Halep çevresi",
+    "parties": "Osmanlı Devleti ve Memlük Sultanlığı",
+    "context": "İki devlet Suriye sınırında savaşa girdi.",
+    "result": "Memlük ordusu yenildi ve Suriye Osmanlı yönetimine girdi.",
+    "source": "https://islamansiklopedisi.org.tr/selim-i",
+    "roles": {
+      "yavuz-sultan-selim": "Osmanlı ordusunun başında sefere çıktı."
+    }
+  },
+  {
+    "id": "ridaniye",
+    "title": "Ridâniye Muharebesi",
+    "date": "1517",
+    "region": "Kahire çevresi",
+    "parties": "Osmanlı Devleti ve Memlük Sultanlığı",
+    "context": "Suriye’deki yenilginin ardından Memlük yönetimi Mısır’da direnişi sürdürdü.",
+    "result": "Kahire Osmanlı kuvvetlerinin eline geçti.",
+    "source": "https://islamansiklopedisi.org.tr/selim-i",
+    "roles": {
+      "yavuz-sultan-selim": "Osmanlı seferinin başındaki hükümdardı."
+    }
+  },
+  {
+    "id": "malta",
+    "title": "Malta Kuşatması",
+    "date": "1565",
+    "region": "Malta",
+    "parties": "Osmanlı kuvvetleri ve Hospitalier Şövalyeleri",
+    "context": "Osmanlı kuvvetleri Malta’daki tahkim edilmiş merkezleri kuşattı.",
+    "result": "Kuşatma adanın alınmasıyla sonuçlanmadı.",
+    "source": "https://islamansiklopedisi.org.tr/turgut-reis",
+    "roles": {
+      "turgut-reis": "Kuşatmaya katıldı ve aldığı yara sonucu hayatını kaybetti."
+    }
+  },
+  {
+    "id": "inebahti",
+    "title": "İnebahtı Deniz Muharebesi",
+    "date": "1571",
+    "region": "Patras Körfezi",
+    "parties": "Osmanlı donanması ve Kutsal İttifak",
+    "context": "Kıbrıs savaşı sırasında oluşturulan ittifak Osmanlı donanmasıyla karşılaştı.",
+    "result": "Osmanlı donanması ağır yenilgiye uğradı.",
+    "source": "https://islamansiklopedisi.org.tr/kilic-ali-pasa",
+    "roles": {
+      "kilic-ali-pasa": "Osmanlı donanmasının kanatlarından birini yönetti."
+    }
+  },
+  {
+    "id": "kibris",
+    "title": "Kıbrıs Seferi",
+    "date": "1570–1571",
+    "region": "Kıbrıs",
+    "parties": "Osmanlı Devleti ve Venedik",
+    "context": "Osmanlı kuvvetleri Venedik yönetimindeki adaya çıktı.",
+    "result": "Mağusa’nın tesliminden sonra ada Osmanlı hâkimiyetine geçti.",
+    "source": "https://islamansiklopedisi.org.tr/lala-mustafa-pasa",
+    "roles": {
+      "lala-mustafa-pasa": "Seferde kara kuvvetlerini yönetti."
+    }
+  },
+  {
+    "id": "mesaleler",
+    "title": "Meşaleler Muharebesi",
+    "date": "1583",
+    "region": "Şirvan",
+    "parties": "Osmanlı ve Safevî kuvvetleri",
+    "context": "Osmanlı-Safevî savaşında Şirvan hâkimiyeti için çarpışıldı.",
+    "result": "Osmanlı kuvvetleri galip geldi.",
+    "source": "https://islamansiklopedisi.org.tr/osman-pasa-ozdemiroglu",
+    "roles": {
+      "ozdemiroglu-osman-pasa": "Osmanlı kuvvetlerinin komutasını üstlendi."
+    }
+  },
+  {
+    "id": "kandiye",
+    "title": "Kandiye Kuşatması",
+    "date": "1669’da sona erdi",
+    "region": "Girit",
+    "parties": "Osmanlı Devleti ve Venedik",
+    "context": "Girit savaşının son safhasında Venedik yönetimindeki Kandiye kuşatma altında kaldı.",
+    "result": "Kalenin teslimi Girit savaşını sona erdirdi.",
+    "source": "https://islamansiklopedisi.org.tr/kopruluzade-fazil-ahmed-pasa",
+    "roles": {
+      "fazil-ahmed-pasa": "Son safhada sadrazam ve serdar olarak kuşatmayı yönetti."
+    }
+  },
+  {
+    "id": "prut",
+    "title": "Prut Seferi",
+    "date": "1711",
+    "region": "Prut Nehri çevresi",
+    "parties": "Osmanlı Devleti ve Rusya",
+    "context": "Rus ve Osmanlı orduları Boğdan’da karşılaştı.",
+    "result": "Müzakereler sonucunda Prut Antlaşması imzalandı.",
+    "source": "https://islamansiklopedisi.org.tr/baltaci-mehmed-pasa",
+    "roles": {
+      "baltaci-mehmed-pasa": "Osmanlı ordusuna komuta etti ve barış görüşmelerini yürüttü."
+    }
+  },
+  {
+    "id": "kars-1920",
+    "title": "Kars’ın alınması",
+    "date": "1920",
+    "region": "Kars",
+    "parties": "TBMM kuvvetleri ve Ermenistan Cumhuriyeti",
+    "context": "Doğu Cephesi harekâtı Kars’a ulaştı.",
+    "result": "Şehir TBMM ordusunun denetimine geçti.",
+    "source": "https://ataturkansiklopedisi.gov.tr/detay/552/K%C3%A2z%C4%B1m-Karabekir-%281882-1948%29",
+    "roles": {
+      "kazim-karabekir": "Doğu Cephesi komutanı olarak görev yaptı."
+    }
+  }
+]

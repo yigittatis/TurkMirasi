@@ -1,0 +1,34 @@
+[
+  {
+    "id": "gokturk-alfabesi",
+    "slug": "gokturk-alfabesi",
+    "section": "alfabe",
+    "sectionName": "Göktürk Alfabesi",
+    "category": "Yazı",
+    "title": "Göktürk Alfabesi",
+    "summary": "Orhun yazısı, ses kartları ve mini alıştırma.",
+    "search": "Göktürk Orhun Köktürk yazı alfabe rün harf",
+    "url": "gokturk-alfabesi.html",
+    "source": {
+      "title": "Unicode Old Turkic",
+      "url": "https://www.unicode.org/charts/PDF/U10C00.pdf"
+    },
+    "verification": "verified"
+  },
+  {
+    "id": "sukrullah-celebi",
+    "slug": "sukrullah-celebi",
+    "section": "tarihciler",
+    "sectionName": "Türk Tarihçileri",
+    "category": "Akademik makale",
+    "title": "Tarihçi Şükrullâh Çelebi",
+    "summary": "Halil İnalcık’ın Osmanlı kronik yazıcılığı üzerine seçilmiş makalesi.",
+    "search": "Halil İnalcık Osmanlı tarihçiliği 2008",
+    "url": "tarihciler.html#sukrullah-celebi",
+    "source": {
+      "title": "Makale DOI kaydı",
+      "url": "https://doi.org/10.1556/AOrient.61.2008.1-2.11"
+    },
+    "verification": "verified"
+  }
+]

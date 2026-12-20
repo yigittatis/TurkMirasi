@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Türk Mitolojisi | Türk Mirası</title>
+  <meta name="description" content="Türk mitolojisinin figürlerini, sembollerini ve destanlarını inceleyin.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/mitoloji.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Türk Mitolojisi | Türk Mirası">
+  <meta property="og:description" content="Türk mitolojisinin figürlerini, sembollerini ve destanlarını inceleyin.">
+  <meta property="og:image" content="/img/bozkurt.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Türk Mitolojisi","description":"Türk mitolojisinin figürlerini, sembollerini ve destanlarını inceleyin.","url":"/mitoloji.html","inLanguage":"tr"}</script>
+</head>
+<body class="gallery-mitoloji">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""><span>TÜRK MİRASI</span></a>
+    <nav id="navigation" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarih.html">Tarih</a>
+      <a href="mitoloji.html" aria-current="page">Mitoloji</a>
+      <a href="kultur.html">Kültür</a>
+      <details class="nav-more"><summary>Arşiv</summary><div class="nav-dropdown">
+        <a href="sinema.html">Sinema</a>
+        <a href="halk-muzigi.html">Müzik</a>
+        <a href="sozluk.html">Sözlük</a>
+        <a href="atlas.html">Atlas</a>
+        <a href="gokturk-alfabesi.html">Göktürk Alfabesi</a>
+        <a href="kitaplar.html">Kitap Önerileri</a>
+        <a href="tarihciler.html">Türk Tarihçileri</a>
+        <a href="komutanlar.html">Türk Komutanları</a>
+        <a href="destanlar.html">Destanlar</a>
+        <a href="quiz.html">Bilgi Yarışması</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="iletisim.html">İletişim</a>
+      </div></details>
+      <a href="makaleler.html">Makaleler</a>
+      <a href="index.html#koleksiyonlar">Keşfet</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-button search-button" href="makaleler.html#arama" aria-label="Sitede ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a>
+      <a class="icon-button search-button" href="makaleler.html#favoriler" aria-label="Favoriler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></a>
+      <button type="button" id="theme" class="icon-button" aria-label="Koyu tema" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button type="button" id="menu" class="icon-button menu-button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="icerik" tabindex="-1">
+<noscript><p class="wrap status">Koleksiyonları ve etkileşimleri kullanmak için JavaScript’i etkinleştirin.</p></noscript>
+    <section class="page-hero">
+  <div class="wrap page-heading">
+    <div class="page-title"><p class="eyebrow">Sözlü kültür koleksiyonu</p>
+      <h1>Türk Mitolojisi</h1></div>
+    <div class="page-intro"><p>Türk topluluklarının sözlü mirasında yer alan figürleri, sembolleri ve farklı anlatı geleneklerini keşfedin.</p></div>
+  </div>
+  <figure class="page-art"><figcaption>Temsilî canlandırma</figcaption></figure>
+</section>
+    <section class="wrap section" id="mitoloji-arsivi">
+      <h2>Figürler ve anlatılar</h2>
+      <nav class="myth-categories" aria-label="Mitoloji kategorileri" hidden></nav>
+      <div class="filters" id="myth-filters" hidden><label for="myth-search">Mitolojide ara<input id="myth-search" type="search" placeholder="Bir ad veya konu yazın"></label><label for="category">Kategori<select id="category"><option value="">Tümü</option></select></label>
+        <label for="myth-tradition">Gelenek<select id="myth-tradition"><option value="">Tüm gelenekler</option></select></label>
+        <label class="check"><input id="favorites-only" type="checkbox"> Yalnızca favoriler</label>
+      </div>
+      <p id="favorite-status" class="favorite-status" role="status"></p>
+      <div id="myth-status" class="status" role="status">Yükleniyor…</div>
+      <div id="myth-list" aria-busy="true" class="cards"></div>
+      <button type="button" class="button secondary archive-more" id="myth-more" hidden>Daha fazla göster</button>
+    <noscript><ul><li><a href="mitoloji/tengri.html">Tengri</a></li><li><a href="mitoloji/umay-ana.html">Umay Ana</a></li><li><a href="mitoloji/erlik.html">Erlik Han</a></li><li><a href="mitoloji/bozkurt.html">Bozkurt</a></li><li><a href="mitoloji/tulpar.html">Tulpar</a></li><li><a href="mitoloji/simurg.html">Simurg</a></li><li><a href="mitoloji/hayat-agaci.html">Hayat Ağacı</a></li><li><a href="mitoloji/ergenekon.html">Ergenekon’un Dağ ve Demir Motifleri</a></li><li><a href="mitoloji/tureyis.html">Türeyiş anlatısı</a></li><li><a href="mitoloji/yer-su.html">Yer-Su</a></li><li><a href="mitoloji/tepegoz.html">Tepegöz</a></li><li><a href="mitoloji/ulu-ay.html">Ay motifi</a></li><li><a href="mitoloji/altin-yay.html">Altın yay ve gümüş oklar</a></li><li><a href="mitoloji/bozok-ucok.html">Bozok ve Üçok</a></li><li><a href="mitoloji/irk-bitig.html">Irk Bitig’de hayvanlar</a></li><li><a href="mitoloji/torongoy-eji.html">Töröngöy ve Eji</a></li><li><a href="mitoloji/oguz-isik.html">Oğuz Kağan’da Işık ve Ağaç</a></li><li><a href="mitoloji/ural-diriliksuyu.html">Ural Batır’da Dirilik Suyu</a></li><li><a href="mitoloji/otuken.html">Ötüken’in Yurt Motifi</a></li><li><a href="mitoloji/kanli-kavak.html">Kanlı Kavak’ta Ağaç</a></li><li><a href="mitoloji/asdaha.html">Aşdaha</a></li><li><a href="mitoloji/humay.html">Humay</a></li><li><a href="mitoloji/akbuzat.html">Akbuzat</a></li><li><a href="mitoloji/karakus.html">Kara Kuş</a></li><li><a href="mitoloji/kartal.html">Kartal Motifi</a></li><li><a href="mitoloji/geyik-motifi.html">Geyik Motifi</a></li><li><a href="mitoloji/ayi-motifi.html">Ayı Motifi</a></li><li><a href="mitoloji/ku-motifi.html">Kuğu Motifi</a></li><li><a href="mitoloji/ev-iyesi.html">Ev İyesi</a></li><li><a href="mitoloji/su-iyesi.html">Su İyesi</a></li><li><a href="mitoloji/dag-iyesi.html">Dağ İyesi</a></li><li><a href="mitoloji/orman-iyesi.html">Orman İyesi</a></li><li><a href="mitoloji/od-ocak.html">Od ve Ocak</a></li><li><a href="mitoloji/atalar-ruhu.html">Atalar ve Koruyucu Bellek</a></li><li><a href="mitoloji/alkarisi.html">Alkarısı</a></li><li><a href="mitoloji/yelbegen.html">Yelbegen</a></li><li><a href="mitoloji/kut.html">Kut</a></li><li><a href="mitoloji/toz.html">Töz</a></li><li><a href="mitoloji/yada-tasi.html">Yada Taşı</a></li><li><a href="mitoloji/kam-davulu.html">Kam Davulu</a></li><li><a href="mitoloji/altay-yaratilis.html">Altay Yaratılış Anlatıları</a></li><li><a href="mitoloji/altay-tufan.html">Altay Tufan Anlatısı</a></li><li><a href="mitoloji/ulgen.html">Ülgen</a></li><li><a href="mitoloji/kayra-han.html">Kayra Han</a></li><li><a href="mitoloji/ak-ana.html">Ak Ana</a></li><li><a href="mitoloji/maydere.html">Maydere</a></li><li><a href="mitoloji/ay-atam.html">Ay Atam ve Ayva</a></li><li><a href="mitoloji/abaasi.html">Abaası</a></li><li><a href="mitoloji/aal-luuk-mas.html">Aal Luuk Mas</a></li><li><a href="mitoloji/olonho-uc-dunya.html">Olonho’da Üç Dünya</a></li></ul></noscript></section>
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""> Türk Mirası</a>
+  <p>CEN303 Web Mobil Programlama · Final Projesi</p>
+  <div class="footer-links">
+    <a href="makaleler.html">Makaleler</a>
+    <a href="quiz.html">Bilgi yarışması</a>
+    <a href="iletisim.html">İletişim</a>
+  </div>
+</div></footer>
+</body>
+</html>

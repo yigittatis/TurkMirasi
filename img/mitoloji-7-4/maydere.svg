@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+<title id="title">Maydere için temsilî çizim</title>
+<defs><linearGradient id="ground" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#2a231d"/><stop offset="1" stop-color="#151519"/></linearGradient><radialGradient id="glow" cx="56%" cy="28%" r="55%"><stop stop-color="#998061"/><stop offset="1" stop-color="#2a231d" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="400" fill="url(#ground)"/><rect width="720" height="400" fill="url(#glow)"/>
+<circle cx="407" cy="83" r="34" fill="#998061" opacity=".56"/>
+<path d="M0 276q177-73 316 0t404-15v139H0Z" fill="#49362c" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/><path d="M172 316q72-67 163-59m-12-8q30-49 44-104m-37 117q52-55 94-72m-99 90q74-16 121 18l-47 36-120-3Z" fill="none" stroke="#e3bd8e" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 22h131m414 356h131" stroke="#c59983" stroke-opacity=".54" stroke-width="2"/>
+</svg>

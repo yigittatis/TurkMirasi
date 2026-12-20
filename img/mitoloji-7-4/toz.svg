@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+<title id="title">Töz için temsilî çizim</title>
+<defs><linearGradient id="ground" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#292128"/><stop offset="1" stop-color="#151519"/></linearGradient><radialGradient id="glow" cx="62%" cy="28%" r="55%"><stop stop-color="#966e65"/><stop offset="1" stop-color="#292128" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="400" fill="url(#ground)"/><rect width="720" height="400" fill="url(#glow)"/>
+<circle cx="413" cy="86" r="37" fill="#966e65" opacity=".56"/>
+<path d="M357 101v216m-58-111 57-43 77 56m-144 76 64-103 73 104Z" fill="none" stroke="#d6ad89" stroke-width="7" stroke-linecap="round" stroke-linejoin="round"/><path d="M330 170h53l-9 76h-37Z" fill="#914a53" stroke="none" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 22h131m414 356h131" stroke="#c59983" stroke-opacity=".54" stroke-width="2"/>
+</svg>

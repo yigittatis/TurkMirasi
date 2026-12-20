@@ -1,0 +1,72 @@
+[
+  {
+    "id": "10C00",
+    "code": "10C00",
+    "sound": "a / e",
+    "detail": "Orhun A. Tek işaret iki ünlü değerini karşılayabilir.",
+    "glyph": "𐰀"
+  },
+  {
+    "id": "10C03",
+    "code": "10C03",
+    "sound": "ı / i",
+    "detail": "Orhun I. Sözcük bağlamı ünlü değerini ayırt etmeye yardımcı olur.",
+    "glyph": "𐰃"
+  },
+  {
+    "id": "10C06",
+    "code": "10C06",
+    "sound": "o / u",
+    "detail": "Orhun O. Art ünlü dizisinde kullanılır.",
+    "glyph": "𐰆"
+  },
+  {
+    "id": "10C07",
+    "code": "10C07",
+    "sound": "ö / ü",
+    "detail": "Orhun OE. Ön ünlü dizisinde kullanılır.",
+    "glyph": "𐰇"
+  },
+  {
+    "id": "10C09",
+    "code": "10C09",
+    "sound": "b (art)",
+    "detail": "Orhun AB. Art ünlülü bağlamın b işareti.",
+    "glyph": "𐰉"
+  },
+  {
+    "id": "10C0B",
+    "code": "10C0B",
+    "sound": "b (ön)",
+    "detail": "Orhun AEB. Ön ünlülü bağlamın b işareti.",
+    "glyph": "𐰋"
+  },
+  {
+    "id": "10C0D",
+    "code": "10C0D",
+    "sound": "g (art)",
+    "detail": "Orhun AG. Art ünlülü bağlamın g işareti.",
+    "glyph": "𐰍"
+  },
+  {
+    "id": "10C0F",
+    "code": "10C0F",
+    "sound": "g (ön)",
+    "detail": "Orhun AEG. Ön ünlülü bağlamın g işareti.",
+    "glyph": "𐰏"
+  },
+  {
+    "id": "10C43",
+    "code": "10C43",
+    "sound": "t (art)",
+    "detail": "Orhun AT. Art ünlülü bağlamın t işareti.",
+    "glyph": "𐱃"
+  },
+  {
+    "id": "10C45",
+    "code": "10C45",
+    "sound": "t (ön)",
+    "detail": "Orhun AET. Ön ünlülü bağlamın t işareti.",
+    "glyph": "𐱅"
+  }
+]

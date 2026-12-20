@@ -1,0 +1,2252 @@
+[
+  {
+    "id": "tarih-1",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Çin kaynaklarında Asya Hun siyasî birliği hangi adla anılır?",
+    "options": [
+      "Xiongnu",
+      "Rouran",
+      "Tabgaç"
+    ],
+    "answer": 0,
+    "explanation": "Han dönemi kaynakları bu siyasî birliği Xiongnu adıyla kaydeder.",
+    "article": "tarih/hun.html",
+    "source": "https://islamansiklopedisi.org.tr/asya#4-islam-oncesi-turk-devletleri"
+  },
+  {
+    "id": "tarih-2",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Çin tarih yazımındaki Modu adı hangi hükümdara karşılık gelir?",
+    "options": [
+      "Mete Han",
+      "Attila",
+      "Bögü Kağan"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Mete Han. Ayrıntı için “Mete Han” kaydını inceleyin.",
+    "article": "tarih/mete-han.html",
+    "source": "https://islamansiklopedisi.org.tr/asya#4-islam-oncesi-turk-devletleri"
+  },
+  {
+    "id": "tarih-3",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "552’de ilk Türk Kağanlığı’nı kim kurdu?",
+    "options": [
+      "Bumin Kağan",
+      "Bilge Kağan",
+      "Sulu Kağan"
+    ],
+    "answer": 0,
+    "explanation": "Bumin Kağan’ın kurduğu ilk kağanlığı, kesintinin ardından İkinci Türk Kağanlığı izledi.",
+    "article": "tarih/gokturkler.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tarih-4",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "İlk kağanlığın batı kanadında hangi isim etkili oldu?",
+    "options": [
+      "İstemi",
+      "Kül Tigin",
+      "Tonyukuk"
+    ],
+    "answer": 0,
+    "explanation": "İlk kağanlığın batı kanadında İstemi önemli rol oynadı.",
+    "article": "tarih/gokturkler.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tarih-5",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Kül Tigin, Bilge Kağan’ın nesiydi?",
+    "options": [
+      "Kardeşi",
+      "Oğlu",
+      "Babası"
+    ],
+    "answer": 0,
+    "explanation": "Bilge Kağan döneminde kardeşi Kül Tigin ve devlet adamı Tonyukuk siyasî ve askerî gelişmelerde rol oynadı.",
+    "article": "tarih/bilge-kagan.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tarih-6",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Orhun yazıtları günümüzde hangi ülkededir?",
+    "options": [
+      "Moğolistan",
+      "Kazakistan",
+      "Türkiye"
+    ],
+    "answer": 0,
+    "explanation": "Moğolistan’daki taş yazıtlar Eski Türkçe ve kağanlık tarihi için birincil kaynaklardır.",
+    "article": "tarih/orhun-yazitlari.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tarih-7",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Kül Tigin yazıtı hangi yüzyıla aittir?",
+    "options": [
+      "8. yüzyıl",
+      "5. yüzyıl",
+      "11. yüzyıl"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: 8. yüzyıl. Ayrıntı için “Orhun Yazıtları” kaydını inceleyin.",
+    "article": "tarih/orhun-yazitlari.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tarih-8",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Kül Tigin yazıtı hangi kağanlıkla ilişkilidir?",
+    "options": [
+      "İkinci Türk Kağanlığı",
+      "Uygur Kağanlığı",
+      "Hazar Kağanlığı"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: İkinci Türk Kağanlığı. Ayrıntı için “Orhun Yazıtları” kaydını inceleyin.",
+    "article": "tarih/orhun-yazitlari.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "tarih-9",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Uygur Kağanlığı’nın Ötüken’deki yönetimi hangi yılda sona erdi?",
+    "options": [
+      "840",
+      "552",
+      "1040"
+    ],
+    "answer": 0,
+    "explanation": "840 sonrasında farklı coğrafyalara yayılan Uygur topluluklarının tarihini Ötüken evresinden ayrı ele almak gerekir.",
+    "article": "tarih/uygur.html",
+    "source": "https://islamansiklopedisi.org.tr/uygurlar"
+  },
+  {
+    "id": "tarih-10",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Bögü Kağan döneminde saray çevresinde önem kazanan din hangisidir?",
+    "options": [
+      "Maniheizm",
+      "Yahudilik",
+      "Zerdüştlük"
+    ],
+    "answer": 0,
+    "explanation": "Bögü Kağan döneminde Maniheizm saray çevresinde önem kazandı.",
+    "article": "tarih/uygur.html",
+    "source": "https://islamansiklopedisi.org.tr/uygurlar"
+  },
+  {
+    "id": "tarih-11",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Attila’yla bir süre ortak hükümdarlık yapan kişi kimdi?",
+    "options": [
+      "Bleda",
+      "Priskos",
+      "Alarik"
+    ],
+    "answer": 0,
+    "explanation": "Attila ve Bleda’nın yönetiminde Hunlar Doğu Roma üzerinde askerî ve diplomatik baskı kurdu.",
+    "article": "tarih/avrupa-hunlari.html",
+    "source": "https://www.britannica.com/topic/Hun-people"
+  },
+  {
+    "id": "tarih-12",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Attila’nın sarayını gözlemleyen Doğu Romalı elçi kimdi?",
+    "options": [
+      "Priskos",
+      "Prokopios",
+      "Herodotos"
+    ],
+    "answer": 0,
+    "explanation": "Doğu Roma elçisi Priskos, Attila’nın sarayını gözlemledi.",
+    "article": "tarih/avrupa-hunlari.html",
+    "source": "https://www.britannica.com/topic/Hun-people"
+  },
+  {
+    "id": "tarih-13",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Attila 451’de hangi bölgeye sefer düzenledi?",
+    "options": [
+      "Galya",
+      "Mısır",
+      "Britanya"
+    ],
+    "answer": 0,
+    "explanation": "451’de Galya’ya, ardından İtalya’ya sefer düzenledi.",
+    "article": "tarih/avrupa-hunlari.html",
+    "source": "https://www.britannica.com/topic/Hun-people"
+  },
+  {
+    "id": "tarih-14",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "İlig Han Nasr’ın 999’da aldığı şehir hangisidir?",
+    "options": [
+      "Buhara",
+      "Konya",
+      "Gazne"
+    ],
+    "answer": 0,
+    "explanation": "İlig Han Nasr 999’da Buhara’yı alarak Sâmânî yönetiminin sona ermesinde rol oynadı.",
+    "article": "tarih/karahanlilar.html",
+    "source": "https://islamansiklopedisi.org.tr/karahanlilar"
+  },
+  {
+    "id": "tarih-15",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "999’da Buhara’nın alınması hangi hanedanın sona erişinde dönüm noktasıdır?",
+    "options": [
+      "Sâmânîler",
+      "Gazneliler",
+      "Safevîler"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Sâmânîler. Ayrıntı için “Karahanlılar” kaydını inceleyin.",
+    "article": "tarih/karahanlilar.html",
+    "source": "https://islamansiklopedisi.org.tr/karahanlilar"
+  },
+  {
+    "id": "tarih-16",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Balasagun hangi hanedanın merkezlerinden biriydi?",
+    "options": [
+      "Karahanlılar",
+      "Osmanlılar",
+      "Memlükler"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Karahanlılar. Ayrıntı için “Karahanlılar” kaydını inceleyin.",
+    "article": "tarih/karahanlilar.html",
+    "source": "https://islamansiklopedisi.org.tr/karahanlilar"
+  },
+  {
+    "id": "tarih-17",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Sebük Tegin’in oğlu olan ünlü Gazne hükümdarı kimdir?",
+    "options": [
+      "Sultan Mahmud",
+      "Tuğrul Bey",
+      "Alâeddin Muhammed"
+    ],
+    "answer": 0,
+    "explanation": "Sebük Tegin’in ardından Sultan Mahmud yönetimi genişletti.",
+    "article": "tarih/gazneliler.html",
+    "source": "https://islamansiklopedisi.org.tr/gazneliler"
+  },
+  {
+    "id": "tarih-18",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Sultan Mesud devri için önemli tarihçi kimdir?",
+    "options": [
+      "Beyhakī",
+      "Kâşgarlı Mahmud",
+      "İbn Battûta"
+    ],
+    "answer": 0,
+    "explanation": "Beyhakī’nin eseri, Sultan Mesud dönemindeki yönetim ve saray ilişkileri için başlıca kaynaklardandır.",
+    "article": "tarih/gazneliler.html",
+    "source": "https://islamansiklopedisi.org.tr/gazneliler"
+  },
+  {
+    "id": "tarih-19",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Dandanakan Savaşı hangi yıl yapıldı?",
+    "options": [
+      "1040",
+      "1071",
+      "1243"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: 1040. Ayrıntı için “Dandanakan Savaşı” kaydını inceleyin.",
+    "article": "tarih/dandanakan.html",
+    "source": "https://islamansiklopedisi.org.tr/dandanakan-savasi"
+  },
+  {
+    "id": "tarih-20",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Dandanakan’da Selçuklular hangi devletle savaştı?",
+    "options": [
+      "Gazneliler",
+      "Bizans",
+      "Karahanlılar"
+    ],
+    "answer": 0,
+    "explanation": "Selçuklular ile Gaznelilerin Horasan’da karşı karşıya geldiği savaş.",
+    "article": "tarih/dandanakan.html",
+    "source": "https://islamansiklopedisi.org.tr/dandanakan-savasi"
+  },
+  {
+    "id": "tarih-21",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Büyük Selçuklu hanedanının bağlandığı Oğuz boyu hangisidir?",
+    "options": [
+      "Kınık",
+      "Kayı",
+      "Avşar"
+    ],
+    "answer": 0,
+    "explanation": "Oğuzların Kınık boyundan gelen hanedan, Horasan’dan başlayarak İran ve çevresine yayıldı.",
+    "article": "tarih/buyuk-selcuklu.html",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular"
+  },
+  {
+    "id": "tarih-22",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Melikşah döneminin tanınmış veziri kimdir?",
+    "options": [
+      "Nizâmülmülk",
+      "Sokullu Mehmed Paşa",
+      "Tonyukuk"
+    ],
+    "answer": 0,
+    "explanation": "Melikşah ve vezir Nizâmülmülk devrinde yönetim kurumları ve eğitim yapıları gelişti.",
+    "article": "tarih/buyuk-selcuklu.html",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular"
+  },
+  {
+    "id": "tarih-23",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Malazgirt Savaşı’nda Selçuklu ordusuna kim komuta etti?",
+    "options": [
+      "Alparslan",
+      "Melikşah",
+      "Tuğrul Bey"
+    ],
+    "answer": 0,
+    "explanation": "Alparslan, 1071’de Malazgirt’te Selçuklu ordusuna komuta etti.",
+    "article": "tarih/alparslan.html",
+    "source": "https://islamansiklopedisi.org.tr/alparslan"
+  },
+  {
+    "id": "tarih-24",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "1071’de Malazgirt’te karşı taraftaki hükümdar kimdi?",
+    "options": [
+      "IV. Romanos Diogenes",
+      "XI. Konstantinos",
+      "I. Justinianos"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: IV. Romanos Diogenes. Ayrıntı için “Alparslan” kaydını inceleyin.",
+    "article": "tarih/alparslan.html",
+    "source": "https://islamansiklopedisi.org.tr/alparslan"
+  },
+  {
+    "id": "tarih-25",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Süleyman Şah’ın Anadolu Selçuklu yönetimindeki ilk merkezi hangisiydi?",
+    "options": [
+      "İznik",
+      "Konya",
+      "Sivas"
+    ],
+    "answer": 0,
+    "explanation": "Süleyman Şah, İznik merkezli bir devlet kurdu. Konya sonraki dönemin başlıca yönetim merkezi oldu.",
+    "article": "tarih/anadolu-selcuklu.html",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular"
+  },
+  {
+    "id": "tarih-26",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "İznik’in ardından Anadolu Selçuklu yönetiminin başlıca merkezi hangi şehir oldu?",
+    "options": [
+      "Konya",
+      "Bursa",
+      "Edirne"
+    ],
+    "answer": 0,
+    "explanation": "Süleyman Şah, İznik merkezli bir devlet kurdu. Konya sonraki dönemin başlıca yönetim merkezi oldu.",
+    "article": "tarih/anadolu-selcuklu.html",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular"
+  },
+  {
+    "id": "tarih-27",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Kösedağ Savaşı hangi yılda yapıldı?",
+    "options": [
+      "1243",
+      "1040",
+      "1453"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: 1243. Ayrıntı için “Kösedağ Savaşı” kaydını inceleyin.",
+    "article": "tarih/kosedag.html",
+    "source": "https://islamansiklopedisi.org.tr/kosedag-savasi"
+  },
+  {
+    "id": "tarih-28",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Kösedağ Savaşı’nda Moğol kuvvetlerine kim komuta etti?",
+    "options": [
+      "Baycu Noyan",
+      "Cengiz Han",
+      "Timur"
+    ],
+    "answer": 0,
+    "explanation": "Gıyâseddin Keyhusrev ve Baycu Noyan’ın kuvvetleri karşı karşıya geldi.",
+    "article": "tarih/kosedag.html",
+    "source": "https://islamansiklopedisi.org.tr/kosedag-savasi"
+  },
+  {
+    "id": "tarih-29",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Anuştegin soyundan gelen hanedan hangi bölgeden güç kazandı?",
+    "options": [
+      "Harezm",
+      "Rumeli",
+      "Kilikya"
+    ],
+    "answer": 0,
+    "explanation": "Anuştegin soyundan gelen hükümdarlar Harezm’den hareketle geniş bir egemenlik alanı kurdu.",
+    "article": "tarih/harezmsahlar.html",
+    "source": "https://islamansiklopedisi.org.tr/harizmsahlar"
+  },
+  {
+    "id": "tarih-30",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Alâeddin Muhammed’in ardından direnişi sürdüren Harezmşah kimdi?",
+    "options": [
+      "Celâleddin",
+      "Sencer",
+      "Bumin"
+    ],
+    "answer": 0,
+    "explanation": "Celâleddin Harezmşah, babasının ardından çeşitli bölgelerde egemenliğini yeniden kurmaya çalıştı.",
+    "article": "tarih/harezmsahlar.html",
+    "source": "https://islamansiklopedisi.org.tr/harizmsahlar"
+  },
+  {
+    "id": "tarih-31",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "İstanbul’un fethinde Osmanlı hükümdarı kimdi?",
+    "options": [
+      "II. Mehmed",
+      "I. Selim",
+      "II. Bayezid"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: II. Mehmed. Ayrıntı için “Osmanlı Devleti” kaydını inceleyin.",
+    "article": "tarih/osmanli.html",
+    "source": "https://islamansiklopedisi.org.tr/osmanlilar"
+  },
+  {
+    "id": "tarih-32",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Osmanlı saltanatı hangi yıl kaldırıldı?",
+    "options": [
+      "1922",
+      "1908",
+      "1924"
+    ],
+    "answer": 0,
+    "explanation": "Osmanlı saltanatı 1922’de kaldırıldı.",
+    "article": "tarih/osmanli.html",
+    "source": "https://islamansiklopedisi.org.tr/osmanlilar"
+  },
+  {
+    "id": "tarih-33",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "İstanbul hangi yılda Osmanlı yönetimine geçti?",
+    "options": [
+      "1453",
+      "1402",
+      "1517"
+    ],
+    "answer": 0,
+    "explanation": "1453’ten sonra İstanbul’un yeniden iskânı ve idarî merkez olarak gelişmesi imparatorluğun dönüşümünü hızlandırdı.",
+    "article": "tarih/osmanli.html",
+    "source": "https://islamansiklopedisi.org.tr/osmanlilar"
+  },
+  {
+    "id": "tarih-34",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Türkiye Cumhuriyeti hangi tarihte ilan edildi?",
+    "options": [
+      "29 Ekim 1923",
+      "23 Nisan 1920",
+      "30 Ağustos 1922"
+    ],
+    "answer": 0,
+    "explanation": "TBMM, 29 Ekim 1923’te Cumhuriyet’i ilan eden anayasa değişikliğini kabul etti.",
+    "article": "tarih/cumhuriyet.html",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf"
+  },
+  {
+    "id": "tarih-35",
+    "category": "Türk Tarihi",
+    "difficulty": "Kolay",
+    "question": "Türkiye Cumhuriyeti’nin ilk cumhurbaşkanı kimdir?",
+    "options": [
+      "Mustafa Kemal Atatürk",
+      "İsmet İnönü",
+      "Celâl Bayar"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Mustafa Kemal Atatürk. Ayrıntı için “Türkiye Cumhuriyeti” kaydını inceleyin.",
+    "article": "tarih/cumhuriyet.html",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf"
+  },
+  {
+    "id": "tarih-36",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "TBMM ilk kez hangi şehirde açıldı?",
+    "options": [
+      "Ankara",
+      "İstanbul",
+      "Sivas"
+    ],
+    "answer": 0,
+    "explanation": "Millî Mücadele’nin ardından Ankara’da cumhuriyet yönetimi kuruldu.",
+    "article": "tarih/cumhuriyet.html",
+    "source": "https://cdn.tbmm.gov.tr/TbmmWeb/Yayinlar/Dosya/b6aa0899-396d-4442-9b1f-17be2445d948.pdf"
+  },
+  {
+    "id": "tarih-37",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Dîvânu Lugâti’t-Türk’ün yazarı kimdir?",
+    "options": [
+      "Kâşgarlı Mahmud",
+      "Yusuf Has Hacib",
+      "Ali Şîr Nevâî"
+    ],
+    "answer": 0,
+    "explanation": "Kâşgarlı Mahmud’un Türkçe söz varlığını Arapça açıklayan eseri.",
+    "article": "tarih/divanu-lugatit-turk.html",
+    "source": "https://islamansiklopedisi.org.tr/divanu-lugatit-turk"
+  },
+  {
+    "id": "tarih-38",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Dîvânu Lugâti’t-Türk Türkçe kelimeleri hangi dille açıklar?",
+    "options": [
+      "Arapça",
+      "Farsça",
+      "Çince"
+    ],
+    "answer": 0,
+    "explanation": "Kâşgarlı Mahmud’un Türkçe söz varlığını Arapça açıklayan eseri.",
+    "article": "tarih/divanu-lugatit-turk.html",
+    "source": "https://islamansiklopedisi.org.tr/divanu-lugatit-turk"
+  },
+  {
+    "id": "tarih-39",
+    "category": "Türk Tarihi",
+    "difficulty": "Orta",
+    "question": "Kutadgu Bilig’i kim yazdı?",
+    "options": [
+      "Yusuf Has Hacib",
+      "Kâşgarlı Mahmud",
+      "Nizâmülmülk"
+    ],
+    "answer": 0,
+    "explanation": "Yusuf Has Hacib’in yönetim, adalet ve insan hayatı üzerine manzum eseri.",
+    "article": "tarih/kutadgu-bilig.html",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig"
+  },
+  {
+    "id": "tarih-40",
+    "category": "Türk Tarihi",
+    "difficulty": "Zor",
+    "question": "Kutadgu Bilig’de Kün Togdı hangi konumdadır?",
+    "options": [
+      "Hükümdar",
+      "Vezir",
+      "Elçi"
+    ],
+    "answer": 0,
+    "explanation": "Kün Togdı hükümdar, Ay Toldı vezir olarak anlatının içinde yer alır.",
+    "article": "tarih/kutadgu-bilig.html",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig"
+  },
+  {
+    "id": "mitoloji-1",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Umay Ana yaygın olarak hangi konuyla ilişkilendirilir?",
+    "options": [
+      "Çocukların korunması",
+      "Yeraltı yönetimi",
+      "Demir dağın eritilmesi"
+    ],
+    "answer": 0,
+    "explanation": "Umay Ana, annelik ve çocukların korunmasıyla ilişkilendirilir.",
+    "article": "mitoloji/umay-ana.html",
+    "source": "https://dergipark.org.tr/en/pub/sidd/article/1998838"
+  },
+  {
+    "id": "mitoloji-2",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Kül Tigin yazıtında kağanın annesi hangi figüre benzetilir?",
+    "options": [
+      "Umay",
+      "Erlik",
+      "Simurg"
+    ],
+    "answer": 0,
+    "explanation": "Umay adı Eski Türkçe yazıtlarda görülür.",
+    "article": "mitoloji/umay-ana.html",
+    "source": "https://dergipark.org.tr/en/pub/sidd/article/1998838"
+  },
+  {
+    "id": "mitoloji-3",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Erlik bazı Altay anlatılarında hangi dünyayla ilişkilendirilir?",
+    "options": [
+      "Yeraltı",
+      "Demirciler vadisi",
+      "Deniz"
+    ],
+    "answer": 0,
+    "explanation": "Bazı Altay anlatılarında yeraltıyla ilişkilendirilen figür.",
+    "article": "mitoloji/erlik.html",
+    "source": "https://dergipark.org.tr/en/pub/asya/article/1187461"
+  },
+  {
+    "id": "mitoloji-4",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Erlik bazı Altay derlemelerinde hangi tür anlatının olaylarına katılır?",
+    "options": [
+      "Yaratılış",
+      "Bir şehrin fethi",
+      "Deniz ticareti"
+    ],
+    "answer": 0,
+    "explanation": "Yaratılış anlatılarında Erlik’in yeri anlatıcıya ve derlemeye göre değişir.",
+    "article": "mitoloji/erlik.html",
+    "source": "https://dergipark.org.tr/en/pub/asya/article/1187461"
+  },
+  {
+    "id": "mitoloji-5",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Bazı Göktürk köken anlatılarında soyun devamını sağlayan hayvan hangisidir?",
+    "options": [
+      "Dişi kurt",
+      "Kanatlı at",
+      "Tek gözlü dev"
+    ],
+    "answer": 0,
+    "explanation": "Göktürklerle ilişkilendirilen bazı köken varyantlarında dişi kurt, soyun devamında rol oynar.",
+    "article": "mitoloji/bozkurt.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-6",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Uygur harfli Oğuz Kağan anlatısında kurt hangi görevi üstlenir?",
+    "options": [
+      "Sefer sırasında rehberlik",
+      "Kahramana saz çalmayı öğretme",
+      "Vadinin kapısını demirle kapatma"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Sefer sırasında rehberlik. Ayrıntı için “Bozkurt” kaydını inceleyin.",
+    "article": "mitoloji/bozkurt.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-7",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Tulpar efsanevi tasvirlerde hangi varlıktır?",
+    "options": [
+      "Kanatlı at",
+      "Dev bir kuş",
+      "Koruyucu kurt"
+    ],
+    "answer": 0,
+    "explanation": "Tulpar bazı efsanelerde kanatlı bir at olarak tasvir edilir.",
+    "article": "mitoloji/tulpar.html",
+    "source": "https://dergipark.org.tr/tr/download/article-file/671529"
+  },
+  {
+    "id": "mitoloji-8",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Tulpar Kırgız şiirinde olağanüstü tasvir dışında neyi betimleyebilir?",
+    "options": [
+      "Seçkin bir atı",
+      "Alpların yayını",
+      "Bir dağ geçidini"
+    ],
+    "answer": 0,
+    "explanation": "Kırgız şiirinde tulpar sözcüğü seçkin bir atı da betimler.",
+    "article": "mitoloji/tulpar.html",
+    "source": "https://dergipark.org.tr/tr/download/article-file/671529"
+  },
+  {
+    "id": "mitoloji-9",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Simurg’un Türkçe edebiyatta da karşılaşılan anlatıları özellikle hangi edebiyatla bağlantılıdır?",
+    "options": [
+      "İran edebiyatı",
+      "İskandinav edebiyatı",
+      "Japon edebiyatı"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: İran edebiyatı. Ayrıntı için “Simurg” kaydını inceleyin.",
+    "article": "mitoloji/simurg.html",
+    "source": "https://dergipark.org.tr/tr/download/article-file/1635768"
+  },
+  {
+    "id": "mitoloji-10",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Simurg Türkçe edebî kullanımlarda hangi adla birlikte anılabilir?",
+    "options": [
+      "Anka",
+      "Manas",
+      "Tepegöz"
+    ],
+    "answer": 0,
+    "explanation": "Simurg, Türkçe edebî kullanımlarda Anka adıyla birlikte anılabilir.",
+    "article": "mitoloji/simurg.html",
+    "source": "https://dergipark.org.tr/tr/download/article-file/1635768"
+  },
+  {
+    "id": "mitoloji-11",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Bazı Anadolu Selçuklu eserlerinde hayat ağacı hangi figürlerle birlikte işlenir?",
+    "options": [
+      "Kuşlar",
+      "Gemi yelkenleri",
+      "Kitap ciltleri"
+    ],
+    "answer": 0,
+    "explanation": "Anadolu Selçuklu sanatında ağaç motifi bazen kuşlarla ya da başka hayvanlarla birlikte işlenir.",
+    "article": "mitoloji/hayat-agaci.html",
+    "source": "https://dergipark.org.tr/tr/pub/ttkbelleten/article/1198778"
+  },
+  {
+    "id": "mitoloji-12",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Yer-Su ifadesi hangi iki çevre unsuruna gönderme yapar?",
+    "options": [
+      "Yeryüzü ve su",
+      "Gündüz ve gece",
+      "Güneş ve yıldız"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Yeryüzü ve su. Ayrıntı için “Yer-Su” kaydını inceleyin.",
+    "article": "mitoloji/yer-su.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "mitoloji-13",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Tengri’nin gök ve hükümranlıkla ilgili kullanımını incelemek için hangi birincil kaynak uygundur?",
+    "options": [
+      "Orhun yazıtları",
+      "Lozan görüşme zabıtları",
+      "Osmanlı tahrir defterleri"
+    ],
+    "answer": 0,
+    "explanation": "Orhun yazıtlarında Tengri, kağanlığın siyasî dilinde önemli bir yere sahiptir.",
+    "article": "mitoloji/tengri.html",
+    "source": "https://dergipark.org.tr/en/pub/asya/article/1187461"
+  },
+  {
+    "id": "mitoloji-14",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Dede Korkut geleneğinde Tepegöz ile mücadele eden kişi kimdir?",
+    "options": [
+      "Basat",
+      "Bamsı Beyrek",
+      "Dirse Han"
+    ],
+    "answer": 0,
+    "explanation": "Dede Korkut geleneğinde Basat’ın karşısına çıkan tek gözlü dev.",
+    "article": "mitoloji/tepegoz.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "mitoloji-15",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Tepegöz’ün adını aldığı belirgin özelliği nedir?",
+    "options": [
+      "Tek gözlü olması",
+      "Kanatlı olması",
+      "Üç başlı olması"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Tek gözlü olması. Ayrıntı için “Tepegöz” kaydını inceleyin.",
+    "article": "mitoloji/tepegoz.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "mitoloji-16",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Ergenekon’da kapalı vadiden çıkmak için ne yapılır?",
+    "options": [
+      "Demirli dağ eritilir",
+      "Denizin suyu boşaltılır",
+      "Gümüş oklar birleştirilir"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Demirli dağ eritilir. Ayrıntı için “Ergenekon anlatısı” kaydını inceleyin.",
+    "article": "mitoloji/ergenekon.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-17",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Ergenekon anlatısında topluluğu bir süre koruyan mekân hangisidir?",
+    "options": [
+      "Kapalı bir vadi",
+      "Issız bir ada",
+      "Deniz kıyısındaki şehir"
+    ],
+    "answer": 0,
+    "explanation": "Kapalı bir vadiden çıkış ve yeniden toparlanma üzerine bir destan.",
+    "article": "mitoloji/ergenekon.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-18",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Uygur Türeyiş anlatısında çocukların ortaya çıkışına eşlik eden unsurlardan biri hangisidir?",
+    "options": [
+      "Gökten inen ışık",
+      "Okyanustan yükselen bir gemi",
+      "Yedi gümüş ok"
+    ],
+    "answer": 0,
+    "explanation": "Yaygın bir aktarımda ağaçlar ve gökten inen ışık, çocukların olağanüstü biçimde ortaya çıkışına eşlik eder.",
+    "article": "mitoloji/tureyis.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-19",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Türeyiş anlatısı başlıca hangi soruya bir efsane çerçevesinde yanıt verir?",
+    "options": [
+      "Topluluğun kökeni nedir?",
+      "Kent hangi yıl fethedildi?",
+      "Savaşta kaç asker yer aldı?"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Topluluğun kökeni nedir?. Ayrıntı için “Türeyiş anlatısı” kaydını inceleyin.",
+    "article": "mitoloji/tureyis.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-20",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Oğuz Kağan’ın yanında altın yay ve gümüş okları rüyasında gören kişi kimdir?",
+    "options": [
+      "Uluğ Türük",
+      "Basat",
+      "Dede Korkut"
+    ],
+    "answer": 0,
+    "explanation": "Uluğ Türük’ün rüyasında görünen altın yay ve gümüş oklar, anlatının sonraki paylaşım sahnesine bağlanır.",
+    "article": "mitoloji/altin-yay.html",
+    "source": "https://islamansiklopedisi.org.tr/oguzlar"
+  },
+  {
+    "id": "mitoloji-21",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Uluğ Türük’ün rüyasında kaç gümüş ok görünür?",
+    "options": [
+      "Üç",
+      "Beş",
+      "Yedi"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Üç. Ayrıntı için “Altın yay ve gümüş oklar” kaydını inceleyin.",
+    "article": "mitoloji/altin-yay.html",
+    "source": "https://islamansiklopedisi.org.tr/oguzlar"
+  },
+  {
+    "id": "mitoloji-22",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Uygur harfli Oğuz Kağan metninde aşağıdakilerden hangisi çocuklardan birinin adıdır?",
+    "options": [
+      "Deniz",
+      "Irmak",
+      "Orman"
+    ],
+    "answer": 0,
+    "explanation": "Uygur harfli Oğuz Kağan metninde çocuklara Gün, Ay, Yıldız, Gök, Dağ ve Deniz adları verilir.",
+    "article": "mitoloji/ulu-ay.html",
+    "source": "https://islamansiklopedisi.org.tr/oguzlar"
+  },
+  {
+    "id": "mitoloji-23",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Oğuz Kağan’ın çocuklarından Gün, Ay ve Yıldız adları ortak olarak hangi alana gönderme yapar?",
+    "options": [
+      "Gökyüzü",
+      "Madenler",
+      "Çalgılar"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Gökyüzü. Ayrıntı için “Ay motifi” kaydını inceleyin.",
+    "article": "mitoloji/ulu-ay.html",
+    "source": "https://islamansiklopedisi.org.tr/oguzlar"
+  },
+  {
+    "id": "mitoloji-24",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Göç Destanı’nın yaygın bir aktarımında yurdun terk edilmesini hangi olay başlatır?",
+    "options": [
+      "Kutsal taşın elden çıkarılması",
+      "Bir demir dağın eritilmesi",
+      "Altın yayın bulunması"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Kutsal taşın elden çıkarılması. Ayrıntı için “Göç Destanı” kaydını inceleyin.",
+    "article": "destanlar/goc.html",
+    "source": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+  },
+  {
+    "id": "mitoloji-25",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Zor",
+    "question": "Kırgız destan üçlemesinin Manas ve Semetey’den sonraki kahramanı kimdir?",
+    "options": [
+      "Seytek",
+      "Salur Kazan",
+      "Uluğ Türük"
+    ],
+    "answer": 0,
+    "explanation": "Kırgız sözlü geleneğinin Manas, Semetey ve Seytek kuşaklarını izleyen anlatı dizisi.",
+    "article": "destanlar/manas.html",
+    "source": "https://ich.unesco.org/en/RL/kyrgyz-epic-trilogy-manas-semetey-seytek-00876"
+  },
+  {
+    "id": "mitoloji-26",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Manas’ı sözlü olarak icra eden anlatıcılar hangi adla anılır?",
+    "options": [
+      "Manasçı",
+      "Meddah",
+      "Nakkaş"
+    ],
+    "answer": 0,
+    "explanation": "Manasçılar sözlü icrayla destanı aktarır.",
+    "article": "destanlar/manas.html",
+    "source": "https://ich.unesco.org/en/RL/kyrgyz-epic-trilogy-manas-semetey-seytek-00876"
+  },
+  {
+    "id": "mitoloji-27",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Kolay",
+    "question": "Boğaç Han adını hangi hayvanla mücadelesinden sonra alır?",
+    "options": [
+      "Boğa",
+      "At",
+      "Kurt"
+    ],
+    "answer": 0,
+    "explanation": "Genç kahraman boğayla mücadelesinden sonra Boğaç adını alır.",
+    "article": "destanlar/bogac-han.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "mitoloji-28",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Bamsı Beyrek hikâyesindeki kadın kahraman kimdir?",
+    "options": [
+      "Banı Çiçek",
+      "Umay",
+      "Banu Begüm"
+    ],
+    "answer": 0,
+    "explanation": "Bamsı Beyrek ile Banı Çiçek’in ayrılık ve dönüş çevresinde gelişen hikâyesi.",
+    "article": "destanlar/bamsi-beyrek.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "mitoloji-29",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Alp Er Tunga’nın ölümü üzerine söylenen parçalar hangi edebî türe örnektir?",
+    "options": [
+      "Ağıt",
+      "Fabl",
+      "Gezi yazısı"
+    ],
+    "answer": 0,
+    "explanation": "Dîvânu Lugâti’t-Türk’te Alp Er Tunga’nın ölümü üzerine söylenmiş ağıt parçaları aktarılır.",
+    "article": "destanlar/alp-er-tunga.html",
+    "source": "https://islamansiklopedisi.org.tr/efrasiyab"
+  },
+  {
+    "id": "mitoloji-30",
+    "category": "Türk Mitolojisi",
+    "difficulty": "Orta",
+    "question": "Dede Korkut, bazı boylarda kahramanlara hangi toplumsal işlevle yaklaşır?",
+    "options": [
+      "Ad veren ve öğüt söyleyen bilge",
+      "Vergi toplayan memur",
+      "Şehirleri çizen haritacı"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Ad veren ve öğüt söyleyen bilge. Ayrıntı için “Dede Korkut anlatıları” kaydını inceleyin.",
+    "article": "destanlar/dede-korkut.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "kultur-1",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Tamganın başlıca işlevlerinden biri hangisidir?",
+    "options": [
+      "Aidiyeti belirtmek",
+      "Ezgi notalarını yazmak",
+      "Mevsimi ölçmek"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Aidiyeti belirtmek. Ayrıntı için “Türk tamgaları” kaydını inceleyin.",
+    "article": "kultur/tamgalar.html",
+    "source": "https://dergipark.org.tr/tr/pub/millifolklor/article/689980"
+  },
+  {
+    "id": "kultur-2",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Göktürk alfabesiyle ilişkilendirilen taş belgelerden hangisi örnektir?",
+    "options": [
+      "Orhun yazıtları",
+      "Rosetta Taşı",
+      "Behistun Yazıtı"
+    ],
+    "answer": 0,
+    "explanation": "Orhun yazıtları, Eski Türkçenin anıtsal örneklerini korur. Yazıtlarda hükümdarlık, halk ve siyasî deneyim üzerine ifadeler bulunur.",
+    "article": "kultur/alfabe.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "kultur-3",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Tarihî bir yazıyı modern harflerle aktarma işleminin adı nedir?",
+    "options": [
+      "Çevriyazı",
+      "Çeviri",
+      "Restorasyon"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Çevriyazı. Ayrıntı için “Göktürk alfabesi” kaydını inceleyin.",
+    "article": "kultur/alfabe.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "kultur-4",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Atlı gömü geleneği hakkında hangi kaynak doğrudan kanıt sunabilir?",
+    "options": [
+      "Mezarlardaki at kalıntıları",
+      "Çağdaş film afişleri",
+      "Köy düğünü ses kayıtları"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Mezarlardaki at kalıntıları. Ayrıntı için “Türk kültüründe at” kaydını inceleyin.",
+    "article": "kultur/at.html",
+    "source": "https://dergipark.org.tr/tr/pub/atb/article/1900348"
+  },
+  {
+    "id": "kultur-5",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Konargöçer yaşamda sürü sahipleri mevsime göre neden yer değiştirir?",
+    "options": [
+      "Otlak ve su koşullarına uyum sağlamak için",
+      "Yalnızca yıl sayısını değiştirmek için",
+      "Yazıtlara daha yakın olmak için"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Otlak ve su koşullarına uyum sağlamak için. Ayrıntı için “Eski Türklerde günlük yaşam” kaydını inceleyin.",
+    "article": "kultur/gunluk-yasam.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "kultur-6",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Taşınabilir çadırın konargöçer yaşamdaki avantajı nedir?",
+    "options": [
+      "Konak değiştirmeyi kolaylaştırması",
+      "Tarım toprağını sulaması",
+      "Taş işlemeyi kolaylaştırması"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Konak değiştirmeyi kolaylaştırması. Ayrıntı için “Eski Türklerde günlük yaşam” kaydını inceleyin.",
+    "article": "kultur/gunluk-yasam.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "kultur-7",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Nevruz hangi mevsimin gelişiyle ilişkilendirilir?",
+    "options": [
+      "İlkbahar",
+      "Sonbahar",
+      "Kış"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: İlkbahar. Ayrıntı için “Nevruz geleneği” kaydını inceleyin.",
+    "article": "kultur/nevruz.html",
+    "source": "https://ich.unesco.org/doc/src/ITH-09-4.COM-CONF.209-13-Rev.2-EN.pdf#page=14"
+  },
+  {
+    "id": "kultur-8",
+    "category": "Türk Kültürü",
+    "difficulty": "Orta",
+    "question": "Nevruz adı yaygın olarak hangi anlamla açıklanır?",
+    "options": [
+      "Yeni gün",
+      "Uzun gece",
+      "İlk hasat"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Yeni gün. Ayrıntı için “Nevruz geleneği” kaydını inceleyin.",
+    "article": "kultur/nevruz.html",
+    "source": "https://ich.unesco.org/doc/src/ITH-09-4.COM-CONF.209-13-Rev.2-EN.pdf#page=14"
+  },
+  {
+    "id": "kultur-9",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Ebruda desen kâğıda aktarılmadan önce hangi yüzeyde oluşturulur?",
+    "options": [
+      "Sıvı yüzeyinde",
+      "Fırınlanmış çinide",
+      "Taş kalıp üzerinde"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Sıvı yüzeyinde. Ayrıntı için “Geleneksel sanat ve motifler” kaydını inceleyin.",
+    "article": "kultur/sanat.html",
+    "source": "https://ich.unesco.org/en/RL/traditional-turkish-art-of-ebru-00644"
+  },
+  {
+    "id": "kultur-10",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Bir kilimde dokuma yapısını hangi iplik çiftinin ilişkisi oluşturur?",
+    "options": [
+      "Çözgü ve atkı",
+      "Nakış ve dikiş",
+      "Perde ve tel"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Çözgü ve atkı. Ayrıntı için “Geleneksel sanat ve motifler” kaydını inceleyin.",
+    "article": "kultur/sanat.html",
+    "source": "https://ich.unesco.org/en/RL/traditional-turkish-art-of-ebru-00644"
+  },
+  {
+    "id": "kultur-11",
+    "category": "Türk Kültürü",
+    "difficulty": "Kolay",
+    "question": "Âşık geleneğinde şiir icrasına eşlik eden yaygın çalgı hangisidir?",
+    "options": [
+      "Bağlama",
+      "Kabak kemane",
+      "Zurna"
+    ],
+    "answer": 0,
+    "explanation": "Tekne, sap ve teller bağlamanın temel parçalarıdır.",
+    "article": "halk-muzigi/baglama.html",
+    "source": "https://ich.unesco.org/en/RL/00530"
+  },
+  {
+    "id": "kultur-12",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Dede Korkut anlatı birimleri için geleneksel olarak hangi ad kullanılır?",
+    "options": [
+      "Boy",
+      "Gazel",
+      "Makale"
+    ],
+    "answer": 0,
+    "explanation": "Dede Korkut, kimi boylarda ad veren, öğüt söyleyen ve dua eden bilge kişidir.",
+    "article": "destanlar/dede-korkut.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "kultur-13",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Dede Korkut geleneğinde ozanla birlikte anılan telli çalgı hangisidir?",
+    "options": [
+      "Kopuz",
+      "Davul",
+      "Kaval"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Kopuz. Ayrıntı için “Kopuz” kaydını inceleyin.",
+    "article": "sozluk/kopuz.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "kultur-14",
+    "category": "Türk Kültürü",
+    "difficulty": "Orta",
+    "question": "Bir arkeolojik eşya tipinin iki yerde görülmesi tek başına hangisini kesin olarak göstermez?",
+    "options": [
+      "Toplulukların konuştuğu dili",
+      "Eşya tipinin iki yerde bulunduğunu",
+      "Bulgunun karşılaştırılabilir olduğunu"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Toplulukların konuştuğu dili. Ayrıntı için “Erken bozkır toplulukları” kaydını inceleyin.",
+    "article": "tarih/erken-bozkir.html",
+    "source": "https://whc.unesco.org/en/list/1081/"
+  },
+  {
+    "id": "kultur-15",
+    "category": "Türk Kültürü",
+    "difficulty": "Orta",
+    "question": "Kervansaraylar en doğrudan hangi faaliyetle bağlantılıdır?",
+    "options": [
+      "Yolculuk ve ticaret",
+      "Deniz savaşı",
+      "Maden dökümü"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Yolculuk ve ticaret. Ayrıntı için “Anadolu Selçuklu Devleti” kaydını inceleyin.",
+    "article": "tarih/anadolu-selcuklu.html",
+    "source": "https://islamansiklopedisi.org.tr/selcuklular"
+  },
+  {
+    "id": "kultur-16",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Kutadgu Bilig’de Ay Toldı’nın yönetimdeki görevi nedir?",
+    "options": [
+      "Vezir",
+      "Hükümdar",
+      "Ordu komutanı"
+    ],
+    "answer": 0,
+    "explanation": "Kün Togdı hükümdar, Ay Toldı vezir olarak anlatının içinde yer alır.",
+    "article": "tarih/kutadgu-bilig.html",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig"
+  },
+  {
+    "id": "kultur-17",
+    "category": "Türk Kültürü",
+    "difficulty": "Zor",
+    "question": "Dîvânu Lugâti’t-Türk’te söz varlığı ve şiir örneklerine ek olarak ne bulunur?",
+    "options": [
+      "Dünya haritası",
+      "Nota defteri",
+      "Medrese planı"
+    ],
+    "answer": 0,
+    "explanation": "Eserde bir dünya haritası da yer alır.",
+    "article": "tarih/divanu-lugatit-turk.html",
+    "source": "https://islamansiklopedisi.org.tr/divanu-lugatit-turk"
+  },
+  {
+    "id": "kultur-18",
+    "category": "Türk Kültürü",
+    "difficulty": "Orta",
+    "question": "Hayat ağacı motifinin taş yüzeyde kabartma olarak yer aldığı örnek hangi zanaat alanındadır?",
+    "options": [
+      "Taş işçiliği",
+      "Kâğıt boyama",
+      "Yaylı çalgı yapımı"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Taş işçiliği. Ayrıntı için “Hayat Ağacı” kaydını inceleyin.",
+    "article": "mitoloji/hayat-agaci.html",
+    "source": "https://dergipark.org.tr/tr/pub/ttkbelleten/article/1198778"
+  },
+  {
+    "id": "kultur-19",
+    "category": "Türk Kültürü",
+    "difficulty": "Orta",
+    "question": "Davul ve zurnanın birlikte kullanıldığı yaygın toplumsal etkinlik hangisidir?",
+    "options": [
+      "Düğün",
+      "Kitap ciltleme",
+      "Yazıt dikimi"
+    ],
+    "answer": 0,
+    "explanation": "Davul ile zurna, çeşitli yörelerde düğün ve halk oyunu müziğinde birlikte duyulur.",
+    "article": "halk-muzigi/davul.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/corum/kulturatlasi/muzik-kulturu922865"
+  },
+  {
+    "id": "kultur-20",
+    "category": "Türk Kültürü",
+    "difficulty": "Orta",
+    "question": "Davul ve zurna birlikte çalındığında ritmi hangi çalgı taşır?",
+    "options": [
+      "Davul",
+      "Zurna",
+      "Kemençe"
+    ],
+    "answer": 0,
+    "explanation": "Davul ile zurna, çeşitli yörelerde düğün ve halk oyunu müziğinde birlikte duyulur.",
+    "article": "halk-muzigi/davul.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/corum/kulturatlasi/muzik-kulturu922865"
+  },
+  {
+    "id": "halk-muzigi-1",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Kolay",
+    "question": "Âşık Veysel hangi il ile ilişkilendirilir?",
+    "options": [
+      "Sivas",
+      "Trabzon",
+      "İzmir"
+    ],
+    "answer": 0,
+    "explanation": "Sivas’ın Şarkışla ilçesine bağlı Sivrialan’da yetişen saz şairi.",
+    "article": "halk-muzigi/asik-veysel.html",
+    "source": "https://asikveyselvakfi.org.tr/"
+  },
+  {
+    "id": "halk-muzigi-2",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Âşık Veysel’in yetiştiği Sivrialan hangi ilçededir?",
+    "options": [
+      "Şarkışla",
+      "Afşin",
+      "Mucur"
+    ],
+    "answer": 0,
+    "explanation": "Sivas’ın Şarkışla ilçesine bağlı Sivrialan’da yetişen saz şairi.",
+    "article": "halk-muzigi/asik-veysel.html",
+    "source": "https://asikveyselvakfi.org.tr/"
+  },
+  {
+    "id": "halk-muzigi-3",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Kolay",
+    "question": "Uzun İnce Bir Yoldayım kiminle özdeşleşmiş bir eserdir?",
+    "options": [
+      "Âşık Veysel",
+      "Neşet Ertaş",
+      "Âşık Mahzuni Şerif"
+    ],
+    "answer": 0,
+    "explanation": "Âşık Veysel’in hayatı bir yolculuk imgesiyle anlattığı eser.",
+    "article": "halk-muzigi/uzun-ince-bir-yoldayim.html",
+    "source": "https://ytb.gov.tr/haberler/dilden-tele"
+  },
+  {
+    "id": "halk-muzigi-4",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Uzun İnce Bir Yoldayım’da ömrü anlatan temel imge hangisidir?",
+    "options": [
+      "Yolculuk",
+      "Fırtına",
+      "Hasat"
+    ],
+    "answer": 0,
+    "explanation": "Âşık Veysel’in hayatı bir yolculuk imgesiyle anlattığı eser.",
+    "article": "halk-muzigi/uzun-ince-bir-yoldayim.html",
+    "source": "https://ytb.gov.tr/haberler/dilden-tele"
+  },
+  {
+    "id": "halk-muzigi-5",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Neşet Ertaş’ın babası ve aynı geleneğin icracısı kimdir?",
+    "options": [
+      "Muharrem Ertaş",
+      "Ali Ekber Çiçek",
+      "Davut Sularî"
+    ],
+    "answer": 0,
+    "explanation": "Neşet Ertaş, babası Muharrem Ertaş’ın da temsil ettiği müzik çevresinde yetişti.",
+    "article": "halk-muzigi/neset-ertas.html",
+    "source": "https://kirsehir.ktb.gov.tr/TR-249493/neset-ertas.html"
+  },
+  {
+    "id": "halk-muzigi-6",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Neşet Ertaş’ın müzik çevresi özellikle hangi şehirle ilişkilendirilir?",
+    "options": [
+      "Kırşehir",
+      "Rize",
+      "Edirne"
+    ],
+    "answer": 0,
+    "explanation": "Kırşehir başta olmak üzere Orta Anadolu’nun saz ve söz geleneğiyle bağlantılıdır.",
+    "article": "halk-muzigi/neset-ertas.html",
+    "source": "https://kirsehir.ktb.gov.tr/TR-249493/neset-ertas.html"
+  },
+  {
+    "id": "halk-muzigi-7",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Neşet Ertaş’ın icrasında öne çıkan uzun hava türü hangisidir?",
+    "options": [
+      "Bozlak",
+      "Saz semaisi",
+      "Peşrev"
+    ],
+    "answer": 0,
+    "explanation": "Abdallık ve Orta Anadolu bozlak geleneğinin önde gelen icracılarından.",
+    "article": "halk-muzigi/neset-ertas.html",
+    "source": "https://kirsehir.ktb.gov.tr/TR-249493/neset-ertas.html"
+  },
+  {
+    "id": "halk-muzigi-8",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Âşık Mahzuni Şerif hangi ilçeyle ilişkilendirilir?",
+    "options": [
+      "Afşin",
+      "Şarkışla",
+      "Safranbolu"
+    ],
+    "answer": 0,
+    "explanation": "Kahramanmaraş’ın Afşin çevresinde yetişen saz şairi.",
+    "article": "halk-muzigi/mahzuni-serif.html",
+    "source": "https://islamansiklopedisi.org.tr/mahzuni-serif"
+  },
+  {
+    "id": "halk-muzigi-9",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Bağlamanın gövdesi hangi adla da anılır?",
+    "options": [
+      "Tekne",
+      "Kamış",
+      "Zil"
+    ],
+    "answer": 0,
+    "explanation": "Tekne, sap ve teller bağlamanın temel parçalarıdır.",
+    "article": "halk-muzigi/baglama.html",
+    "source": "https://ich.unesco.org/en/RL/00530"
+  },
+  {
+    "id": "halk-muzigi-10",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Kolay",
+    "question": "Bağlama ses üretimine göre hangi gruba girer?",
+    "options": [
+      "Telli",
+      "Nefesli",
+      "Vurmalı"
+    ],
+    "answer": 0,
+    "explanation": "Anadolu halk müziğinde ve âşık geleneğinde kullanılan telli çalgı ailesi.",
+    "article": "halk-muzigi/baglama.html",
+    "source": "https://ich.unesco.org/en/RL/00530"
+  },
+  {
+    "id": "halk-muzigi-11",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Kolay",
+    "question": "Karadeniz kemençesi çoğunlukla neyle çalınır?",
+    "options": [
+      "Yay",
+      "Tokmak",
+      "Çift kamış"
+    ],
+    "answer": 0,
+    "explanation": "Doğu Karadeniz müzik geleneğinde kullanılan yaylı çalgı.",
+    "article": "halk-muzigi/kemence.html",
+    "source": "https://www.kulturportali.gov.tr/mrepo/eKitap/eb-OrduIliVeYoresindeSonaErmekteOlanMeslekler/files/assets/common/downloads/publication.pdf"
+  },
+  {
+    "id": "halk-muzigi-12",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Karadeniz kemençesi hangi halk oyununa eşlik edebilir?",
+    "options": [
+      "Horon",
+      "Zeybek",
+      "Barana"
+    ],
+    "answer": 0,
+    "explanation": "Çalgı horon ve yöresel müzik icralarıyla birlikte duyulabilir.",
+    "article": "halk-muzigi/kemence.html",
+    "source": "https://www.kulturportali.gov.tr/mrepo/eKitap/eb-OrduIliVeYoresindeSonaErmekteOlanMeslekler/files/assets/common/downloads/publication.pdf"
+  },
+  {
+    "id": "halk-muzigi-13",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Kolay",
+    "question": "Kaval çalınırken sesin oluşmasını sağlayan temel etken nedir?",
+    "options": [
+      "Nefes",
+      "Yay sürtünmesi",
+      "Tokmak vuruşu"
+    ],
+    "answer": 0,
+    "explanation": "Nefesle çalınan ve kırsal müzikle de ilişkilendirilen çalgı.",
+    "article": "halk-muzigi/kaval.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/burdur/kulturatlasi/burdur-halk-oyunlarinin-ritim-ve-muzik-ozellikleri-"
+  },
+  {
+    "id": "halk-muzigi-14",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Kavalın ses üretimine göre bilinen iki tipi hangileridir?",
+    "options": [
+      "Dilli ve dilsiz",
+      "Yaylı ve telli",
+      "Derili ve zilli"
+    ],
+    "answer": 0,
+    "explanation": "Dilli ve dilsiz örneklerde ses üretme biçimi farklıdır.",
+    "article": "halk-muzigi/kaval.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/burdur/kulturatlasi/burdur-halk-oyunlarinin-ritim-ve-muzik-ozellikleri-"
+  },
+  {
+    "id": "halk-muzigi-15",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Kolay",
+    "question": "Kabak kemanenin geleneksel gövdesinde kullanılan bitkisel malzeme nedir?",
+    "options": [
+      "Su kabağı",
+      "Bambu",
+      "Kamış"
+    ],
+    "answer": 0,
+    "explanation": "Gövdesinde geleneksel olarak su kabağı kullanılan yaylı çalgı.",
+    "article": "halk-muzigi/kabak-kemane.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/burdur/kulturatlasi/burdur-halk-oyunlarinin-ritim-ve-muzik-ozellikleri-"
+  },
+  {
+    "id": "halk-muzigi-16",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Kabak kemanenin halk müziğinde ilişkilendirildiği bölgelerden biri hangisidir?",
+    "options": [
+      "Teke yöresi",
+      "Trakya’nın kuzeyi",
+      "Doğu Karadeniz kıyısı"
+    ],
+    "answer": 0,
+    "explanation": "Teke yöresiyle de ilişkilendirilen çalgı, Türk halk müziği topluluklarında farklı biçimlerde kullanılır.",
+    "article": "halk-muzigi/kabak-kemane.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/burdur/kulturatlasi/burdur-halk-oyunlarinin-ritim-ve-muzik-ozellikleri-"
+  },
+  {
+    "id": "halk-muzigi-17",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Davul hangi çalgı ailesindedir?",
+    "options": [
+      "Vurmalı",
+      "Yaylı",
+      "Nefesli"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Vurmalı. Ayrıntı için “Davul” kaydını inceleyin.",
+    "article": "halk-muzigi/davul.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/corum/kulturatlasi/muzik-kulturu922865"
+  },
+  {
+    "id": "halk-muzigi-18",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Zurna ses üretiminde hangi parçadan yararlanır?",
+    "options": [
+      "Kamış",
+      "Yay",
+      "Tel"
+    ],
+    "answer": 0,
+    "explanation": "Kamışla ses çıkaran, açık havada güçlü duyulan nefesli çalgı.",
+    "article": "halk-muzigi/zurna.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/corum/kulturatlasi/muzik-kulturu922865"
+  },
+  {
+    "id": "halk-muzigi-19",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Orta",
+    "question": "Geleneksel açık hava icrasında zurna bu ikilinin hangi öğesini öne çıkarır?",
+    "options": [
+      "Ezgiyi",
+      "Sözlü metni",
+      "Sabit görsel motifi"
+    ],
+    "answer": 0,
+    "explanation": "Zurna, davulla birlikte bazı tören ve oyunlarda ezgiyi taşır.",
+    "article": "halk-muzigi/zurna.html",
+    "source": "https://www.kulturportali.gov.tr/turkiye/corum/kulturatlasi/muzik-kulturu922865"
+  },
+  {
+    "id": "halk-muzigi-20",
+    "category": "Türk Halk Müziği",
+    "difficulty": "Zor",
+    "question": "Âşık geleneğinde bağlamanın sözler arasındaki işlevlerinden biri nedir?",
+    "options": [
+      "Dörtlükler arasında müzikli geçiş kurmak",
+      "Şiiri taş üzerine kazımak",
+      "Yazının imlâsını belirlemek"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Dörtlükler arasında müzikli geçiş kurmak. Ayrıntı için “Bağlama” kaydını inceleyin.",
+    "article": "halk-muzigi/baglama.html",
+    "source": "https://ich.unesco.org/en/RL/00530"
+  },
+  {
+    "id": "sozluk-1",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Zor",
+    "question": "Kut, hükümdarlık bağlamında hangi anlamı taşıyabilir?",
+    "options": [
+      "İlahî lütuf",
+      "Yazı aracı",
+      "Göç yolu"
+    ],
+    "answer": 0,
+    "explanation": "Talih, saadet veya hükümdarlık bağlamında ilahî lütuf.",
+    "article": "sozluk/kut.html",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig"
+  },
+  {
+    "id": "sozluk-2",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Zor",
+    "question": "Töre kelimesinin Eski Türkçe biçimi hangisidir?",
+    "options": [
+      "Törü",
+      "Bitig",
+      "Böri"
+    ],
+    "answer": 0,
+    "explanation": "Eski Türkçe törü biçimi tarihî metinlerde düzen ve kural bağlamlarında görülür.",
+    "article": "sozluk/tore.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-3",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "İl sözcüğünün Türkiye’deki çağdaş idarî anlamı nedir?",
+    "options": [
+      "Vilâyet",
+      "Kaza",
+      "Bucak"
+    ],
+    "answer": 0,
+    "explanation": "Tarihî bağlamda devlet veya ülke, çağdaş idarî kullanımda vilâyet.",
+    "article": "sozluk/il.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-4",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "Kağan sözcüğü tarihî metinlerde hangi işleve sahiptir?",
+    "options": [
+      "Hükümdarlık unvanı",
+      "Ölçü birimi",
+      "Çalgı adı"
+    ],
+    "answer": 0,
+    "explanation": "Bazı Orta Asya devletlerinde hükümdarlık unvanı.",
+    "article": "sozluk/kagan.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-5",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Zor",
+    "question": "Oğuz Yabgu Devleti adında geçen yönetim unvanı hangisidir?",
+    "options": [
+      "Yabgu",
+      "Alp",
+      "Oymak"
+    ],
+    "answer": 0,
+    "explanation": "Oğuz Yabgu Devleti’nin adı unvanın yönetim bağlamındaki kullanımını gösterir.",
+    "article": "sozluk/yabgu.html",
+    "source": "https://islamansiklopedisi.org.tr/oguzlar"
+  },
+  {
+    "id": "sozluk-6",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "Alp sözcüğü tarihî adlarda hangi niteliği çağrıştırır?",
+    "options": [
+      "Yiğitlik",
+      "Yaşlılık",
+      "Yazıcılık"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Yiğitlik. Ayrıntı için “Alp” kaydını inceleyin.",
+    "article": "sozluk/alp.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-7",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Bilig sözcüğü hangi fiille ilişkilidir?",
+    "options": [
+      "Bilmek",
+      "Biçmek",
+      "Bitmek"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Bilmek. Ayrıntı için “Bilig” kaydını inceleyin.",
+    "article": "sozluk/bilig.html",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig"
+  },
+  {
+    "id": "sozluk-8",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Zor",
+    "question": "Irk Bitig’in adında geçen bitig hangi anlam alanındadır?",
+    "options": [
+      "Yazı ve kitap",
+      "Kurt ve at",
+      "Yay ve ok"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Yazı ve kitap. Ayrıntı için “Bitig” kaydını inceleyin.",
+    "article": "sozluk/bitig.html",
+    "source": "https://idp.bl.uk/discover/exhibitions/a-silk-road-oasis-life-in-ancient-dunhuang/exhibition-highlights/"
+  },
+  {
+    "id": "sozluk-9",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "Tarihî tamga biçiminin günümüz Türkçesindeki karşılığı hangisidir?",
+    "options": [
+      "Damga",
+      "Darboğaz",
+      "Dayanak"
+    ],
+    "answer": 0,
+    "explanation": "Tarihî tamga biçimi, günümüz Türkçesindeki damga ile ilişkilidir.",
+    "article": "sozluk/tamga.html",
+    "source": "https://dergipark.org.tr/tr/pub/millifolklor/article/689980"
+  },
+  {
+    "id": "sozluk-10",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "Börü sözcüğü hangi hayvan için kullanılır?",
+    "options": [
+      "Kurt",
+      "Ayı",
+      "At"
+    ],
+    "answer": 0,
+    "explanation": "Kurt anlamında kullanılan tarihî sözcük.",
+    "article": "sozluk/boru.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-11",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Sav terimi tarihî edebiyat çalışmalarında neyi karşılar?",
+    "options": [
+      "Atasözü",
+      "Ninni",
+      "Seyahat yazısı"
+    ],
+    "answer": 0,
+    "explanation": "Tarihî edebiyat bağlamında atasözü veya özlü söz.",
+    "article": "sozluk/sav.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-12",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Sagu hangi duygu ve durum etrafında söylenir?",
+    "options": [
+      "Ölüm ve yas",
+      "Düğün ve kutlama",
+      "Hasat ve alışveriş"
+    ],
+    "answer": 0,
+    "explanation": "Ölüm ve yas çevresinde söylenen şiir veya ağıt.",
+    "article": "sozluk/sagu.html",
+    "source": "https://islamansiklopedisi.org.tr/divanu-lugatit-turk"
+  },
+  {
+    "id": "sozluk-13",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "Kopuz sözcüğü hangi tür nesnenin adıdır?",
+    "options": [
+      "Çalgı",
+      "Anıt",
+      "Giysi"
+    ],
+    "answer": 0,
+    "explanation": "Tarihî metin ve geleneklerde farklı telli çalgılar için kullanılan ad.",
+    "article": "sozluk/kopuz.html",
+    "source": "https://ich.unesco.org/en/RL/01399"
+  },
+  {
+    "id": "sozluk-14",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Kolay",
+    "question": "Öğrenci yurdu ifadesinde yurt hangi anlamda kullanılır?",
+    "options": [
+      "Barınma kurumu",
+      "Hükümdarlık alanı",
+      "Yazılı belge"
+    ],
+    "answer": 0,
+    "explanation": "Yaşanılan yer, vatan veya barınma kurumu.",
+    "article": "sozluk/yurt.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-15",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Oymak kelimesi topluluk bağlamında kullanıldığında neyi anlatır?",
+    "options": [
+      "Bir toplumsal örgütlenme birimini",
+      "Taş kazıma aracını",
+      "Bir ezgi türünü"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Bir toplumsal örgütlenme birimini. Ayrıntı için “Oymak” kaydını inceleyin.",
+    "article": "sozluk/oymak.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-16",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Zor",
+    "question": "Börü sözcüğünün Eski Türkçedeki biçimlerinden biri hangisidir?",
+    "options": [
+      "Böri",
+      "Bilig",
+      "Törü"
+    ],
+    "answer": 0,
+    "explanation": "Eski Türkçede böri gibi yazım biçimleriyle belgelenir.",
+    "article": "sozluk/boru.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-17",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Kutadgu Bilig adında bilig hangi kavrama işaret eder?",
+    "options": [
+      "Bilgi",
+      "Vadi",
+      "Toprak"
+    ],
+    "answer": 0,
+    "explanation": "Bilgi veya bilme yetisi.",
+    "article": "sozluk/bilig.html",
+    "source": "https://islamansiklopedisi.org.tr/kutadgu-bilig"
+  },
+  {
+    "id": "sozluk-18",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Zor",
+    "question": "Eski Türkçe siyasî metinlerde il hangi anlamda kullanılabilir?",
+    "options": [
+      "Devlet",
+      "Vezir",
+      "Mevsim"
+    ],
+    "answer": 0,
+    "explanation": "Tarihî bağlamda devlet veya ülke, çağdaş idarî kullanımda vilâyet.",
+    "article": "sozluk/il.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sozluk-19",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Tamga ile damga arasındaki fark aşağıdakilerden hangisiyle ilişkilidir?",
+    "options": [
+      "Sözcüğün tarihî ve çağdaş biçimleriyle",
+      "Gün ve ay hesabıyla",
+      "Hecelerin ters çevrilmesiyle"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Sözcüğün tarihî ve çağdaş biçimleriyle. Ayrıntı için “Tamga” kaydını inceleyin.",
+    "article": "sozluk/tamga.html",
+    "source": "https://dergipark.org.tr/tr/pub/millifolklor/article/689980"
+  },
+  {
+    "id": "sozluk-20",
+    "category": "Türk Sözlüğü",
+    "difficulty": "Orta",
+    "question": "Oymak sözcüğü hangi kullanımdaysa bir fiildir?",
+    "options": [
+      "Ahşabı oymak",
+      "Bir Oğuz oymağı",
+      "Oymakların yerleşmesi"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Ahşabı oymak. Ayrıntı için “Oymak” kaydını inceleyin.",
+    "article": "sozluk/oymak.html",
+    "source": "https://sozluk.gov.tr/"
+  },
+  {
+    "id": "sinema-1",
+    "category": "Türk Sineması",
+    "difficulty": "Kolay",
+    "question": "Susuz Yaz’ın yönetmeni kimdir?",
+    "options": [
+      "Metin Erksan",
+      "Şerif Gören",
+      "Lütfi Ömer Akad"
+    ],
+    "answer": 0,
+    "explanation": "Metin Erksan Hülya Koçyiğit, Erol Taş, Ulvi Doğan",
+    "article": "sinema/susuz-yaz.html",
+    "source": "https://www.festival-cannes.com/en/f/susuz-yaz/"
+  },
+  {
+    "id": "sinema-2",
+    "category": "Türk Sineması",
+    "difficulty": "Kolay",
+    "question": "Susuz Yaz’da köydeki anlaşmazlığı hangi kaynak başlatır?",
+    "options": [
+      "Su",
+      "Kömür",
+      "Kereste"
+    ],
+    "answer": 0,
+    "explanation": "Su kaynağı üzerindeki mülkiyet çekişmesi köydeki ilişkileri sarsar.",
+    "article": "sinema/susuz-yaz.html",
+    "source": "https://www.festival-cannes.com/en/f/susuz-yaz/"
+  },
+  {
+    "id": "sinema-3",
+    "category": "Türk Sineması",
+    "difficulty": "Kolay",
+    "question": "Dağ filminin yönetmeni kimdir?",
+    "options": [
+      "Alper Çağlar",
+      "Metin Erksan",
+      "Can Ulkay"
+    ],
+    "answer": 0,
+    "explanation": "Dağ filminde yönetmen Alper Çağlar’dır.",
+    "article": "sinema/dag.html",
+    "source": "https://www.kinostar.com/filmverleih/tr/dag/"
+  },
+  {
+    "id": "sinema-4",
+    "category": "Türk Sineması",
+    "difficulty": "Kolay",
+    "question": "Fetih 1453 hangi tarihsel olayı konu alır?",
+    "options": [
+      "İstanbul’un Osmanlı yönetimine geçişi",
+      "Malazgirt Muharebesi",
+      "Ankara Muharebesi"
+    ],
+    "answer": 0,
+    "explanation": "Film, II. Mehmed döneminde İstanbul’un alınmasını dramatize eder.",
+    "article": "sinema/fetih-1453.html",
+    "source": "https://boxofficeturkiye.com/film/fetih-1453--2010437"
+  },
+  {
+    "id": "sinema-5",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "Uzak’ta Mahmut’un mesleği nedir?",
+    "options": [
+      "Fotoğrafçılık",
+      "Savcılık",
+      "Otel işletmeciliği"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Fotoğrafçılık. Ayrıntı için “Uzak” kaydını inceleyin.",
+    "article": "sinema/uzak.html",
+    "source": "https://www.festival-cannes.com/en/f/uzak/"
+  },
+  {
+    "id": "sinema-6",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "Uzak’ın Cannes’da aldığı film ödülü hangisidir?",
+    "options": [
+      "Büyük Ödül",
+      "Altın Palmiye",
+      "En İyi Senaryo"
+    ],
+    "answer": 0,
+    "explanation": "Film Cannes’da 2003’te Büyük Ödül’ü aldı.",
+    "article": "sinema/uzak.html",
+    "source": "https://www.festival-cannes.com/en/f/uzak/"
+  },
+  {
+    "id": "sinema-7",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "İklimler’in başlıca karakterleri kimlerdir?",
+    "options": [
+      "İsa ve Bahar",
+      "Sinan ve İdris",
+      "Aydın ve Nihal"
+    ],
+    "answer": 0,
+    "explanation": "İsa ve Bahar’ın ilişkisini farklı mevsim ve mekânlarda izleyen film.",
+    "article": "sinema/iklimler.html",
+    "source": "https://www.festival-cannes.com/en/f/iklimler/"
+  },
+  {
+    "id": "sinema-8",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "İklimler’de İsa’yı kim canlandırır?",
+    "options": [
+      "Nuri Bilge Ceylan",
+      "Murat Cemcir",
+      "Haluk Bilginer"
+    ],
+    "answer": 0,
+    "explanation": "Nuri Bilge Ceylan Nuri Bilge Ceylan, Ebru Ceylan",
+    "article": "sinema/iklimler.html",
+    "source": "https://www.festival-cannes.com/en/f/iklimler/"
+  },
+  {
+    "id": "sinema-9",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "Üç Maymun’da kazanın sorumluluğunu kim üstlenmeye çağrılır?",
+    "options": [
+      "Şoför",
+      "Doktor",
+      "Savcı"
+    ],
+    "answer": 0,
+    "explanation": "Bir siyasetçi, şoförünün kazanın sorumluluğunu üstlenmesini ister.",
+    "article": "sinema/uc-maymun.html",
+    "source": "https://www.festival-cannes.com/en/f/uc-maymun/"
+  },
+  {
+    "id": "sinema-10",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "Üç Maymun ile Nuri Bilge Ceylan Cannes’da hangi ödülü aldı?",
+    "options": [
+      "En İyi Yönetmen",
+      "En İyi Erkek Oyuncu",
+      "Altın Palmiye"
+    ],
+    "answer": 0,
+    "explanation": "Yönetmen Cannes’da bu filmle En İyi Yönetmen ödülünü aldı.",
+    "article": "sinema/uc-maymun.html",
+    "source": "https://www.festival-cannes.com/en/f/uc-maymun/"
+  },
+  {
+    "id": "sinema-11",
+    "category": "Türk Sineması",
+    "difficulty": "Kolay",
+    "question": "Bir Zamanlar Anadolu’da ekibin gece bozkırda aradığı şey nedir?",
+    "options": [
+      "Bir ceset",
+      "Bir film makarası",
+      "Bir çocukluk fotoğrafı"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Bir ceset. Ayrıntı için “Bir Zamanlar Anadolu’da” kaydını inceleyin.",
+    "article": "sinema/bir-zamanlar-anadoluda.html",
+    "source": "https://www.festival-cannes.com/en/f/bir-zamanlar-anadolu-da/"
+  },
+  {
+    "id": "sinema-12",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "Bir Zamanlar Anadolu’da Cannes Büyük Ödülü’nü hangi yıl paylaştı?",
+    "options": [
+      "2011",
+      "2003",
+      "2014"
+    ],
+    "answer": 0,
+    "explanation": "Film Cannes’da 2011 Büyük Ödülü’nü paylaştı.",
+    "article": "sinema/bir-zamanlar-anadoluda.html",
+    "source": "https://www.festival-cannes.com/en/f/bir-zamanlar-anadolu-da/"
+  },
+  {
+    "id": "sinema-13",
+    "category": "Türk Sineması",
+    "difficulty": "Kolay",
+    "question": "Kış Uykusu’nda Aydın’ın işlettiği yer nedir?",
+    "options": [
+      "Otel",
+      "Yayınevi",
+      "Fotoğraf stüdyosu"
+    ],
+    "answer": 0,
+    "explanation": "Kapadokya’da otel işleten Aydın’ın ailesi ve çevresiyle gerilimi.",
+    "article": "sinema/kis-uykusu.html",
+    "source": "https://www.festival-cannes.com/en/f/winter-sleep/"
+  },
+  {
+    "id": "sinema-14",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "2014 Cannes Altın Palmiye’sini hangi film aldı?",
+    "options": [
+      "Kış Uykusu",
+      "İklimler",
+      "Ahlat Ağacı"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Kış Uykusu. Ayrıntı için “Kış Uykusu” kaydını inceleyin.",
+    "article": "sinema/kis-uykusu.html",
+    "source": "https://www.festival-cannes.com/en/f/winter-sleep/"
+  },
+  {
+    "id": "sinema-15",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "Ahlat Ağacı’nda kitabını bastırmak isteyen karakter kimdir?",
+    "options": [
+      "Sinan",
+      "Eyüp",
+      "Mahmut"
+    ],
+    "answer": 0,
+    "explanation": "Sinan kitabını yayımlatmak için destek arar.",
+    "article": "sinema/ahlat-agaci.html",
+    "source": "https://www.festival-cannes.com/en/f/ahlat-agaci/"
+  },
+  {
+    "id": "sinema-16",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "Ahlat Ağacı’nda Sinan’ın babasını kim canlandırır?",
+    "options": [
+      "Murat Cemcir",
+      "Yılmaz Erdoğan",
+      "Erol Taş"
+    ],
+    "answer": 0,
+    "explanation": "Nuri Bilge Ceylan Doğu Demirkol, Murat Cemcir, Bennu Yıldırımlar",
+    "article": "sinema/ahlat-agaci.html",
+    "source": "https://www.festival-cannes.com/en/f/ahlat-agaci/"
+  },
+  {
+    "id": "sinema-17",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "Kuru Otlar Üstüne’de Samet hangi mesleği yapar?",
+    "options": [
+      "Öğretmenlik",
+      "Doktorluk",
+      "Fotoğrafçılık"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Öğretmenlik. Ayrıntı için “Kuru Otlar Üstüne” kaydını inceleyin.",
+    "article": "sinema/kuru-otlar-ustune.html",
+    "source": "https://www.festival-cannes.com/en/f/kuru-otlar-ustune/"
+  },
+  {
+    "id": "sinema-18",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "Kuru Otlar Üstüne’deki rolüyle 2023 Cannes’da ödül alan oyuncu kimdir?",
+    "options": [
+      "Merve Dizdar",
+      "Melisa Sözen",
+      "Hatice Aslan"
+    ],
+    "answer": 0,
+    "explanation": "Merve Dizdar, filmdeki rolüyle 2023 Cannes’da En İyi Kadın Oyuncu ödülünü kazandı.",
+    "article": "sinema/kuru-otlar-ustune.html",
+    "source": "https://www.festival-cannes.com/en/f/kuru-otlar-ustune/"
+  },
+  {
+    "id": "sinema-19",
+    "category": "Türk Sineması",
+    "difficulty": "Orta",
+    "question": "Aşağıdakilerden hangisi Cannes’da kısa film yarışmasına katılmıştır?",
+    "options": [
+      "Koza",
+      "Uzak",
+      "Kış Uykusu"
+    ],
+    "answer": 0,
+    "explanation": "Koza, yönetmenin erken dönem kısa çalışmasıdır ve 1995’te Cannes’ın kısa film yarışmasında gösterilmiştir.",
+    "article": "sinema/koza.html",
+    "source": "https://www.festival-cannes.com/en/f/koza/"
+  },
+  {
+    "id": "sinema-20",
+    "category": "Türk Sineması",
+    "difficulty": "Zor",
+    "question": "Koza’nın anlatımında hangi biçim öne çıkar?",
+    "options": [
+      "Siyah beyaz görüntü ve ses",
+      "Renkli çizgi animasyon",
+      "Stüdyo haber çekimi"
+    ],
+    "answer": 0,
+    "explanation": "Doğru yanıt: Siyah beyaz görüntü ve ses. Ayrıntı için “Koza” kaydını inceleyin.",
+    "article": "sinema/koza.html",
+    "source": "https://www.festival-cannes.com/en/f/koza/"
+  }
+]

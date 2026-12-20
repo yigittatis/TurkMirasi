@@ -1,0 +1,109 @@
+[
+  {
+    "id": "avrupa",
+    "name": "Avrupa",
+    "lon": 12,
+    "lat": 51,
+    "kind": "land"
+  },
+  {
+    "id": "kuzey-asya",
+    "name": "Kuzey Asya",
+    "lon": 88,
+    "lat": 61,
+    "kind": "land"
+  },
+  {
+    "id": "orta-asya",
+    "name": "Orta Asya",
+    "lon": 67,
+    "lat": 44,
+    "kind": "land"
+  },
+  {
+    "id": "anadolu",
+    "name": "Anadolu",
+    "lon": 33.5,
+    "lat": 39.2,
+    "kind": "land"
+  },
+  {
+    "id": "kuzey-afrika",
+    "name": "Kuzey Afrika",
+    "lon": 13,
+    "lat": 30,
+    "kind": "land"
+  },
+  {
+    "id": "iran",
+    "name": "İran",
+    "lon": 54,
+    "lat": 32.3,
+    "kind": "land"
+  },
+  {
+    "id": "kafkasya",
+    "name": "Kafkasya",
+    "lon": 44,
+    "lat": 42.4,
+    "kind": "land"
+  },
+  {
+    "id": "mezopotamya",
+    "name": "Mezopotamya",
+    "lon": 43.5,
+    "lat": 35,
+    "kind": "land"
+  },
+  {
+    "id": "cin",
+    "name": "Çin",
+    "lon": 107,
+    "lat": 34,
+    "kind": "land"
+  },
+  {
+    "id": "akdeniz",
+    "name": "Akdeniz",
+    "lon": 18,
+    "lat": 35.4,
+    "kind": "water"
+  },
+  {
+    "id": "karadeniz",
+    "name": "Karadeniz",
+    "lon": 34.5,
+    "lat": 43.25,
+    "kind": "water"
+  },
+  {
+    "id": "hazar-denizi",
+    "name": "Hazar Denizi",
+    "lon": 50.6,
+    "lat": 41.1,
+    "kind": "water"
+  },
+  {
+    "id": "baykal",
+    "name": "Baykal Gölü",
+    "lon": 108.65,
+    "lat": 53.65,
+    "kind": "water",
+    "angle": -50
+  },
+  {
+    "id": "kizildeniz",
+    "name": "Kızıldeniz",
+    "lon": 38.5,
+    "lat": 21.5,
+    "kind": "water",
+    "angle": 54
+  },
+  {
+    "id": "umman",
+    "name": "Umman Denizi",
+    "lon": 66.5,
+    "lat": 21,
+    "kind": "water"
+  }
+]

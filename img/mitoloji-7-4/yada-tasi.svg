@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="720" height="400" viewBox="0 0 720 400" role="img" aria-labelledby="title">
+<title id="title">Yada Taşı için temsilî çizim</title>
+<defs><linearGradient id="ground" x2="0" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#222b31"/><stop offset="1" stop-color="#151519"/></linearGradient><radialGradient id="glow" cx="56%" cy="28%" r="55%"><stop stop-color="#a0927d"/><stop offset="1" stop-color="#222b31" stop-opacity="0"/></radialGradient></defs>
+<rect width="720" height="400" fill="url(#ground)"/><rect width="720" height="400" fill="url(#glow)"/>
+<circle cx="407" cy="83" r="34" fill="#a0927d" opacity=".56"/>
+<path d="M243 303l45-111 154-16 50 96-65 57-134 2Z" fill="#b9aa93" stroke="#ecd6ab" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/><path d="M126 79l-15 67m70-93-15 56m377-38-11 53m62-69-15 63" fill="none" stroke="#97a5a4" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M22 22h131m414 356h131" stroke="#c59983" stroke-opacity=".54" stroke-width="2"/>
+</svg>

@@ -1,0 +1,2161 @@
+[
+  {
+    "id": "oguz-kagan",
+    "slug": "oguz-kagan",
+    "title": "Oğuz Kağan Destanı",
+    "category": "Köken ve hükümdarlık destanı",
+    "tradition": "Oğuz",
+    "aliases": [
+      "Oğuzname",
+      "Oğuz Han",
+      "Oğuz Kağan"
+    ],
+    "summary": "Olağanüstü bir çocuğun kağanlığa yükselişi, yol gösteren kurt ve altı oğul arasında kurulan düzen.",
+    "image": "img/destan-7-5/oguz-kagan.jpg",
+    "alt": "Oğuz Kağan Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Oğuz Kağan",
+        "role": "Seferleri ve soyun ayrılmasını birbirine bağlayan anlatı kahramanı.",
+        "portrait": {
+          "file": "img/destan-7-5/portre-oguz.jpg",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "name": "Uluğ Türük",
+        "role": "Uygur harfli metinde rüyasıyla paylaşımı haber veren danışman."
+      },
+      {
+        "name": "Gök yeleli kurt",
+        "role": "Sefer yolunda beliren olağanüstü rehber."
+      },
+      {
+        "name": "Altı oğul",
+        "role": "İki evlilikten doğan, yay ve okların paylaştırıldığı iki grup."
+      }
+    ],
+    "mythIds": [
+      "oguz-isik",
+      "bozkurt",
+      "altin-yay",
+      "bozok-ucok"
+    ],
+    "source": [
+      {
+        "title": "Ş. Olcay, Uygur Harfli Oğuz Kağan Destanı ve Reşideddin Oğuznamesi’nde eşya simgeciliği",
+        "url": "https://dergipark.org.tr/en/pub/rumelide/article/1104567"
+      },
+      {
+        "title": "Metinlerarası İlişkiler Bağlamında Oğuz Kağan Destanı’na Bir Bakış",
+        "url": "https://dergipark.org.tr/en/pub/teke/article/155703"
+      },
+      {
+        "title": "Uygur Harfli Oğuz Kağan Destanı ile Orhon Kağanlık Yazıtlarındaki Bozkır Kültürüne Ait Unsurlar",
+        "url": "https://dergipark.org.tr/en/pub/millifolklor/article/628817"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "baslangic",
+        "title": "Olağanüstü çocukluk"
+      },
+      {
+        "id": "kulturel-baglam-ve-varyantlar",
+        "title": "Işığın içinden gelen kişi",
+        "scene": {
+          "file": "img/destan-7-5/oguz-kagan-isik.jpg",
+          "caption": "Gece göğünden inen ışık, Uygur harfli metindeki ilk karşılaşmayı çağrıştırır.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "sefer-rehber-ve-soyun-duzenlenmesi",
+        "title": "Çadırda görünen rehber"
+      },
+      {
+        "id": "yay-ve-ok",
+        "title": "Rüyadan paylaşıma",
+        "scene": {
+          "file": "img/destan-7-5/oguz-kagan-yay-v2.jpg",
+          "caption": "Yay ve oklar, destanın sonundaki görevlendirme ve paylaşımın temsili nesneleridir.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "anlati-ve-karakterler",
+        "title": "İki Oğuz anlatısı, iki okuma"
+      },
+      {
+        "id": "miras",
+        "title": "Destandan günümüze"
+      },
+      {
+        "id": "ek-okuma-6",
+        "title": "Adlar ve yaşanan mekân"
+      }
+    ],
+    "words": 1029,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/oguz-kagan.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "ergenekon",
+    "slug": "ergenekon",
+    "title": "Ergenekon Destanı",
+    "category": "Türeyiş destanı",
+    "tradition": "Türk-Moğol yazılı aktarımı",
+    "aliases": [
+      "Ergene Kon",
+      "Ergenekun",
+      "Azgınakon"
+    ],
+    "summary": "Sarp bir vadiye sığınan topluluk, demirli dağda bir geçit açarak yeniden yola çıkar.",
+    "image": "img/destan-7-5/ergenekon.jpg",
+    "alt": "Ergenekon Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Kıyan ve Negüz",
+        "role": "Yazılı aktarımlarda aileleriyle vadiye sığınan kişiler."
+      },
+      {
+        "name": "Demirci",
+        "role": "Geçit açmak için topluluğa bir yol gösteren kişi."
+      },
+      {
+        "name": "Börte Çene",
+        "role": "Bazı yazılı aktarımlarda çıkış sonrası anlatılan önder."
+      }
+    ],
+    "mythIds": [
+      "ergenekon",
+      "bozkurt",
+      "dag-iyesi"
+    ],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Erhan Ayduran, Ergenekon Destanının Yeni Bulunan Doğu Türkistan Nüshası",
+        "url": "https://dergipark.org.tr/tr/pub/dilarastirmalari/article/1707220"
+      },
+      {
+        "title": "Ergenekon Türk Destanı mı, Moğol Destanı mı?",
+        "url": "https://dergipark.org.tr/tr/pub/vakanuvis/article/1408932"
+      },
+      {
+        "title": "Ali Yakıcı, İslamiyet Öncesi Türk Destanlarının Bilim ve Kültür Hayatına Etkisi Üzerine Bazı Düşünceler",
+        "url": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+      },
+      {
+        "title": "Türk Dil Kurumu yayını, Ergenekon metin örnekleri",
+        "url": "https://tdk.gov.tr/wp-content/uploads/2014/09/1997_04_10_Omer.pdf"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ergenekon-destani-nedir",
+        "title": "Ergenekon Destanı nedir?"
+      },
+      {
+        "id": "destanin-tarihsel-ve-kulturel-baglami",
+        "title": "Destanın tarihsel ve kültürel bağlamı"
+      },
+      {
+        "id": "destanin-ayrintili-anlatimi",
+        "title": "Destanın ayrıntılı anlatımı"
+      },
+      {
+        "id": "ana-karakterler-ve-onemli-olaylar",
+        "title": "Ana karakterler ve önemli olaylar"
+      },
+      {
+        "id": "ergenekon-dan-cikis",
+        "title": "Ergenekon’dan çıkış",
+        "scene": {
+          "file": "img/destan-7-5/ergenekon-gecit.jpg",
+          "caption": "Kayalık geçitten açık vadiye ulaşan topluluğun yorumu.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "demir-dagin-eritilmesi-motifi",
+        "title": "Demir dağın eritilmesi motifi",
+        "scene": {
+          "file": "img/destan-7-5/ergenekon-kor.jpg",
+          "caption": "Kor ocağı ve körükler, demirli dağ motifini çağrıştırır.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "bozkurt-motifi-ve-anlati-varyantlari",
+        "title": "Bozkurt motifi ve anlatı varyantları"
+      },
+      {
+        "id": "destanin-sembolik-anlamlari",
+        "title": "Destanın sembolik anlamları"
+      },
+      {
+        "id": "turk-kulturundeki-yeri",
+        "title": "Türk kültüründeki yeri"
+      },
+      {
+        "id": "anlatinin-kaynaklari",
+        "title": "Anlatının kaynakları"
+      },
+      {
+        "id": "siginma-ve-yasam",
+        "title": "Ergenekon’a sığınma ve vadide yaşam"
+      },
+      {
+        "id": "yazili-varyantlar",
+        "title": "Yazılı varyantları karşılaştırmak"
+      },
+      {
+        "id": "demircilik-ve-cikis",
+        "title": "Demircilik ve çıkış sahnesini okumak"
+      },
+      {
+        "id": "kurt-ve-kulturel-hafiza",
+        "title": "Bozkurt ve kültürel hafıza"
+      },
+      {
+        "id": "ilgili-icerikler",
+        "title": "İlgili içerikler"
+      },
+      {
+        "id": "eski-okuma-15",
+        "title": "Vadide yaşam ve çıkış"
+      }
+    ],
+    "words": 1234,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/ergenekon.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "bozkurt",
+    "slug": "bozkurt",
+    "title": "Bozkurt Destanı",
+    "category": "Türeyiş destanı",
+    "tradition": "Göktürk",
+    "aliases": [
+      "Börü",
+      "Aşina",
+      "Kurttan Türeyiş"
+    ],
+    "summary": "Çin tarih yazımında aktarılan farklı Göktürk köken rivayetlerinde bir dişi kurt ve soyun devamı.",
+    "image": "img/destan-7-5/bozkurt.jpg",
+    "alt": "Bozkurt Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Hayatta kalan çocuk",
+        "role": "Bazı rivayetlerde yok oluşun ardından soyun sürmesini mümkün kılan kişi."
+      },
+      {
+        "name": "Dişi kurt",
+        "role": "Koruma ve türeyiş işlevi üstlenen olağanüstü canlı."
+      },
+      {
+        "name": "Aşina",
+        "role": "Adı bazı aktarım biçimlerinde soy ve yönetici kökeniyle ilişkilendirilen kol."
+      }
+    ],
+    "mythIds": [
+      "bozkurt",
+      "yer-su",
+      "tureyis"
+    ],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Hayrettin İhsan Erkoç, Türk Mitlerindeki Motifler (VI–VIII. Yüzyıllar)",
+        "url": "https://dergipark.org.tr/tr/pub/jots/article/291765"
+      },
+      {
+        "title": "Uygur Harfli Oğuz Kağan Destanı ile Orhon Kağanlık Yazıtlarındaki Bozkır Kültürüne Ait Unsurlar",
+        "url": "https://dergipark.org.tr/en/pub/millifolklor/article/628817"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "ilk-sahne",
+        "title": "Yenilgiden sonra kıyı",
+        "scene": {
+          "file": "img/destan-7-5/bozkurt-kiyi.jpg",
+          "caption": "Kıyıda görünen dişi kurt, hayatta kalma motifinin temsili yorumu.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "magara",
+        "title": "Dağ, mağara ve ayrı bir başlangıç",
+        "scene": {
+          "file": "img/destan-7-5/bozkurt-magara.jpg",
+          "caption": "Mağara ağzındaki kurt, belirli bir tarihi yer ileri sürmeden sığınma motifini gösterir.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "varyantlar",
+        "title": "Oğullar, kardeşler ve değişen soy"
+      },
+      {
+        "id": "kurtlar",
+        "title": "Kurt aynı, anlatıdaki görev farklı"
+      },
+      {
+        "id": "miras",
+        "title": "Bir köken anlatısının kendine ait soruları"
+      },
+      {
+        "id": "ek-okuma-5",
+        "title": "Rivayeti koruyan kayıt"
+      }
+    ],
+    "words": 1002,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/bozkurt.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "tureyis",
+    "slug": "tureyis",
+    "title": "Türeyiş Destanı",
+    "category": "Türeyiş destanı",
+    "tradition": "Uygur",
+    "aliases": [
+      "Uygur Türeyiş Anlatısı",
+      "Bögü Tegin"
+    ],
+    "summary": "İki ağacın arasına inen ışık ve bulunan beş çocuk, Uygur hükümdarlığının kökenine bağlanır.",
+    "image": "img/destan-7-5/tureyis.jpg",
+    "alt": "Türeyiş Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Bögü Tegin",
+        "role": "Bulunan beş çocuğun arasından hükümdarlığa seçilen kişi."
+      },
+      {
+        "name": "Beş çocuk",
+        "role": "Olağanüstü olaydan sonra çadırlarda görülen kardeşler."
+      },
+      {
+        "name": "Yöre halkı",
+        "role": "Işığı gözlemler, çocukları büyütür ve seçime anlam kazandırır."
+      }
+    ],
+    "mythIds": [
+      "tureyis",
+      "hayat-agaci",
+      "oguz-isik"
+    ],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Kültür Araştırmaları Dergisi, Türk destanlarında ağaç motifi",
+        "url": "https://dergipark.org.tr/tr/download/article-file/3847784"
+      },
+      {
+        "title": "DergiPark makalesi",
+        "url": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "agaclar",
+        "title": "İki ırmağın arasında",
+        "scene": {
+          "file": "img/destan-7-5/tureyis-isik.jpg",
+          "caption": "Işık iki ağaç arasındaki açıklığa iner. Görsel belirli bir tarihî mekânı göstermez.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "bes-cadir",
+        "title": "Bir ışık, beş çocuk",
+        "scene": {
+          "file": "img/destan-7-5/tureyis-cadir-v2.jpg",
+          "caption": "Ağaçların yakınındaki çadır açıklıkları, beş çocuğun bulunmasına ilişkin sahneyi çağrıştırır.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "han-secimi",
+        "title": "Bögü nereye yerleştirilir?"
+      },
+      {
+        "id": "varyantlar",
+        "title": "Türeyiş ve Göç yan yana"
+      },
+      {
+        "id": "miras",
+        "title": "Işık ve ağaç nasıl okunur?"
+      },
+      {
+        "id": "ek-okuma-5",
+        "title": "Tanıktan hükümdarlığa"
+      }
+    ],
+    "words": 1006,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/tureyis.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "goc",
+    "slug": "goc",
+    "title": "Göç Destanı",
+    "category": "Mitolojik destan",
+    "tradition": "Uygur",
+    "aliases": [
+      "Uygur Göç Destanı",
+      "Kutluğ Dağ",
+      "Kutluğdağ"
+    ],
+    "summary": "Yurdun kutuyla ilişkilendirilen kaya ülkeden götürülür ve Uygurlar yeni bir yer arar.",
+    "image": "img/destan-7-5/goc.jpg",
+    "alt": "Göç Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Yü-lun Tigin",
+        "role": "Bilinen bir aktarımda evlilik ve kaya talebi çevresindeki hükümdar."
+      },
+      {
+        "name": "Çin prensesi",
+        "role": "Evlilik anlaşmasının kişilerinden biri."
+      },
+      {
+        "name": "Uygur topluluğu",
+        "role": "Kayanın kaybından sonra yerleşim düzeni değişen insanlar."
+      }
+    ],
+    "mythIds": [
+      "tureyis",
+      "yer-su",
+      "dag-iyesi"
+    ],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Kültür Araştırmaları Dergisi, Türk destanlarında ağaç motifi",
+        "url": "https://dergipark.org.tr/tr/download/article-file/3847784"
+      },
+      {
+        "title": "DergiPark makalesi",
+        "url": "https://dergipark.org.tr/tr/pub/sutad/article/276968"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "kaya",
+        "title": "Yerinden oynatılan taş",
+        "scene": {
+          "file": "img/destan-7-5/goc-kaya.jpg",
+          "caption": "Dağ eteğindeki tek kütle, yurdun bereketine bağlanan Kutluğ Dağ motifini temsil eder.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "parcalanma",
+        "title": "Kayanın götürülmesi"
+      },
+      {
+        "id": "yola-cikis",
+        "title": "Göç buyruğu",
+        "scene": {
+          "file": "img/destan-7-5/goc-ses.jpg",
+          "caption": "Vadiden ayrılan arabalar, yurdun terk edilmesini anlatan temsili sahne.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "tarih-ve-anlati",
+        "title": "Belgeler neyi gösterebilir?"
+      },
+      {
+        "id": "yurt",
+        "title": "Yurdun simgesi"
+      },
+      {
+        "id": "ek-okuma-5",
+        "title": "Karar ile felaket arasında"
+      },
+      {
+        "id": "ek-okuma-6",
+        "title": "Yan yana iki yurt hikâyesi"
+      }
+    ],
+    "words": 1009,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/goc.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "manas",
+    "slug": "manas",
+    "title": "Manas Destanı",
+    "category": "Destan geleneği",
+    "tradition": "Kırgız",
+    "aliases": [
+      "Manas üçlemesi",
+      "Semetey",
+      "Seytek"
+    ],
+    "summary": "Manas’ın çevresinde başlayan birlik anlatısı, oğlu Semetey ve torunu Seytek’le devam eder.",
+    "image": "img/destan-7-5/manas.jpg",
+    "alt": "Manas Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Manas",
+        "role": "Dağınık toplulukları bir araya getiren kahraman.",
+        "portrait": {
+          "file": "img/destan-7-5/portre-manas.jpg",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "name": "Kanıkey",
+        "role": "Manas’ın eşi ve Semetey’in annesi, anlatının kuşaklar arası bağını taşır."
+      },
+      {
+        "name": "Semetey",
+        "role": "Sonraki kolun kahramanı ve Manas’ın oğlu."
+      },
+      {
+        "name": "Seytek",
+        "role": "Anlatının üçüncü kolunda önceki kuşaklarla hesaplaşan torun."
+      },
+      {
+        "name": "Koşoy",
+        "role": "Kökötöy’ün aşı gibi sahnelerde tecrübe ve yiğitliğiyle öne çıkan yaşlı kahraman."
+      }
+    ],
+    "mythIds": [
+      "tulpar",
+      "kut"
+    ],
+    "source": [
+      {
+        "title": "UNESCO, Kyrgyz epic trilogy: Manas, Semetey, Seytek",
+        "url": "https://ich.unesco.org/en/RL/kyrgyz-epic-trilogy-manas-semetey-seytek-00876"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Manas Destanı",
+        "url": "https://islamansiklopedisi.org.tr/manas-destani"
+      },
+      {
+        "title": "UNESCO, Art of Akyns, Kyrgyz epic tellers",
+        "url": "https://ich.unesco.org/en/RL/fado-00065"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "birlik",
+        "title": "Bir kişinin çevresinde kurulan birlik"
+      },
+      {
+        "id": "as",
+        "title": "Kökötöy’ün aşı",
+        "scene": {
+          "file": "img/destan-7-5/manas-kosoy.jpg",
+          "caption": "Dağlık vadideki çadırlar ve güreşçiler, büyük anma toplantısındaki karşılaşmaları temsil eder.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "kusaklar",
+        "title": "Kanıkey, Semetey ve Seytek",
+        "scene": {
+          "file": "img/destan-7-5/manas-semetey.jpg",
+          "caption": "Irmak kıyısında yola çıkan anne ve çocuk, anlatının sonraki kuşağa geçişinin yorumu.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "yol",
+        "title": "Atlar, konaklar ve ilişki ağları"
+      },
+      {
+        "id": "icra",
+        "title": "Manasçı ile yaşayan anlatı"
+      },
+      {
+        "id": "miras",
+        "title": "Bellek, tarih ve miras"
+      },
+      {
+        "id": "ek-okuma-6",
+        "title": "Okurken üç ayrı ölçek"
+      }
+    ],
+    "words": 1048,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/manas.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "dede-korkut",
+    "slug": "dede-korkut",
+    "title": "Dede Korkut Anlatıları",
+    "category": "Destan geleneği",
+    "tradition": "Oğuz",
+    "aliases": [
+      "Dedem Korkut",
+      "Korkut Ata",
+      "Dede Qorqud"
+    ],
+    "summary": "Oğuz boylarının aile, ad alma, sadakat ve tehlike karşısındaki kararlarını anlatan boylar.",
+    "image": "img/destan-7-5/dede-korkut.jpg",
+    "alt": "Dede Korkut Anlatıları için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Dede Korkut",
+        "role": "Ad verme, öğüt ve anlatıyı tamamlama sahnelerindeki bilge ozan.",
+        "portrait": {
+          "file": "img/destan-7-5/portre-dede.jpg",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "name": "Boğaç Han",
+        "role": "Gücünü kanıtladıktan sonra aile içindeki bir sınamayla karşılaşan genç."
+      },
+      {
+        "name": "Bamsı Beyrek ve Banı Çiçek",
+        "role": "Yiğitlik, tanınma ve bekleme çevresinde bir araya gelen destan kişileri."
+      },
+      {
+        "name": "Basat",
+        "role": "Tepegöz tehlikesi karşısında Oğuz topluluğunun yardımına gelen alp."
+      }
+    ],
+    "mythIds": [
+      "tepegoz",
+      "yer-su",
+      "bozok-ucok"
+    ],
+    "source": [
+      {
+        "title": "UNESCO, Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut",
+        "url": "https://ich.unesco.org/en/RL/heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture-folk-tales-and-music-01399"
+      },
+      {
+        "title": "Türkiye ulusal somut olmayan kültürel miras envanteri, Dede Korkut Kültürü",
+        "url": "https://ich.unesco.org/doc/src/36624.pdf?v=1498470888"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Dede Korkut",
+        "url": "https://islamansiklopedisi.org.tr/dede-korkut"
+      },
+      {
+        "title": "Dede Korkut Anlatılarında Soy Bozulması Motifi: Oğuz Tepegözü Örneği",
+        "url": "https://dergipark.org.tr/en/pub/firatsbed/article/1571984"
+      },
+      {
+        "title": "Dede Korkut Kitabı’nın Yeni Nüshası ve Üzerindeki Yayınlar",
+        "url": "https://dergipark.org.tr/tr/pub/millifolklor/article/626390"
+      },
+      {
+        "title": "UNESCO Somut Olmayan Kültürel Miras",
+        "url": "https://ich.unesco.org/en/RL/01399"
+      },
+      {
+        "title": "Kültür ve Turizm Bakanlığı, Dede Korkut kültürü ulusal envanter formu",
+        "url": "https://ich.unesco.org/doc/src/36624.pdf"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "sofra",
+        "title": "Her boy başka bir sorunla açılır"
+      },
+      {
+        "id": "ad",
+        "title": "Adın ağırlığı",
+        "scene": {
+          "file": "img/destan-7-5/dede-korkut-ad.jpg",
+          "caption": "Yaşlı ozanın genç ve ailesine yöneldiği çağdaş yorum, ad verme sahnesini temsil eder.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "beyrek",
+        "title": "Beyrek ile Banı Çiçek",
+        "scene": {
+          "file": "img/destan-7-5/dede-korkut-banucicek.jpg",
+          "caption": "Açık düzlükte iki atlı, Beyrek ile Banı Çiçek arasındaki karşılıklı sınamaları çağrıştırır.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "basat",
+        "title": "Oğuz’un içinden çıkan tehlike"
+      },
+      {
+        "id": "yazmalar",
+        "title": "Nüshalar ve yaşayan miras"
+      },
+      {
+        "id": "ek-okuma-5",
+        "title": "Koleksiyonda okumak"
+      },
+      {
+        "id": "ek-okuma-6",
+        "title": "Şölen, söz ve tanıma"
+      }
+    ],
+    "words": 1024,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/dede-korkut.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "koroglu",
+    "slug": "koroglu",
+    "title": "Köroğlu Destan Geleneği",
+    "category": "Destanlaşmış halk anlatısı",
+    "tradition": "Anadolu ve Türk dünyası",
+    "aliases": [
+      "Köroğlu",
+      "Ruşen Ali",
+      "Kör Oğlu",
+      "Göroğlu",
+      "Goroğlu"
+    ],
+    "summary": "Haksızlık, saz, at ve yoldaşlıkla örülen çok kollu hikâye geleneği.",
+    "image": "img/destan-7-5/koroglu.jpg",
+    "alt": "Köroğlu Destan Geleneği için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Köroğlu",
+        "role": "Anadolu kollarında Ruşen Ali adıyla ve hem saz hem mücadeleyle anılan kişi.",
+        "portrait": {
+          "file": "img/destan-7-5/portre-koroglu.jpg",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "name": "Kör Yusuf",
+        "role": "Yaygın Anadolu anlatısında at bilgisini oğluna taşıyan baba."
+      },
+      {
+        "name": "Kırat",
+        "role": "Bazı kolların adı ve köken ayrıntıları değişen olağanüstü atı."
+      },
+      {
+        "name": "Ayvaz",
+        "role": "Farklı kolların Köroğlu’yla bağı değişebilen genç yol arkadaşı."
+      },
+      {
+        "name": "Bolu Beyi",
+        "role": "Anadolu kollarında ilk haksızlığın bağlandığı otorite."
+      }
+    ],
+    "mythIds": [
+      "tulpar"
+    ],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Köroğlu",
+        "url": "https://islamansiklopedisi.org.tr/koroglu"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Ayvaz’ın Kaçırılışı ve Avazhan Varyantları Arasındaki Benzerlikler ve Farklılıklar",
+        "url": "https://dergipark.org.tr/en/download/article-file/3932288"
+      },
+      {
+        "title": "UNESCO, Epic art of Gorogly",
+        "url": "https://ich.unesco.org/en/RL/epic-art-of-gorogly-01028"
+      },
+      {
+        "title": "Köroğlu’nun Doğuşu Varyantlarında Köroğlu ve Kırat’ın Ortaya Çıkışı",
+        "url": "https://dergipark.org.tr/tr/pub/ataunisosbd/article/398081"
+      },
+      {
+        "title": "Halk Hikâyelerinden Cem Ritüellerine Bir Şiirin Yeniden Bağlamlandırılması Örneği: Kırat Semahı",
+        "url": "https://dergipark.org.tr/en/pub/millifolklor/article/596691"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "at",
+        "title": "Atın değerini kim görüyor?",
+        "scene": {
+          "file": "img/destan-7-5/koroglu-kirat.jpg",
+          "caption": "Ahırın açıklığındaki ışık, Kırat’ın yetiştirilmesi çevresindeki anlatıyı temsil eder.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "yol",
+        "title": "Ruşen Ali’nin adı ve sazı"
+      },
+      {
+        "id": "camlibel",
+        "title": "Çamlıbel ve yoldaşlar",
+        "scene": {
+          "file": "img/destan-7-5/koroglu-camlibel.jpg",
+          "caption": "Çamlıbel’i çağrıştıran sığınak çevresinde yol arkadaşları ve saz.",
+          "credit": {
+            "name": "OpenAI ImageGen, Türk Mirası 7.5",
+            "license": "OpenAI çıktı koşulları",
+            "url": "https://openai.com/policies/row-terms-of-use/#content"
+          }
+        }
+      },
+      {
+        "id": "belgeler",
+        "title": "Destan kişisi ile arşiv kaydı"
+      },
+      {
+        "id": "kollar",
+        "title": "Köroğlu, Göroğlu ve farklı icralar"
+      },
+      {
+        "id": "miras",
+        "title": "Bir hikâyenin sürme biçimi"
+      },
+      {
+        "id": "ek-okuma-6",
+        "title": "Sözün at üstündeki işlevi"
+      }
+    ],
+    "words": 1005,
+    "priority": true,
+    "supplementary": false,
+    "url": "destanlar/koroglu.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "alp-er-tunga",
+    "slug": "alp-er-tunga",
+    "title": "Alp Er Tunga Anlatıları",
+    "category": "Tarihî destan parçaları",
+    "tradition": "Eski Türk ve Karahanlı yazılı aktarımı",
+    "aliases": [
+      "Alp Er Tonga",
+      "Alp Er Tunga sagusu",
+      "Efrâsiyâb"
+    ],
+    "summary": "Bir hükümdarın ardından söylenen ağıt ve farklı yazılı geleneklerde yaşayan kahraman adı.",
+    "image": "img/destan-7-5/alp-er-tunga.jpg",
+    "alt": "Alp Er Tunga Anlatıları için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Alp Er Tunga",
+        "role": "Dîvânu Lugâti’t-Türk’te ölümünün ardından yas tutulan kahraman."
+      },
+      {
+        "name": "Yas tutan topluluk",
+        "role": "Kayıp karşısındaki duyguyu taşıyan ses."
+      },
+      {
+        "name": "Efrâsiyâb",
+        "role": "Bazı kaynakların Tunga ile ilişkilendirdiği, İran anlatı geleneğinin ayrı kahramanı."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Yazılı Kaynaklara Göre İskit/Saka Kahramanlık Destanları",
+        "url": "https://dergipark.org.tr/en/pub/millifolklor/article/1661456"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "agit",
+        "title": "Bize ulaşan ilk sahne"
+      },
+      {
+        "id": "ad",
+        "title": "Tunga ile Efrâsiyâb"
+      },
+      {
+        "id": "miras",
+        "title": "Eksik parça, kalıcı ad"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Ağıt ile olay örgüsü arasındaki fark"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Ağıt dilinin taşıdığı soru"
+      }
+    ],
+    "words": 620,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/alp-er-tunga.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "su",
+    "slug": "su",
+    "title": "Şu Destanı",
+    "category": "Tarihî destan parçaları",
+    "tradition": "Eski Türk ve Karahanlı yazılı aktarımı",
+    "aliases": [
+      "Şu",
+      "Şu Hakan",
+      "Şu Kağan"
+    ],
+    "summary": "Kâşgarlı Mahmud’un aktardığı rivayette hükümdar Şu ve İskender’in yaklaşması.",
+    "image": "img/destan-7-5/su.jpg",
+    "alt": "Şu Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Şu",
+        "role": "İskender’in yaklaştığı sırada ülkenin hareketini düzenleyen hükümdar."
+      },
+      {
+        "name": "İskender",
+        "role": "Dışarıdan yaklaşan güç ve anlatıyı başlatan kişi."
+      },
+      {
+        "name": "Ülke halkı",
+        "role": "Geri çekilme ve yetkinin değişen görünüşünden etkilenen topluluk."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      },
+      {
+        "title": "Yazılı Kaynaklara Göre İskit/Saka Kahramanlık Destanları",
+        "url": "https://dergipark.org.tr/en/pub/millifolklor/article/1661456"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "haber",
+        "title": "Yaklaşan ordunun haberi"
+      },
+      {
+        "id": "hareket",
+        "title": "Geri çekilmenin anlamı"
+      },
+      {
+        "id": "sonraki-okuma",
+        "title": "Yer ve topluluk adları"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Sözlükteki hikâyenin izleği"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Coğrafyayı okumak"
+      }
+    ],
+    "words": 620,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/su.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "battal-gazi",
+    "slug": "battal-gazi",
+    "title": "Battal Gazi Destanı",
+    "category": "Dinî kahramanlık anlatısı",
+    "tradition": "Anadolu gazavat geleneği",
+    "aliases": [
+      "Battalnâme",
+      "Seyyid Battal Gazi",
+      "Cafer"
+    ],
+    "summary": "Sınır mücadelelerinin gazilik, velâyet ve yardım motifleriyle genişleyen destanî anlatımı.",
+    "image": "img/destan-7-5/battal-gazi.jpg",
+    "alt": "Battal Gazi Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Battal Gazi",
+        "role": "Destan anlatılarında cesaret ve dinî meşruiyeti birleştiren kahraman."
+      },
+      {
+        "name": "Sınırdaki topluluklar",
+        "role": "Geçişlerin, ittifakların ve çatışmaların yaşandığı edebî çevre."
+      },
+      {
+        "name": "Bizans yöneticileri",
+        "role": "Çeşitli kolların sınır ilişkisini görünür kılan karşıt veya muhatap kişiler."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Battalnâme",
+        "url": "https://islamansiklopedisi.org.tr/battalname"
+      },
+      {
+        "title": "Oğuzların Dinî Kahramanlık Destanlarının Konu Yapısı ve Kahramanlarının Bazı Ortak Özellikleri",
+        "url": "https://dergipark.org.tr/tr/pub/avrasyadosyasi/article/1709522"
+      },
+      {
+        "title": "Maaday Kara ve Battal Gazi Destanları Üzerine Karşılaştırmalı Bir Okuma",
+        "url": "https://dergipark.org.tr/en/pub/ataunitaed/article/323779"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "sinir",
+        "title": "Sınırdaki kahraman"
+      },
+      {
+        "id": "olaganustu",
+        "title": "Yardım ve gazilik"
+      },
+      {
+        "id": "aktarim",
+        "title": "Yazılı eser ve anlatı dolaşımı"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Bir kahramanın değişen okurları"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Türün ayrımı"
+      }
+    ],
+    "words": 616,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/battal-gazi.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "danismend-gazi",
+    "slug": "danismend-gazi",
+    "title": "Danişmend Gazi Destanı",
+    "category": "Dinî kahramanlık anlatısı",
+    "tradition": "Anadolu gazavat geleneği",
+    "aliases": [
+      "Dânişmendnâme",
+      "Melik Danişmend"
+    ],
+    "summary": "İç Anadolu’nun yurt tutulması çevresinde Danişmend Gazi’ye bağlanan fetih menkıbeleri.",
+    "image": "img/destan-7-5/danismend-gazi.jpg",
+    "alt": "Danişmend Gazi Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Danişmend Gazi",
+        "role": "Adı çevresinde fetih ve yerleşme menkıbeleri toplanan kahraman."
+      },
+      {
+        "name": "Artuhî",
+        "role": "Çeşitli sahnelerde kahramana eşlik eden yardımcı kişi."
+      },
+      {
+        "name": "İbn Alâ",
+        "role": "Derleme ve ilk yazıyla ilişkilendirilen isim."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Dânişmendnâme",
+        "url": "https://islamansiklopedisi.org.tr/danismendname"
+      },
+      {
+        "title": "Oğuzların Dinî Kahramanlık Destanlarının Konu Yapısı ve Kahramanlarının Bazı Ortak Özellikleri",
+        "url": "https://dergipark.org.tr/tr/pub/avrasyadosyasi/article/1709522"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "metin",
+        "title": "Bir derleme hangi geçmişi anlatır?"
+      },
+      {
+        "id": "yurt",
+        "title": "Kaleler, yoldaşlar ve yeni düzen"
+      },
+      {
+        "id": "karsilastirma",
+        "title": "Battal’dan sonraki, Saltuk’tan önceki"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Derleyen, yeniden yazan ve okuyan"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Şehir adlarının görevi"
+      }
+    ],
+    "words": 612,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/danismend-gazi.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "saltukname",
+    "slug": "saltukname",
+    "title": "Saltuknâme",
+    "category": "Dinî kahramanlık anlatısı",
+    "tradition": "Anadolu ve Rumeli",
+    "aliases": [
+      "Sarı Saltuk Menkıbeleri",
+      "Saltukname"
+    ],
+    "summary": "Sarı Saltuk’un farklı ülkelerdeki yolculuklarını ve gazilik menkıbelerini bir araya getiren eser.",
+    "image": "img/destan-7-5/saltukname.jpg",
+    "alt": "Saltuknâme için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Sarı Saltuk",
+        "role": "Uzak coğrafyalarda dolaşan menkıbe kahramanı."
+      },
+      {
+        "name": "Ebülhayr Rûmî",
+        "role": "Cem Sultan’ın isteği üzerine anlatıları derleyen yazar."
+      },
+      {
+        "name": "Karşılaşılan topluluklar",
+        "role": "Misafirlik, mücadele ve dönüşüm sahnelerinin farklı kişileridir."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Saltuknâme",
+        "url": "https://islamansiklopedisi.org.tr/saltukname"
+      },
+      {
+        "title": "Oğuzların Dinî Kahramanlık Destanlarının Konu Yapısı ve Kahramanlarının Bazı Ortak Özellikleri",
+        "url": "https://dergipark.org.tr/tr/pub/avrasyadosyasi/article/1709522"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "yollar",
+        "title": "Bir kahramanın dolaştığı dünya"
+      },
+      {
+        "id": "karsilasma",
+        "title": "Rumeli ve menkıbe coğrafyası"
+      },
+      {
+        "id": "kultur",
+        "title": "Bir derlemenin mirası"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Yerel hafızanın payı"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Kahramanın ulaştığı yerler"
+      }
+    ],
+    "words": 612,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/saltukname.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "satuk-bugra-han",
+    "slug": "satuk-bugra-han",
+    "title": "Satuk Buğra Han Anlatıları",
+    "category": "Dinî kahramanlık anlatısı",
+    "tradition": "Karahanlı",
+    "aliases": [
+      "Tezkire-i Satuk Buğra Han",
+      "Abdülkerim Satuk Buğra Han"
+    ],
+    "summary": "Karahanlı hükümdarının İslâmiyet’i kabulü çevresinde oluşan tezkire ve menkıbeler.",
+    "image": "img/destan-7-5/satuk-bugra-han.jpg",
+    "alt": "Satuk Buğra Han Anlatıları için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Satuk Buğra Han",
+        "role": "Karahanlı hükümdarı, tezkire geleneğinin merkezindeki kişi."
+      },
+      {
+        "name": "Ebû Nasr",
+        "role": "Bazı yazılı aktarımlarda Artuç çevresinde Satuk’la karşılaşan kişi."
+      },
+      {
+        "name": "Kadır Han",
+        "role": "İktidar mücadelesi bağlamındaki aile üyesi."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "TDV İslâm Ansiklopedisi, Satuk Buğra Han",
+        "url": "https://islamansiklopedisi.org.tr/satuk-bugra-han"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Destan",
+        "url": "https://islamansiklopedisi.org.tr/destan"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "artuc",
+        "title": "Karşılaşma ve dönüşüm"
+      },
+      {
+        "id": "iktidar",
+        "title": "Aile içinde değişen ilişkiler"
+      },
+      {
+        "id": "aktarim",
+        "title": "Tezkire neyi saklar?"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Hükümdar ve dinî hatıra"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Unvanın taşıdığı anlam"
+      }
+    ],
+    "words": 610,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/satuk-bugra-han.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "edige",
+    "slug": "edige",
+    "title": "Edige Destanı",
+    "category": "Tarihî destan",
+    "tradition": "Nogay, Tatar ve Başkurt",
+    "aliases": [
+      "Edigey",
+      "İdegey",
+      "Edigü"
+    ],
+    "summary": "Altın Orda’nın siyasal çatışmaları, vatan ve kuşaklar arası sorumluluk anlatısına dönüşür.",
+    "image": "img/destan-7-5/edige.jpg",
+    "alt": "Edige Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Edige",
+        "role": "Altın Orda’yla ilişkili tarihî kişi ve farklı sözlü anlatıların kahramanı."
+      },
+      {
+        "name": "Toktamış",
+        "role": "Hem siyasal tarih hem destanda karşılaşılan han."
+      },
+      {
+        "name": "Timur",
+        "role": "Bazı varyantlarda çatışmanın diğer büyük tarihi kişisi."
+      },
+      {
+        "name": "Edige’nin oğlu",
+        "role": "Kahramandan sonraki topluluk sorumluluğunun yöneldiği kişilerden."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "Edigey Destanında Vatan Teması, Tatar ve Başkurt Varyantları",
+        "url": "https://dergipark.org.tr/tr/pub/karadearas/article/1079731"
+      },
+      {
+        "title": "Türk Destanlarında Hapsedilme Motifi",
+        "url": "https://dergipark.org.tr/en/pub/tubar/article/177109"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "han",
+        "title": "Bir hanın çevresinden ortaya çıkan çatışma"
+      },
+      {
+        "id": "nehirler",
+        "title": "İdil, Yayık ve yurdu koruma düşüncesi"
+      },
+      {
+        "id": "varyant",
+        "title": "Birlikte okunan varyantlar"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Kahramanın mirası ve karşıt adlar"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Anlatılan ad ile yer"
+      }
+    ],
+    "words": 614,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/edige.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "alpamis",
+    "slug": "alpamis",
+    "title": "Alpamış Destanı",
+    "category": "Kahramanlık destanı",
+    "tradition": "Özbek ve Orta Asya",
+    "aliases": [
+      "Alpamıs",
+      "Alpamış Batır",
+      "Alpomish"
+    ],
+    "summary": "Nişan, uzun ayrılık, esaret ve yeniden tanınma çevresinde yayılan bir kahramanlık anlatısı.",
+    "image": "img/destan-7-5/alpamis.jpg",
+    "alt": "Alpamış Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Alpamış",
+        "role": "Nişan, esaret ve dönüş sahnelerini birbirine bağlayan kahraman."
+      },
+      {
+        "name": "Barçın",
+        "role": "Evlilik kararında sınavları ve bekleyişi önemli olan kişi."
+      },
+      {
+        "name": "Bayçibar",
+        "role": "Hareket ve kurtuluş sahneleriyle bağlanan at."
+      },
+      {
+        "name": "Ultan",
+        "role": "Bazı varyantlarda kahramanın yokluğu sırasında güç kazanan rakip."
+      }
+    ],
+    "mythIds": [
+      "tulpar"
+    ],
+    "source": [
+      {
+        "title": "Alpamıs Destanının Kaynaklarda Masal Olarak Adlandırılan Varyantları",
+        "url": "https://dergipark.org.tr/tr/download/article-file/367626"
+      },
+      {
+        "title": "Alpamış Batır ve Er Targın Destanlarında Kahraman",
+        "url": "https://dergipark.org.tr/en/download/article-file/32723"
+      },
+      {
+        "title": "Türk Destanlarında Hapsedilme Motifi",
+        "url": "https://dergipark.org.tr/en/pub/tubar/article/177109"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "nisan",
+        "title": "Birliktelik önceden kesinleşmiş görünür"
+      },
+      {
+        "id": "esaret",
+        "title": "Uzaklık ve esaret"
+      },
+      {
+        "id": "donus",
+        "title": "Kimin geri döndüğünü bilmek"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Bekleyişi kimin anlattığı"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Eşya ve tanınma"
+      }
+    ],
+    "words": 611,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/alpamis.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "koblandi-batir",
+    "slug": "koblandi-batir",
+    "title": "Kobılandı Batır Destanı",
+    "category": "Kahramanlık destanı",
+    "tradition": "Kazak",
+    "aliases": [
+      "Koblandı Batır",
+      "Qobılandı Batır",
+      "Koblandy"
+    ],
+    "summary": "Kazak destan geleneğinde Kobılandı, Kurtka ve yetiştirilen olağanüstü at.",
+    "image": "img/destan-7-5/koblandi-batir.jpg",
+    "alt": "Kobılandı Batır Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Kobılandı",
+        "role": "Sınavları ve yurdunu koruma göreviyle anılan batır."
+      },
+      {
+        "name": "Kurtka",
+        "role": "Eşinin yol ve mücadele hazırlığında at yetiştiren kişi."
+      },
+      {
+        "name": "Tayburıl",
+        "role": "Hızı ve dayanıklılığı anlatılan yardımcı at."
+      }
+    ],
+    "mythIds": [
+      "tulpar",
+      "akbuzat"
+    ],
+    "source": [
+      {
+        "title": "Kobılandı Batır Yedi Ciltlik, Millî Folklor kitap incelemesi",
+        "url": "https://dergipark.org.tr/tr/pub/millifolklor/article/1608716"
+      },
+      {
+        "title": "Alpamış Batır ve Er Targın Destanlarında Kahraman",
+        "url": "https://dergipark.org.tr/en/download/article-file/32723"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "dogum",
+        "title": "Beklenen çocuğun gelişi"
+      },
+      {
+        "id": "tayburil",
+        "title": "Kurtka ve at yetiştirme bilgisi"
+      },
+      {
+        "id": "varyant",
+        "title": "Basılı ciltler ile sözlü bellek"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Bir atı beklerken"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Bir Kazak destanının yayına hazırlanması"
+      }
+    ],
+    "words": 605,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/koblandi-batir.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "maaday-kara",
+    "slug": "maaday-kara",
+    "title": "Maaday Kara Destanı",
+    "category": "Mitolojik kahramanlık destanı",
+    "tradition": "Altay",
+    "aliases": [
+      "Maaday-Kara",
+      "Kögüdey Mergen"
+    ],
+    "summary": "Maaday Kara’nın ülkesinin uğradığı felaket ve oğlu Kögüdey Mergen’in kurtarma yolculuğu.",
+    "image": "img/destan-7-5/maaday-kara.jpg",
+    "alt": "Maaday Kara Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Maaday Kara",
+        "role": "Felaketin yaşandığı yurdun başında duran yaşlı kahraman."
+      },
+      {
+        "name": "Kögüdey Mergen",
+        "role": "Anlatının giderek odağına yerleşen genç kurtarıcı."
+      },
+      {
+        "name": "Kara Kula",
+        "role": "Metinde saldırı ve esaretle ilişkilendirilen karşıt güç."
+      },
+      {
+        "name": "Erlik",
+        "role": "Alt dünya çevresindeki sahnelerde adı geçen figür."
+      }
+    ],
+    "mythIds": [
+      "erlik",
+      "dag-iyesi",
+      "orman-iyesi"
+    ],
+    "source": [
+      {
+        "title": "Gülten İldeş, Axel Olrik’in Epik Yasaları Bağlamında Maaday-Kara Destanı",
+        "url": "https://dergipark.org.tr/en/pub/folklor/article/1983349"
+      },
+      {
+        "title": "Maaday Kara ve Battal Gazi Destanları Üzerine Karşılaştırmalı Bir Okuma",
+        "url": "https://dergipark.org.tr/en/pub/ataunitaed/article/323779"
+      },
+      {
+        "title": "Türk Destanlarında Hapsedilme Motifi",
+        "url": "https://dergipark.org.tr/en/pub/tubar/article/177109"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "baba",
+        "title": "Başlıktaki kahramandan oğula"
+      },
+      {
+        "id": "katlar",
+        "title": "Engellerin değiştiği yolculuk"
+      },
+      {
+        "id": "kayit",
+        "title": "Bir kayçıdan yazılı okura"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Eşiği geçen kişinin yardıma ihtiyacı"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Metindeki dünyalar"
+      }
+    ],
+    "words": 606,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/maaday-kara.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "ural-batir",
+    "slug": "ural-batir",
+    "title": "Ural Batır Destanı",
+    "category": "Mitolojik kahramanlık destanı",
+    "tradition": "Başkurt",
+    "aliases": [
+      "Ural-Batır",
+      "Ural Batyr",
+      "Dirilik suyu"
+    ],
+    "summary": "Ural ile Şülgen’in ayrılan yolları ve dirilik suyunun doğaya bağışlanması.",
+    "image": "img/destan-7-5/ural-batir.jpg",
+    "alt": "Ural Batır Destanı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Ural",
+        "role": "Yaşamı koruma ve ölüme karşı arayışla ilişkilendirilen kahraman."
+      },
+      {
+        "name": "Şülgen",
+        "role": "Ural’ın farklı kararlar alan kardeşi."
+      },
+      {
+        "name": "Humay",
+        "role": "Samrav’ın kızı, kuş biçimiyle de ilişkilendirilen figür."
+      },
+      {
+        "name": "Akbuzat",
+        "role": "Göksel at çevresindeki motifi taşıyan yardımcı."
+      }
+    ],
+    "mythIds": [
+      "ural-diriliksuyu",
+      "humay",
+      "akbuzat",
+      "asdaha"
+    ],
+    "source": [
+      {
+        "title": "Türk destanlarında hayat suyu, Ural Batır örneği",
+        "url": "https://dergipark.org.tr/tr/download/article-file/451261"
+      },
+      {
+        "title": "Başkurt Folklorunda Hayvanlara Tapınma, TDK Belleten",
+        "url": "https://dergipark.org.tr/en/pub/belleten/article/526099"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "kardesler",
+        "title": "Aynı çevreden iki farklı yol"
+      },
+      {
+        "id": "su",
+        "title": "Ölümsüz olma kararı"
+      },
+      {
+        "id": "miras",
+        "title": "Dağ, kuğu ve sözlü çevre"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Aynı aile, farklı kararlar"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Ölümün karşısında yaşamı seçmek"
+      }
+    ],
+    "words": 602,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/ural-batir.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "nurgun-botur",
+    "slug": "nurgun-botur",
+    "title": "Nurgun Botur Anlatısı",
+    "category": "Destan geleneği",
+    "tradition": "Yakut / Saha",
+    "aliases": [
+      "Nurgun Bootur",
+      "Culuruyar Nurgun Bootur",
+      "Olonho"
+    ],
+    "summary": "Saha olonhosunda orta dünyanın korunması ve alt dünyaya uzanan kurtarma hikâyesi.",
+    "image": "img/destan-7-5/nurgun-botur.jpg",
+    "alt": "Nurgun Botur Anlatısı için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Nurgun Botur",
+        "role": "Orta dünyadaki insanları koruyan bahadır."
+      },
+      {
+        "name": "Tuyaarıma Kuo",
+        "role": "Adı kurtarma çevresindeki bazı bölümlerde öne çıkan kişi."
+      },
+      {
+        "name": "Abaasılar",
+        "role": "Alt dünya ile ilişkilendirilen karşıt varlıklar."
+      }
+    ],
+    "mythIds": [
+      "aal-luuk-mas",
+      "olonho-uc-dunya",
+      "abaasi"
+    ],
+    "source": [
+      {
+        "title": "UNESCO, Olonkho, Yakut heroic epos",
+        "url": "https://ich.unesco.org/en/RL/olonkho-yakut-heroic-epos-00145"
+      },
+      {
+        "title": "UNESCO Rusya Komisyonu, Olonkho tanıtımı",
+        "url": "https://unesco.ru/en/news/48-olonkho/"
+      },
+      {
+        "title": "Nurgun Batır Destanı, müze uyarlamasının Türkçe aktarımı",
+        "url": "https://dergipark.org.tr/en/pub/kdeniz/article/175684"
+      },
+      {
+        "title": "Olonho Metinlerinin Derlenmesi ve Yayımlanmasıyla İlgili Çalışmaların Tarihi",
+        "url": "https://dergipark.org.tr/tr/pub/gaziturkiyat/article/90277"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "olonho",
+        "title": "Bir destanın adı, bir geleneğin içindeki yeri"
+      },
+      {
+        "id": "tehdit",
+        "title": "Orta dünyaya uzanan tehlike"
+      },
+      {
+        "id": "icra",
+        "title": "Derlemeler, yazılı biçimler ve müze uyarlaması"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Uyarlamanın sınırları"
+      },
+      {
+        "id": "ek-okuma-4",
+        "title": "Bir anlatının sesi"
+      }
+    ],
+    "words": 606,
+    "priority": false,
+    "supplementary": false,
+    "url": "destanlar/nurgun-botur.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "bamsi-beyrek",
+    "slug": "bamsi-beyrek",
+    "title": "Bamsı Beyrek Boyu",
+    "category": "Dede Korkut boyu",
+    "tradition": "Oğuz",
+    "aliases": [
+      "Bamsı Beyrek",
+      "Bey Böyrek",
+      "Banı Çiçek"
+    ],
+    "summary": "Banı Çiçek’le sınanan Beyrek, uzun bir ayrılıktan sonra kimliğini yeniden tanıtır.",
+    "image": "img/destan-7-5/bamsi-beyrek.jpg",
+    "alt": "Bamsı Beyrek Boyu için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Bamsı Beyrek",
+        "role": "Sınama ve dönüşün kahramanı."
+      },
+      {
+        "name": "Banı Çiçek",
+        "role": "Evlilik ilişkisinin ve tanınmanın etkin kişisi."
+      },
+      {
+        "name": "Yalancıoğlu Yaltacuk",
+        "role": "Yokluk sırasında haberin ve yeni evlilik ihtimalinin bağlandığı kişi."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "UNESCO, Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut",
+        "url": "https://ich.unesco.org/en/RL/heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture-folk-tales-and-music-01399"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Dede Korkut",
+        "url": "https://islamansiklopedisi.org.tr/dede-korkut"
+      },
+      {
+        "title": "SLUB Dresden, Dede Korkut yazmasındaki boylar (Mscr.Dresd.Ea.86)",
+        "url": "https://www.slub-dresden.de/en/explore/manuscripts/kitab-i-dedem-korkut/dresdner-handschrift/inhalt"
+      },
+      {
+        "title": "UNESCO Somut Olmayan Kültürel Miras",
+        "url": "https://ich.unesco.org/en/RL/01399"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "sinama",
+        "title": "Atlı sınama ve karar"
+      },
+      {
+        "id": "esaret",
+        "title": "Geri dönmeyen kahramanın haberi"
+      },
+      {
+        "id": "donus",
+        "title": "Düğünde tanınma"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Söz, esaret ve geri dönüş"
+      }
+    ],
+    "words": 602,
+    "priority": false,
+    "supplementary": true,
+    "url": "destanlar/bamsi-beyrek.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "basat",
+    "slug": "basat",
+    "title": "Basat’ın Tepegöz’ü Öldürdüğü Boy",
+    "category": "Dede Korkut boyu",
+    "tradition": "Oğuz",
+    "aliases": [
+      "Basat",
+      "Tepegöz Boyu",
+      "Depegöz"
+    ],
+    "summary": "Oğuz topluluğu, kendi çevresinde doğan Tepegöz tehlikesiyle karşılaşır.",
+    "image": "img/mitoloji-7-4/tepegoz.jpg",
+    "alt": "Basat’ın Tepegöz’ü Öldürdüğü Boy için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.4",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Basat",
+        "role": "Varlığın davranışlarını anlayarak topluluğa yardım eden alp."
+      },
+      {
+        "name": "Tepegöz",
+        "role": "Olağanüstü doğumu ve büyümesiyle tehlikeye dönüşen kişi."
+      },
+      {
+        "name": "Dede Korkut",
+        "role": "Adlandırma ve toplulukla ilişki kurma sahnelerinde anılan bilge."
+      }
+    ],
+    "mythIds": [
+      "tepegoz",
+      "yer-su",
+      "yelbegen"
+    ],
+    "source": [
+      {
+        "title": "UNESCO, Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut",
+        "url": "https://ich.unesco.org/en/RL/heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture-folk-tales-and-music-01399"
+      },
+      {
+        "title": "Dede Korkut Anlatılarında Soy Bozulması Motifi: Oğuz Tepegözü Örneği",
+        "url": "https://dergipark.org.tr/en/pub/firatsbed/article/1571984"
+      },
+      {
+        "title": "Basat’ın Tepegöz’ü Öldürdüğü Boyda İdeal Kişilik Yaratımı",
+        "url": "https://dergipark.org.tr/en/pub/mahder/article/1184341"
+      },
+      {
+        "title": "SLUB Dresden, Dede Korkut yazmasındaki boylar (Mscr.Dresd.Ea.86)",
+        "url": "https://www.slub-dresden.de/en/explore/manuscripts/kitab-i-dedem-korkut/dresdner-handschrift/inhalt"
+      },
+      {
+        "title": "UNESCO Somut Olmayan Kültürel Miras",
+        "url": "https://ich.unesco.org/en/RL/01399"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "esik",
+        "title": "İki ayrı yetişme hikâyesi"
+      },
+      {
+        "id": "tehdit",
+        "title": "Güç toplulukla çatıştığında"
+      },
+      {
+        "id": "son",
+        "title": "Basat’ın seçtiği yol"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Obadan mağaraya"
+      }
+    ],
+    "words": 601,
+    "priority": false,
+    "supplementary": true,
+    "url": "destanlar/basat.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  },
+  {
+    "id": "bogac-han",
+    "slug": "bogac-han",
+    "title": "Boğaç Han Boyu",
+    "category": "Dede Korkut boyu",
+    "tradition": "Oğuz",
+    "aliases": [
+      "Boğaç Han",
+      "Dirse Han Oğlu Boğaç Han"
+    ],
+    "summary": "Ad kazanma, baba ile oğlun ayrılması ve ailenin yeniden birleşmesi.",
+    "image": "img/destan-7-5/bogac-han.jpg",
+    "alt": "Boğaç Han Boyu için temsilî kapak",
+    "imageCredit": {
+      "name": "OpenAI ImageGen, Türk Mirası 7.5",
+      "license": "OpenAI çıktı koşulları",
+      "url": "https://openai.com/policies/row-terms-of-use/#content"
+    },
+    "characters": [
+      {
+        "name": "Boğaç Han",
+        "role": "Topluluk önünde ad kazandıktan sonra aile içindeki bir sınavla karşılaşan genç."
+      },
+      {
+        "name": "Dirse Han",
+        "role": "Babasına ve beyliğin başındaki kişiye ilişkin farklı ödevler arasında kalan baba."
+      },
+      {
+        "name": "Dirse Han’ın eşi",
+        "role": "Oğlunun durumunu öğrenen ve aile içindeki bağın sürmesine yardım eden kişi."
+      },
+      {
+        "name": "Dede Korkut",
+        "role": "Yiğitlikten sonra adlandırma sahnesine katılan ozan."
+      }
+    ],
+    "mythIds": [],
+    "source": [
+      {
+        "title": "UNESCO, Heritage of Dede Qorqud/Korkyt Ata/Dede Korkut",
+        "url": "https://ich.unesco.org/en/RL/heritage-of-dede-qorqud-korkyt-ata-dede-korkut-epic-culture-folk-tales-and-music-01399"
+      },
+      {
+        "title": "TDV İslâm Ansiklopedisi, Dede Korkut",
+        "url": "https://islamansiklopedisi.org.tr/dede-korkut"
+      },
+      {
+        "title": "Türkiye ulusal somut olmayan kültürel miras envanteri, Dede Korkut Kültürü",
+        "url": "https://ich.unesco.org/doc/src/36624.pdf?v=1498470888"
+      },
+      {
+        "title": "SLUB Dresden, Dede Korkut yazmasındaki boylar (Mscr.Dresd.Ea.86)",
+        "url": "https://www.slub-dresden.de/en/explore/manuscripts/kitab-i-dedem-korkut/dresdner-handschrift/inhalt"
+      },
+      {
+        "title": "UNESCO Somut Olmayan Kültürel Miras",
+        "url": "https://ich.unesco.org/en/RL/01399"
+      }
+    ],
+    "chapters": [
+      {
+        "id": "sofra",
+        "title": "Bir çocuğun beklenmesi"
+      },
+      {
+        "id": "ad",
+        "title": "Bir eylemden toplumsal tanınmaya"
+      },
+      {
+        "id": "aile",
+        "title": "Söz yüzünden ayrılma ve yeniden buluşma"
+      },
+      {
+        "id": "ek-okuma-3",
+        "title": "Toydan ava, avdan eve"
+      }
+    ],
+    "words": 615,
+    "priority": false,
+    "supplementary": true,
+    "url": "destanlar/bogac-han.html",
+    "section": "destanlar",
+    "sectionName": "Türk Destanları"
+  }
+]

@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="tr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Türk Sineması | Türk Mirası</title>
+  <meta name="description" content="Yeşilçam’dan çağdaş sinemaya, yönetmenleri, oyuncuları ve öyküleriyle seçilmiş filmleri inceleyin.">
+  <link rel="icon" href="img/favicon.svg" type="image/svg+xml">
+  <script src="js/theme.js"></script>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/main.js" defer></script>
+  <script src="js/arsiv.js" defer></script>
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="tr_TR">
+  <meta property="og:title" content="Türk Sineması | Türk Mirası">
+  <meta property="og:description" content="Yeşilçam’dan çağdaş sinemaya, yönetmenleri, oyuncuları ve öyküleriyle seçilmiş filmleri inceleyin.">
+  <meta property="og:image" content="/img/bozkurt.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage","name":"Türk Sineması","description":"Yeşilçam’dan çağdaş sinemaya, yönetmenleri, oyuncuları ve öyküleriyle seçilmiş filmleri inceleyin.","url":"/sinema.html","inLanguage":"tr"}</script>
+</head>
+<body class="gallery-sinema">
+<a class="skip" href="#icerik">İçeriğe geç</a>
+<header class="site-header">
+  <div class="wrap header-inner">
+    <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""><span>TÜRK MİRASI</span></a>
+    <nav id="navigation" aria-label="Ana menü">
+      <a href="index.html">Ana Sayfa</a>
+      <a href="tarih.html">Tarih</a>
+      <a href="mitoloji.html">Mitoloji</a>
+      <a href="kultur.html">Kültür</a>
+      <details class="nav-more active-section"><summary>Arşiv</summary><div class="nav-dropdown">
+        <a href="sinema.html" aria-current="page">Sinema</a>
+        <a href="halk-muzigi.html">Müzik</a>
+        <a href="sozluk.html">Sözlük</a>
+        <a href="atlas.html">Atlas</a>
+        <a href="gokturk-alfabesi.html">Göktürk Alfabesi</a>
+        <a href="kitaplar.html">Kitap Önerileri</a>
+        <a href="tarihciler.html">Türk Tarihçileri</a>
+        <a href="komutanlar.html">Türk Komutanları</a>
+        <a href="destanlar.html">Destanlar</a>
+        <a href="quiz.html">Bilgi Yarışması</a>
+        <a href="hakkinda.html">Hakkında</a>
+        <a href="iletisim.html">İletişim</a>
+      </div></details>
+      <a href="makaleler.html">Makaleler</a>
+      <a href="index.html#koleksiyonlar">Keşfet</a>
+    </nav>
+    <div class="header-actions">
+      <a class="icon-button search-button" href="makaleler.html#arama" aria-label="Sitede ara"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="10.5" cy="10.5" r="6.5"/><path d="m16 16 4 4"/></svg></a>
+      <a class="icon-button search-button" href="makaleler.html#favoriler" aria-label="Favoriler"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16l-6-4-6 4z"/></svg></a>
+      <button type="button" id="theme" class="icon-button" aria-label="Koyu tema" aria-pressed="false"><span aria-hidden="true">☾</span></button>
+      <button type="button" id="menu" class="icon-button menu-button" aria-label="Menüyü aç" aria-expanded="false" aria-controls="navigation"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 6h18M3 12h18M3 18h18"/></svg></button>
+    </div>
+  </div>
+</header>
+<main id="icerik" tabindex="-1">
+<section class="page-hero">
+  <div class="wrap page-heading">
+    <div class="page-title"><p class="eyebrow">Koleksiyon</p>
+  <h1>Türk Sineması</h1></div>
+    <div class="page-intro"><p>Yeşilçam’dan çağdaş sinemaya, yönetmenleri, oyuncuları ve öyküleriyle seçilmiş filmleri inceleyin.</p>
+    <p class="cinema-count" id="cinema-count"></p>
+    <a class="button secondary" href="#dag-serisi">Dağ serisi</a>
+    <a class="button secondary" href="#film-koleksiyonlari">Film koleksiyonları</a></div>
+  </div>
+  <div class="page-art" aria-hidden="true"></div>
+</section>
+<section class="wrap section" id="arama" data-archive="sinema">
+  <h2>Koleksiyonda ara</h2>
+  <div class="filters archive-filters" id="archive-filters" hidden>
+    <label>Arama<input type="search" id="archive-search" placeholder="Bir ad veya konu yazın"></label>
+    <label>Tür<select id="archive-category"><option value="">Tümü</option></select></label>
+    <label>Yıl<select id="archive-extra"><option value="">Tümü</option></select></label>
+    <label>Tarihsel dönem<select id="film-period"><option value="">Tümü</option></select></label>
+    <label>Sıralama<select id="film-sort"><option value="">Katalog sırası</option><option value="title">Film adı</option><option value="year">Yayın yılı</option><option value="genre">Tür</option></select></label>
+    <label class="check"><input type="checkbox" id="film-military"> Askerî ve kahramanlık filmleri</label>
+    <label class="check"><input type="checkbox" id="archive-favorite"> Yalnızca favoriler</label>
+  </div>
+  <p id="archive-feedback" class="favorite-status" role="status"></p>
+  <div id="archive-status" class="status" role="status">Yükleniyor…</div>
+<div id="archive-list" aria-busy="true" class="cards"></div>
+  <noscript><ul><li><a href="sinema/susuz-yaz.html">Susuz Yaz</a></li><li><a href="sinema/uzak.html">Uzak</a></li><li><a href="sinema/iklimler.html">İklimler</a></li><li><a href="sinema/uc-maymun.html">Üç Maymun</a></li><li><a href="sinema/bir-zamanlar-anadoluda.html">Bir Zamanlar Anadolu’da</a></li><li><a href="sinema/kis-uykusu.html">Kış Uykusu</a></li><li><a href="sinema/ahlat-agaci.html">Ahlat Ağacı</a></li><li><a href="sinema/kuru-otlar-ustune.html">Kuru Otlar Üstüne</a></li><li><a href="sinema/koza.html">Koza</a></li><li><a href="sinema/hababam-sinifi.html">Hababam Sınıfı</a></li><li><a href="sinema/kedi.html">Kedi</a></li><li><a href="sinema/canakkale-1915.html">Çanakkale 1915</a></li><li><a href="sinema/yasamin-kiyisinda.html">Yaşamın Kıyısında</a></li><li><a href="sinema/istanbul-hatirasi.html">İstanbul Hatırası: Köprüyü Geçmek</a></li><li><a href="sinema/kasaba.html">Kasaba</a></li><li><a href="sinema/mayis-sikintisi.html">Mayıs Sıkıntısı</a></li><li><a href="sinema/yumurta.html">Yumurta</a></li><li><a href="sinema/sut.html">Süt</a></li><li><a href="sinema/bal.html">Bal</a></li><li><a href="sinema/dag.html">Dağ</a></li><li><a href="sinema/dag-2.html">Dağ II</a></li><li><a href="sinema/nefes-vatan-sagolsun.html">Nefes: Vatan Sağolsun</a></li><li><a href="sinema/ayla.html">Ayla</a></li><li><a href="sinema/muslum.html">Müslüm</a></li><li><a href="sinema/tosun-pasa.html">Tosun Paşa</a></li><li><a href="sinema/copculer-krali.html">Çöpçüler Kralı</a></li><li><a href="sinema/gurbet-kuslari.html">Gurbet Kuşları</a></li><li><a href="sinema/hababam-sinifi-sinifta-kaldi.html">Hababam Sınıfı Sınıfta Kaldı</a></li><li><a href="sinema/hababam-sinifi-uyaniyor.html">Hababam Sınıfı Uyanıyor</a></li><li><a href="sinema/hababam-sinifi-tatilde.html">Hababam Sınıfı Tatilde</a></li><li><a href="sinema/hababam-sinifi-gule-gule.html">Hababam Sınıfı Güle Güle</a></li><li><a href="sinema/hababam-sinifi-dokuz-doguruyor.html">Hababam Sınıfı Dokuz Doğuruyor</a></li><li><a href="sinema/sut-kardesler.html">Süt Kardeşler</a></li><li><a href="sinema/sabanoglu-saban.html">Şabanoğlu Şaban</a></li><li><a href="sinema/koyden-indim-sehire.html">Köyden İndim Şehire</a></li><li><a href="sinema/salak-milyoner.html">Salak Milyoner</a></li><li><a href="sinema/gulen-gozler.html">Gülen Gözler</a></li><li><a href="sinema/tatli-dillim.html">Tatlı Dillim</a></li><li><a href="sinema/sev-kardesim.html">Sev Kardeşim</a></li><li><a href="sinema/yalanci-yarim.html">Yalancı Yarim</a></li><li><a href="sinema/canim-kardesim.html">Canım Kardeşim</a></li><li><a href="sinema/aile-serefi.html">Aile Şerefi</a></li><li><a href="sinema/bizim-aile.html">Bizim Aile</a></li><li><a href="sinema/kibar-feyzo.html">Kibar Feyzo</a></li><li><a href="sinema/neseli-gunler.html">Neşeli Günler</a></li><li><a href="sinema/salako.html">Salako</a></li><li><a href="sinema/arabesk.html">Arabesk</a></li><li><a href="sinema/sultan.html">Sultan</a></li><li><a href="sinema/selamsiz-bandosu.html">Selamsız Bandosu</a></li><li><a href="sinema/zengin-mutfagi.html">Zengin Mutfağı</a></li><li><a href="sinema/karilar-kogusu.html">Karılar Koğuşu</a></li><li><a href="sinema/allahaismarladik.html">Allahaısmarladık</a></li><li><a href="sinema/meyhanecinin-kizi.html">Meyhanecinin Kızı</a></li><li><a href="sinema/yangin-var.html">Yangın Var</a></li><li><a href="sinema/muhsin-bey.html">Muhsin Bey</a></li><li><a href="sinema/anlat-istanbul.html">Anlat İstanbul</a></li><li><a href="sinema/karanlik-dunya.html">Karanlık Dünya</a></li><li><a href="sinema/yilanlarin-ocu.html">Yılanların Öcü</a></li><li><a href="sinema/amentu-gemisi-nasil-yurudu.html">Amentü Gemisi Nasıl Yürüdü</a></li><li><a href="sinema/devir.html">Devir</a></li><li><a href="sinema/mavi-dalga.html">Mavi Dalga</a></li><li><a href="sinema/annemin-sarkisi.html">Annemin Şarkısı</a></li><li><a href="sinema/balik.html">Balık</a></li><li><a href="sinema/deniz-seviyesi.html">Deniz Seviyesi</a></li><li><a href="sinema/kumun-tadi.html">Kumun Tadı</a></li><li><a href="sinema/sivas.html">Sivas</a></li><li><a href="sinema/ana-yurdu.html">Ana Yurdu</a></li><li><a href="sinema/kar-korsanlari.html">Kar Korsanları</a></li><li><a href="sinema/kalandar-sogugu.html">Kalandar Soğuğu</a></li><li><a href="sinema/nefesim-kesilene-kadar.html">Nefesim Kesilene Kadar</a></li><li><a href="sinema/ruzgarin-hatiralari.html">Rüzgârın Hatıraları</a></li><li><a href="sinema/toz-bezi.html">Toz Bezi</a></li><li><a href="sinema/album.html">Albüm</a></li><li><a href="sinema/babamin-kanatlari.html">Babamın Kanatları</a></li><li><a href="sinema/kor.html">Kor</a></li><li><a href="sinema/120.html">120</a></li><li><a href="sinema/son-mektup.html">Son Mektup</a></li><li><a href="sinema/canakkale-yolun-sonu.html">Çanakkale: Yolun Sonu</a></li><li><a href="sinema/ataturk-1881-1919-1-film.html">Atatürk 1881 - 1919 (1. Film)</a></li><li><a href="sinema/hurkus-goklerdeki-kahraman.html">Hürkuş: Göklerdeki Kahraman</a></li><li><a href="sinema/49.html">49</a></li><li><a href="sinema/dargecit.html">Dargeçit</a></li><li><a href="sinema/bir-isim-ve-bir-yer.html">Bir İsim ve Bir Yer</a></li><li><a href="sinema/bazen-hep-birlikte.html">Bazen Hep Birlikte</a></li><li><a href="sinema/ege-gunesi.html">Ege Güneşi</a></li><li><a href="sinema/2m.html">2m²</a></li><li><a href="sinema/kralice-lear.html">Kraliçe Lear</a></li><li><a href="sinema/aile-arasinda.html">Aile Arasında</a></li><li><a href="sinema/yol-arkadasim.html">Yol Arkadaşım</a></li><li><a href="sinema/yol-arkadasim-2.html">Yol Arkadaşım 2</a></li><li><a href="sinema/deliha.html">Deliha</a></li><li><a href="sinema/aykut-eniste.html">Aykut Enişte</a></li><li><a href="sinema/seni-seven-olsun.html">Seni Seven Ölsün</a></li><li><a href="sinema/oldur-beni-sevgilim.html">Öldür Beni Sevgilim</a></li><li><a href="sinema/cakallarla-dans-8-sututgart-cikarmasi.html">Çakallarla Dans 8: Şututgart Çıkarması</a></li><li><a href="sinema/mucize-aynalar.html">Mucize Aynalar</a></li><li><a href="sinema/hacivat-karagoz-neden-olduruldu.html">Hacivat Karagöz Neden Öldürüldü?</a></li><li><a href="sinema/kara-murat-olum-emri.html">Kara Murat: Ölüm Emri</a></li><li><a href="sinema/kara-murat-kara-sovalyeye-karsi.html">Kara Murat Kara Şövalyeye Karşı</a></li><li><a href="sinema/tabutta-rovasata.html">Tabutta Rövaşata</a></li><li><a href="sinema/gunese-yolculuk.html">Güneşe Yolculuk</a></li><li><a href="sinema/masumiyet.html">Masumiyet</a></li><li><a href="sinema/iz.html">İz</a></li><li><a href="sinema/bulutlari-beklerken.html">Bulutları Beklerken</a></li><li><a href="sinema/pandora-nin-kutusu.html">Pandora’nın Kutusu</a></li><li><a href="sinema/araf.html">Araf</a></li><li><a href="sinema/tereddut.html">Tereddüt</a></li><li><a href="sinema/karpuz-kabugundan-gemiler-yapmak.html">Karpuz Kabuğundan Gemiler Yapmak</a></li><li><a href="sinema/filler-ve-cimen.html">Filler ve Çimen</a></li><li><a href="sinema/ask-filmlerinin-unutulmaz-yonetmeni.html">Aşk Filmlerinin Unutulmaz Yönetmeni</a></li><li><a href="sinema/talih-kusu.html">Talih Kuşu</a></li><li><a href="sinema/varyemez.html">Varyemez</a></li><li><a href="sinema/golge-oyunu.html">Gölge Oyunu</a></li><li><a href="sinema/yaramaz-cocuklar.html">Yaramaz Çocuklar</a></li><li><a href="sinema/yaz-kis-demeden.html">Yaz Kış Demeden</a></li><li><a href="sinema/baglar.html">Bağlar</a></li><li><a href="sinema/hayaletler.html">Hayaletler</a></li><li><a href="sinema/nasipse-adayiz.html">Nasipse Adayız</a></li><li><a href="sinema/tuzdan-kaide.html">Tuzdan Kaide</a></li><li><a href="sinema/boru.html">Börü</a></li><li><a href="sinema/can-feda.html">Can Feda</a></li><li><a href="sinema/direnis-karatay.html">Direniş Karatay</a></li><li><a href="sinema/fetih-1453.html">Fetih 1453</a></li><li><a href="sinema/turk-isi-dondurma.html">Türk İşi Dondurma</a></li><li><a href="sinema/ataturk-1881-1919-2-film.html">Atatürk 1881 - 1919 (2. Film)</a></li><li><a href="sinema/veda.html">Veda</a></li><li><a href="sinema/dersimiz-ataturk.html">Dersimiz Atatürk</a></li><li><a href="sinema/nefes-yer-eksi-iki.html">Nefes - Yer Eksi İki</a></li><li><a href="sinema/cep-herkulu-naim-suleymanoglu.html">Cep Herkülü: Naim Süleymanoğlu</a></li><li><a href="sinema/cumhuriyet-film-1998.html">Cumhuriyet</a></li><li><a href="sinema/1881-ataturk-bir-liderin-dogusu.html">1881 Atatürk: Bir Liderin Doğuşu</a></li><li><a href="sinema/son-aksam-yemegi.html">Son Akşam Yemeği</a></li><li><a href="sinema/zubeyde-analar-ve-ogullar.html">Zübeyde, Analar ve Oğullar</a></li><li><a href="sinema/akif.html">Âkif</a></li><li><a href="sinema/kesisme-iyi-ki-varsin-eren.html">Kesişme - İyi ki Varsın Eren</a></li><li><a href="sinema/malazgirt-1071.html">Malazgirt 1071</a></li><li><a href="sinema/cicero.html">Çiçero</a></li><li><a href="sinema/boluk.html">Bölük</a></li><li><a href="sinema/son-osmanli-yandim-ali.html">Son Osmanlı: Yandım Ali</a></li></ul></noscript>
+</section>
+<!-- sinema-koleksiyonlari-710 --><section class="wrap section" id="film-koleksiyonlari"><h2>Film koleksiyonları</h2><div class="cinema-collections"><section class="cinema-collection" id="dag-serisi"><h3>Dağ serisi</h3><p>Oğuz ile Bekir’in iki filmde değişen ilişkisini izleyin.</p><ul><li><a href="sinema/dag.html">Dağ</a></li><li><a href="sinema/dag-2.html">Dağ II</a></li></ul></section><section class="cinema-collection" id="askeri-filmler"><h3>Türk askerî sineması</h3><p>Farklı dönemlerde görev, sorumluluk ve dayanışma temaları.</p><ul><li><a href="sinema/dag.html">Dağ</a></li><li><a href="sinema/dag-2.html">Dağ II</a></li><li><a href="sinema/nefes-vatan-sagolsun.html">Nefes: Vatan Sağolsun</a></li><li><a href="sinema/ayla.html">Ayla</a></li><li><a href="sinema/can-feda.html">Can Feda</a></li><li><a href="sinema/nefes-yer-eksi-iki.html">Nefes - Yer Eksi İki</a></li></ul></section><section class="cinema-collection" id="canakkale-filmleri"><h3>Çanakkale filmleri</h3><p>Cephe, sağlık hizmetleri ve savaşın cephe dışındaki etkileri.</p><ul><li><a href="sinema/canakkale-1915.html">Çanakkale 1915</a></li><li><a href="sinema/canakkale-yolun-sonu.html">Çanakkale: Yolun Sonu</a></li><li><a href="sinema/son-mektup.html">Son Mektup</a></li><li><a href="sinema/turk-isi-dondurma.html">Türk İşi Dondurma</a></li></ul></section><section class="cinema-collection" id="milli-mucadele-filmleri"><h3>Millî Mücadele ve kuruluş</h3><p>Mütareke yılları, direniş ve Cumhuriyet’in kuruluşu üzerine film anlatıları.</p><ul><li><a href="sinema/allahaismarladik.html">Allahaısmarladık</a></li><li><a href="sinema/hurkus-goklerdeki-kahraman.html">Hürkuş: Göklerdeki Kahraman</a></li><li><a href="sinema/cumhuriyet-film-1998.html">Cumhuriyet</a></li></ul></section><section class="cinema-collection" id="ataturk-filmleri"><h3>Atatürk ve Cumhuriyet</h3><p>Biyografi, dostluk anlatısı ve genç izleyiciye yönelik canlandırmalar.</p><ul><li><a href="sinema/ataturk-1881-1919-1-film.html">Atatürk 1881 - 1919 (1. Film)</a></li><li><a href="sinema/ataturk-1881-1919-2-film.html">Atatürk 1881 - 1919 (2. Film)</a></li><li><a href="sinema/veda.html">Veda</a></li><li><a href="sinema/dersimiz-ataturk.html">Dersimiz Atatürk</a></li><li><a href="sinema/1881-ataturk-bir-liderin-dogusu.html">1881 Atatürk: Bir Liderin Doğuşu</a></li></ul></section><section class="cinema-collection" id="osmanli-filmleri"><h3>Osmanlı tarihi</h3><p>Erken Osmanlı, İstanbul’un fethi ve dönem kurguları.</p><ul><li><a href="sinema/hacivat-karagoz-neden-olduruldu.html">Hacivat Karagöz Neden Öldürüldü?</a></li><li><a href="sinema/fetih-1453.html">Fetih 1453</a></li><li><a href="sinema/kara-murat-olum-emri.html">Kara Murat: Ölüm Emri</a></li></ul></section><section class="cinema-collection" id="anadolu-filmleri"><h3>Anadolu ve gündelik hayat</h3><p>Köy, kasaba ve geçim ilişkilerinin merkezde olduğu dramlar.</p><ul><li><a href="sinema/susuz-yaz.html">Susuz Yaz</a></li><li><a href="sinema/kasaba.html">Kasaba</a></li><li><a href="sinema/bal.html">Bal</a></li><li><a href="sinema/devir.html">Devir</a></li></ul></section><section class="cinema-collection" id="edebiyat-filmleri"><h3>Edebiyat uyarlamaları</h3><p>Öykü, roman ve tiyatro metinlerinin sinemadaki yorumları.</p><ul><li><a href="sinema/susuz-yaz.html">Susuz Yaz</a></li><li><a href="sinema/yilanlarin-ocu.html">Yılanların Öcü</a></li><li><a href="sinema/hababam-sinifi.html">Hababam Sınıfı</a></li><li><a href="sinema/karilar-kogusu.html">Karılar Koğuşu</a></li><li><a href="sinema/zengin-mutfagi.html">Zengin Mutfağı</a></li></ul></section><section class="cinema-collection" id="belgeseller"><h3>Belgesel bakış</h3><p>Kent kültüründen sahneye, gözleme dayanan farklı anlatı biçimleri.</p><ul><li><a href="sinema/kedi.html">Kedi</a></li><li><a href="sinema/istanbul-hatirasi.html">İstanbul Hatırası: Köprüyü Geçmek</a></li><li><a href="sinema/kralice-lear.html">Kraliçe Lear</a></li></ul></section></div></section><!-- /sinema-koleksiyonlari-710 -->
+</main>
+<footer class="site-footer"><div class="wrap footer-inner">
+  <a class="brand" href="index.html"><img class="brand-mark" src="img/muze-amblemi.svg" width="40" height="40" alt=""> Türk Mirası</a>
+  <p>CEN303 Web Mobil Programlama · Final Projesi</p>
+  <div class="footer-links">
+    <a href="makaleler.html">Makaleler</a>
+    <a href="quiz.html">Bilgi yarışması</a>
+    <a href="iletisim.html">İletişim</a>
+  </div>
+</div></footer>
+</body>
+</html>

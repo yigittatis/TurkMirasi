@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 84" role="img">
+  <title>𐱅𐰇𐰼𐰜 — Türük</title>
+  <!-- Visual order is RTL. From right: U+10C45, U+10C07, U+10C3C, U+10C1C. -->
+  <defs>
+    <path id="inscription" d="M17 63V16h21v13M17 39h21v24M70 64V29l-8-12-6 6m14 6 8-12 6 6M110 64V17l20 15V17M157 64V17m0 34 17-5q-4 9 1 18"/>
+  </defs>
+  <use href="#inscription" transform="translate(1 2)" fill="none" stroke="#edb983" stroke-opacity=".55" stroke-width="8"/>
+  <use href="#inscription" fill="none" stroke="#382417" stroke-width="6"/>
+</svg>
