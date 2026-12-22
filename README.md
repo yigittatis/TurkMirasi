@@ -114,9 +114,11 @@ node preview.cjs 8818
 
 Tarayıcıdan [http://127.0.0.1:8818/](http://127.0.0.1:8818/) adresini açın. Sunucuyu durdurmak için `Ctrl+C` kullanın. VS Code Live Server veya başka bir statik HTTP sunucusu da kullanılabilir. JSON dosyalarının yüklenebilmesi için siteyi yerel HTTP sunucusuyla açmak gerekir.
 
+127.0.0.1 adresi yalnızca yerel sunucu çalışırken erişilebilir. Siteyi herhangi bir kurulum yapmadan incelemek için README'nin başındaki canlı site bağlantısını kullanabilirsiniz.
+
 ## Yapay zekâ kullanımı ve kendi katkım
 
-Projenin konusunu, içerik kapsamını, tasarım kararlarını, işlevlerini ve kullanıcı deneyimini belirledim. Siteyi kullanıcı açısından inceleyip eksikleri tespit ettim ve revizyonları yönlendirdim. Manuel kodlama yapmadım.
+Projenin konusunu, içerik kapsamını, tasarımını ve işlevlerini belirledim. Kodların geliştirilmesi, düzenlenmesi ve test edilmesi Codex kullanılarak gerçekleştirildi. Siteyi kullanıcı açısından inceleyerek eksiklikleri tespit ettim ve gerekli revizyonları yönlendirdim.
 
 - **ChatGPT** planlama ve teknik yönlendirme için kullanıldı.
 - **Codex** kod geliştirme, düzenleme, veri hazırlama, test, hata giderme ve dokümantasyon için kullanıldı.
